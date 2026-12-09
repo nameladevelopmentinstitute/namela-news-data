@@ -7,7 +7,12 @@
 (function () {
   'use strict';
 
-  var DATA = 'https://raw.githubusercontent.com/nameladevelopmentinstitute/namela-news-data/main/data/';
+  // Same-site relay first (namela.org's security policy blocks other hosts),
+  // then GitHub directly for any site whose policy allows it.
+  var SOURCES = [
+    function (f) { return '/news/data.php?f=' + f; },
+    function (f) { return 'https://raw.githubusercontent.com/nameladevelopmentinstitute/namela-news-data/main/data/' + f; }
+  ];
   var CACHE_KEY = 'namelaNews.latest.v1';
   var STALE_HOURS = 96;
   var PAGE_SIZE = 12;
@@ -68,6 +73,15 @@
     } catch (e) { return s; }
   }
 
+  function getData(f) {
+    var i = 0;
+    function next() {
+      var url = SOURCES[i++](f);
+      return fetchJSON(url).catch(function (e) { if (i < SOURCES.length) return next(); throw e; });
+    }
+    return next();
+  }
+
   function fetchJSON(url) {
     return new Promise(function (resolve, reject) {
       var done = false;
@@ -92,7 +106,7 @@
   }
 
   function loadLatest() {
-    return fetchJSON(DATA + 'latest.json').then(function (d) {
+    return getData('latest.json').then(function (d) {
       if (!validLatest(d)) throw new Error('invalid data');
       writeCache(d);
       return d;
@@ -305,7 +319,7 @@
       if (m === 'latest' || archive[m]) { fillSources(current()); reset(); return; }
       count.textContent = 'Loading ' + period.options[period.selectedIndex].text + '…';
       grid.textContent = '';
-      fetchJSON(DATA + 'archive/' + m + '.json').then(function (d) {
+      getData('archive/' + m + '.json').then(function (d) {
         archive[m] = visible(d && d.items).sort(function (a, b) { return a.published < b.published ? 1 : -1; });
       }).catch(function () {
         archive[m] = [];
@@ -316,7 +330,7 @@
     fillSources(latest);
     render();
 
-    fetchJSON(DATA + 'archive/index.json').then(function (idx) {
+    getData('archive/index.json').then(function (idx) {
       (idx && idx.months || []).forEach(function (mo) {
         if (!/^\d{4}-\d{2}$/.test(mo.month)) return;
         var d = new Date(Date.UTC(+mo.month.slice(0, 4), +mo.month.slice(5) - 1, 15));
