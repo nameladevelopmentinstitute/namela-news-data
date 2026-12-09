@@ -1,6 +1,363 @@
 {
- "collected": null,
+ "collected": "2026-12-09T19:37:13+02:00",
  "windowDays": 10,
- "items": [],
- "note": "Written by the collector GitHub Action. Not shown on the website."
+ "note": "Written by the collector GitHub Action. Unverified leads for the curator; never shown on the website.",
+ "items": [
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "AN ELEPHANTINE DECEIT: The great trophy hunting deception — is conservation keeping the killing industry alive?",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-09-the-great-trophy-hunting-deception-is-conservation-keeping-the-killing-industry-alive/",
+   "published": "2026-12-09T21:27+02:00",
+   "excerpt": "New scientific research on Botswana’s elephants challenges the very foundations of the trophy hunting industry’s claims to sustainability, revealing that its commercial success may depend on the conservation achievements of areas where killing elephants is prohibited.",
+   "categories": [
+    "funding"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "conversation-africa",
+   "publisher": "The Conversation Africa",
+   "title": "Can kids learn about democracy and citizenship at school? Insights from Liberia on what’s possible",
+   "url": "https://theconversation.com/can-kids-learn-about-democracy-and-citizenship-at-school-insights-from-liberia-on-whats-possible-295116",
+   "published": "2026-12-09T15:47+02:00",
+   "excerpt": "A simple, textbook-based approach can improve civic knowledge across a broad range of students.",
+   "categories": [
+    "education",
+    "youth"
+   ],
+   "geo": "Africa",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "20 Questions: 20 Questions with Koena Mashale",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-09-20-questions-with-koena-mashale/",
+   "published": "2026-12-09T15:15+02:00",
+   "excerpt": "Born in Pretoria and raised in Medigen, Limpopo, Koena previously covered stories for the Sowetan before joining Daily Maverick as a business reporter. She holds a diploma and advanced diploma in journalism from Tshwane University of Technology, as well as an honours degree…",
+   "categories": [
+    "education"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "sanews",
+   "publisher": "SAnews (GCIS)",
+   "title": "Women's department welcomes life sentence for Kirsten Kluyts’ killer",
+   "url": "https://www.sanews.gov.za/south-africa/womens-department-welcomes-life-sentence-kirsten-kluyts-killer",
+   "published": "2026-12-09T14:33+02:00",
+   "excerpt": "Women's department welcomes life sentence for Kirsten Kluyts’ killer The Department of Women, Youth and Persons with Disabilities (DWYPD) has welcomed the life sentence handed down to Bafana Mahungela for the murder of teacher Kirsten Kluyts in October 2023 while participating…",
+   "categories": [
+    "education",
+    "youth"
+   ],
+   "geo": "ZA",
+   "tier": 1
+  },
+  {
+   "source": "techcentral",
+   "publisher": "TechCentral",
+   "title": "Paratus Namibia connects everyone at the Nedbank Desert Dash",
+   "url": "https://techcentral.co.za/paratus-namibia-nedbank-desert-dash/289383/",
+   "published": "2026-12-09T13:40+02:00",
+   "excerpt": "Paratus Namibia will set up satellite Wi-Fi hotspots along the 401km Desert Dash route.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 3
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "POLITICALLY AWEH: It’s Dezemba — Mashaba is mayor again, and the GBV plan is still unfunded",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-09-its-dezemba-mashaba-is-mayor-again-and-the-gbv-plan-is-still-unfunded/",
+   "published": "2026-12-09T13:30+02:00",
+   "excerpt": "It’s Dezemba and South Africa’s politicians are already in the festive spirit: dancing in AI videos, jumping into bed with old enemies and handing out year-end bonuses. In the last Weekly Aweh before we go on holiday, KG Mokgadi, Zoë Human and Stephen Horn round up mayor…",
+   "categories": [
+    "funding",
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "ENTRENCHED GRAFT OP-ED: Voices silenced, lives extinguished — what anti-corruption reforms fail to address",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-09-voices-silenced-lives-extinguished-what-anti-corruption-reforms-fail-to-address/",
+   "published": "2026-12-09T13:25+02:00",
+   "excerpt": "Corruption is fundamentally about unequal power. It enables wealthy, well-connected or politically dominant groups to bend and evade rules and or use legal institutions to protect gains. Political scientist Francis Fukuyama and his colleagues remind us that anti-corruption…",
+   "categories": [
+    "funding"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "SA biodiversity plan is too weak to attract the necessary funding",
+   "url": "https://www.dailymaverick.co.za/opinionista/2026-12-09-sa-biodiversity-plan-is-too-weak-to-attract-the-necessary-funding/",
+   "published": "2026-12-09T13:00+02:00",
+   "excerpt": "Overly cautious and uninspiring, the draft 2026–2035 National Biodiversity Strategy and Action Plan to prevent nature loss has produced weak targets relative to global biodiversity goals. But if these are not addressed, under-investment will increase disaster vulnerability and…",
+   "categories": [
+    "funding"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "In the face of rape crisis, Eastern Cape principals refuse to become powerless",
+   "url": "https://www.dailymaverick.co.za/opinionista/2026-12-09-in-the-face-of-rape-crisis-eastern-cape-principals-refuse-to-become-powerless/",
+   "published": "2026-12-09T12:58+02:00",
+   "excerpt": "As we near the end 16 Days of Activism for No Violence Against Women and Children, it can be difficult not to feel hopeless. What can be done, when it feels like nothing can be done? Here’s how one group took steps towards hope.",
+   "categories": [
+    "youth"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "techcentral",
+   "publisher": "TechCentral",
+   "title": "A calling app that bet on township migrants is now cashing in",
+   "url": "https://techcentral.co.za/talk360-calling-app-township-migrants-profit/289311/",
+   "published": "2026-12-09T11:57+02:00",
+   "excerpt": "Talk360 sells cheap calls to ordinary phone numbers, at home and abroad. Sign-ups doubled when Skype closed.",
+   "categories": [
+    "funding"
+   ],
+   "geo": "ZA",
+   "tier": 3
+  },
+  {
+   "source": "sanews",
+   "publisher": "SAnews (GCIS)",
+   "title": "Public Works hands over GBVF command centre to Social Development",
+   "url": "https://www.sanews.gov.za/south-africa/public-works-hands-over-gbvf-command-centre-social-development",
+   "published": "2026-12-09T11:34+02:00",
+   "excerpt": "Public Works hands over GBVF command centre to Social Development Public Works and Infrastructure Minister, Dean Macpherson, has handed over the Gender-Based Violence and Femicide (GBVF) Command Centre to the Department of Social Development (DSD) to support the national…",
+   "categories": [
+    "ngo"
+   ],
+   "geo": "ZA",
+   "tier": 1
+  },
+  {
+   "source": "techcentral",
+   "publisher": "TechCentral",
+   "title": "Festive-season care for your devices with Huawei Service Month",
+   "url": "https://techcentral.co.za/huawei-service-month-2026/289349/",
+   "published": "2026-12-09T11:30+02:00",
+   "excerpt": "Huawei is waiving labour fees and shipping and cutting spare-part prices by 30% until 10 January.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 3
+  },
+  {
+   "source": "sanews",
+   "publisher": "SAnews (GCIS)",
+   "title": "Forensic social worker plays key role in securing four life sentences",
+   "url": "https://www.sanews.gov.za/south-africa/forensic-social-worker-plays-key-role-securing-four-life-sentences",
+   "published": "2026-12-09T10:58+02:00",
+   "excerpt": "Forensic social worker plays key role in securing four life sentences As the 16 Days of Activism for No Violence against Women and Children Campaign draws to a close, the South African Police Service (SAPS) is introducing Captain Sazi Ledwaba, a Forensic Social Worker based at…",
+   "categories": [
+    "youth"
+   ],
+   "geo": "ZA",
+   "tier": 1
+  },
+  {
+   "source": "sanews",
+   "publisher": "SAnews (GCIS)",
+   "title": "ICASA approves internet connectivity for 171 Thusong Service Centres",
+   "url": "https://www.sanews.gov.za/south-africa/icasa-approves-internet-connectivity-171-thusong-service-centres",
+   "published": "2026-12-09T10:25+02:00",
+   "excerpt": "ICASA approves internet connectivity for 171 Thusong Service Centres Visitors to Thusong Service Centres will soon enjoy internet access at a minimum speed of 30 Mbps, including a public Wi-Fi hotspot, so that members of the public who visit these centres to access government…",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 1
+  },
+  {
+   "source": "techcentral",
+   "publisher": "TechCentral",
+   "title": "Anthropic shuts the door on AI code-breaking",
+   "url": "https://techcentral.co.za/anthropic-shuts-door-ai-code-breaking/289323/",
+   "published": "2026-12-09T07:51+02:00",
+   "excerpt": "Anthropic's move came two days after reports that the NSA wants limits on AI cryptography research.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 3
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "XENOBAROMETER: Torn between two homes — a Zimbabwean mother’s fearless choice to return to SA",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-08-torn-between-two-homes-a-zimbabwean-mothers-fearless-choice-to-return-to-sa/",
+   "published": "2026-12-09T00:47+02:00",
+   "excerpt": "A Zimbabwean woman, who had been arrested eight times and who was forced to leave her husband and child behind, explains her decision to return to South Africa, even as fear of anti-immigrant groups and the police persists. She also has a message for South Africans.",
+   "categories": [
+    "youth",
+    "funding"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "Wither the Web: AI traffic is breaking the internet highway — and the fix isn’t cheap",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-08-ai-traffic-is-breaking-the-internet-highway-and-the-fix-isnt-cheap/",
+   "published": "2026-12-09T00:22+02:00",
+   "excerpt": "A downside of the agentic AI age is that we are quick to forget that the internet is still just a bunch of computers connected by cables and radio waves through routers and receivers. It’s those physical bones that are breaking under the weight of tokens.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "US House tees up Wednesday vote to extend government funding and avert shutdown",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-08-us-house-tees-up-wednesday-vote-to-extend-government-funding-and-avert-shutdown/",
+   "published": "2026-12-08T23:46+02:00",
+   "excerpt": "WASHINGTON, Dec 8 (Reuters) - The Republican-controlled US House of Representatives will vote on legislation to extend government funding beyond a midnight Friday deadline, House Speaker Mike Johnson said on Tuesday, though it was unclear whether lawmakers would resolve their…",
+   "categories": [
+    "funding"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "Language is a virus: Language of the Dark Web — where emojis are not what they seem",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-08-language-of-the-dark-web-where-emojis-are-not-what-they-seem/",
+   "published": "2026-12-08T23:33+02:00",
+   "excerpt": "Sexual predators and drug and human traffickers have adopted and adapted the global universal non-verbal language of emojis to traffic women and children, move drugs, create explicit content and lure potential victims.",
+   "categories": [
+    "youth"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "conversation-africa",
+   "publisher": "The Conversation Africa",
+   "title": "How well do rural South African schools use digital records? What one study found",
+   "url": "https://theconversation.com/how-well-do-rural-south-african-schools-use-digital-records-what-one-study-found-297404",
+   "published": "2026-12-08T15:58+02:00",
+   "excerpt": "Over 40% of respondents in a school study said they didn’t use the digital record-keeping system all the time.",
+   "categories": [
+    "education",
+    "digital"
+   ],
+   "geo": "Africa",
+   "tier": 2
+  },
+  {
+   "source": "techcentral",
+   "publisher": "TechCentral",
+   "title": "Encryption isn’t broken. The way AI labs handled it is",
+   "url": "https://techcentral.co.za/ai-encryption-scare-anthropic-nsa/289215/",
+   "published": "2026-12-08T10:37+02:00",
+   "excerpt": "Reckless messaging about AI and encryption cost people billions, and invites the wrong kind of rules.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 3
+  },
+  {
+   "source": "techcentral",
+   "publisher": "TechCentral",
+   "title": "UK offers SA £27-million for research, nothing earmarked for AI",
+   "url": "https://techcentral.co.za/uk-south-africa-research-funding-ai-pledge/289244/",
+   "published": "2026-12-08T10:10+02:00",
+   "excerpt": "The two governments have promised to deepen AI cooperation, but the only money on the table is for research in general.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 3
+  },
+  {
+   "source": "conversation-africa",
+   "publisher": "The Conversation Africa",
+   "title": "Africa’s push for climate funding: what can Ethiopia’s COP presidency do?",
+   "url": "https://theconversation.com/africas-push-for-climate-funding-what-can-ethiopias-cop-presidency-do-298067",
+   "published": "2026-12-06T12:09+02:00",
+   "excerpt": "Climate finance talks stalled at COP 31. Ethiopia could bring finance ministers together to agree on funding for climate adaptation before it hosts COP 32 in 2027.",
+   "categories": [
+    "funding"
+   ],
+   "geo": "Africa",
+   "tier": 2
+  },
+  {
+   "source": "conversation-africa",
+   "publisher": "The Conversation Africa",
+   "title": "Ebola’s return shows the cost of Africa’s broken promise to fund health",
+   "url": "https://theconversation.com/ebolas-return-shows-the-cost-of-africas-broken-promise-to-fund-health-297852",
+   "published": "2026-12-06T12:09+02:00",
+   "excerpt": "Twenty-five years ago, African leaders pledged 15% of their budgets to health. The Ebola outbreak in the DRC shows what happens when that promise is not kept.",
+   "categories": [
+    "funding"
+   ],
+   "geo": "Africa",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "Watch – Outgoing councillors to get R300m from infrastructure grant",
+   "url": "https://www.dailymaverick.co.za/video/2026-12-06-watch-outgoing-councillors-to-get-r300m-from-infrastructure-grant/",
+   "published": "2026-12-06T10:31+02:00",
+   "excerpt": "",
+   "categories": [
+    "funding"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "An open letter to the President — where SA’s AI plan should begin",
+   "url": "https://www.dailymaverick.co.za/opinionista/2026-12-04-an-open-letter-to-the-president-where-sas-ai-plan-should-begin/",
+   "published": "2026-12-04T15:13+02:00",
+   "excerpt": "Before chasing Silicon Valley ambitions, President Ramaphosa’s AI task team must get the sequence right – starting with clean audits, working wastewater systems and digital identity.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "SA has wealth and know-how — build crucial infrastructure, now",
+   "url": "https://www.dailymaverick.co.za/opinionista/2026-12-02-sa-has-wealth-and-know-how-build-crucial-infrastructure-now/",
+   "published": "2026-12-02T13:27+02:00",
+   "excerpt": "We have the money, we have the skills, the needs are clear – it’s time to make infrastructure projects happen, now.",
+   "categories": [
+    "careers"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  }
+ ]
 }

@@ -1,3 +1,79 @@
 {
- "feeds": {}
+ "feeds": {
+  "sanews": {
+   "lastAttempt": "2026-12-09T19:36:47+02:00",
+   "etag": null,
+   "lastModified": null,
+   "status": "ok",
+   "lastSuccess": "2026-12-09T19:36:50+02:00",
+   "items": 10,
+   "kept": 4,
+   "error": null
+  },
+  "groundup": {
+   "lastAttempt": "2026-12-09T19:36:52+02:00",
+   "status": "error",
+   "error": "HTTP 404"
+  },
+  "sabc": {
+   "lastAttempt": "2026-12-09T19:36:56+02:00",
+   "status": "robots_disallowed",
+   "error": "robots.txt does not allow this feed"
+  },
+  "dailymaverick": {
+   "lastAttempt": "2026-12-09T19:36:57+02:00",
+   "etag": null,
+   "lastModified": "Wed, 09 Dec 2026 17:35:30 GMT",
+   "status": "ok",
+   "lastSuccess": "2026-12-09T19:36:57+02:00",
+   "items": 51,
+   "kept": 13,
+   "error": null
+  },
+  "mg": {
+   "lastAttempt": "2026-12-09T19:36:59+02:00",
+   "status": "error",
+   "error": "HTTP 404"
+  },
+  "news24": {
+   "lastAttempt": "2026-12-09T19:37:02+02:00",
+   "status": "robots_disallowed",
+   "error": "robots.txt does not allow this feed"
+  },
+  "conversation-africa": {
+   "lastAttempt": "2026-12-09T19:37:02+02:00",
+   "etag": "W/\"5a755c27f389c9c43e298f037352b344\"",
+   "lastModified": null,
+   "status": "ok",
+   "lastSuccess": "2026-12-09T19:37:02+02:00",
+   "items": 50,
+   "kept": 4,
+   "error": null
+  },
+  "uwn": {
+   "lastAttempt": "2026-12-09T19:37:04+02:00",
+   "status": "error",
+   "error": "HTTP 404"
+  },
+  "ngopulse": {
+   "lastAttempt": "2026-12-09T19:37:07+02:00",
+   "status": "error",
+   "error": "HTTP 404"
+  },
+  "mybroadband": {
+   "lastAttempt": "2026-12-09T19:37:09+02:00",
+   "status": "robots_disallowed",
+   "error": "robots.txt does not allow this feed"
+  },
+  "techcentral": {
+   "lastAttempt": "2026-12-09T19:37:09+02:00",
+   "etag": null,
+   "lastModified": null,
+   "status": "ok",
+   "lastSuccess": "2026-12-09T19:37:11+02:00",
+   "items": 20,
+   "kept": 6,
+   "error": null
+  }
+ }
 }
