@@ -8,7 +8,7 @@ Source of the News & Updates section and the /news/ page. namela.org is hosted o
 | `assets/js/news.js` | `assets/js/news.js` |
 | `news/index.html` | `news/index.html` (create the `news` folder) |
 | `news/data.php` | `news/data.php` |
-| `homepage-news-section.html` | Paste into `index.html`, on the line just before `</main>` |
+| `homepage-news-section.html` | Paste into `index.html`, on the line just above `<!-- ================= CONTACT ================= -->` |
 
 The section reads `data/latest.json` from this repository, so news updates never need a new upload. Re-upload only when these files change.
 
