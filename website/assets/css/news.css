@@ -1,0 +1,151 @@
+/* Namela News & Updates. Builds on assets/css/style.css: uses its colours,
+   fonts, .card, .card-tag, .card-link and .btn classes. Nothing here changes
+   existing elements; every selector is scoped to .news-* classes. */
+
+.news-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 0 0 1.6rem;
+  padding: 0;
+}
+.news-tab {
+  flex: 0 0 auto;
+  font-family: var(--heading);
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--olive);
+  background: var(--paper);
+  border: 2px solid var(--olive);
+  border-radius: 999px;
+  padding: 0.5rem 1.1rem;
+  cursor: pointer;
+  transition: background 0.18s ease, color 0.18s ease;
+}
+.news-tab:hover { background: var(--cream); }
+@media (max-width: 759px) {
+  .news-tabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+    margin-left: -4%;
+    margin-right: -4%;
+    padding: 0.2rem 4% 0.6rem;
+  }
+}
+.news-tab[aria-selected="true"] { background: var(--olive); color: #fff; }
+.news-tab:focus-visible,
+.news-filters select:focus-visible,
+.news-filters input:focus-visible,
+.news-card a:focus-visible { outline: 3px solid var(--terra); outline-offset: 2px; }
+
+.news-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+@media (min-width: 760px) {
+  .news-grid { grid-template-columns: repeat(2, 1fr); }
+}
+.news-page .news-grid { grid-template-columns: 1fr; }
+@media (min-width: 900px) {
+  .news-page .news-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+.news-card { display: flex; flex-direction: column; }
+.news-card .card-tag { align-self: flex-start; }
+.news-card h3 { font-size: clamp(1.1rem, 2vw, 1.3rem); line-height: 1.3; }
+.news-card h3 a { color: var(--ink); text-decoration: none; }
+.news-card h3 a:hover { color: var(--terra); text-decoration: underline; }
+.news-card .news-meta {
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+  margin-bottom: 0.7rem;
+}
+.news-card .news-action {
+  margin-top: 0.8rem;
+  padding: 0.7rem 0.9rem;
+  background: var(--gold-wash);
+  border-left: 4px solid var(--gold);
+  border-radius: 6px;
+  color: var(--ink);
+  font-size: 0.95rem;
+}
+.news-card .news-flag {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: bold;
+  color: var(--terra);
+  margin-left: 0.35rem;
+}
+.news-card .card-link { margin-top: auto; padding-top: 1rem; color: var(--terra); }
+.news-card .card-link.news-radar { color: var(--olive); padding-top: 0.4rem; margin-top: 0; }
+.news-card .news-links { margin-top: auto; display: flex; flex-direction: column; }
+
+.news-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  margin-top: 1.8rem;
+}
+.news-updated { font-size: 0.9rem; color: var(--ink-soft); margin: 0; }
+.news-notice {
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+  max-width: 62ch;
+  margin: 1.2rem 0 0;
+}
+.news-stale {
+  background: var(--terra-wash);
+  border: 1px solid var(--terra);
+  color: var(--ink);
+  border-radius: 8px;
+  padding: 0.7rem 1rem;
+  margin: 0 0 1.4rem;
+  font-size: 0.95rem;
+}
+
+/* News page */
+.news-filters {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.9rem 1.2rem;
+  background: var(--paper);
+  border: 2px solid var(--olive);
+  border-radius: var(--radius);
+  padding: 1.3rem 1.4rem;
+  margin-bottom: 1.6rem;
+}
+@media (min-width: 640px) { .news-filters { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1000px) { .news-filters { grid-template-columns: 2fr repeat(4, 1fr); } }
+.news-filters label {
+  display: block;
+  font-family: var(--heading);
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: var(--olive);
+  margin-bottom: 0.3rem;
+}
+.news-filters input,
+.news-filters select {
+  width: 100%;
+  font: inherit;
+  font-size: 1rem;
+  color: var(--ink);
+  background: #fff;
+  border: 1.5px solid var(--line);
+  border-radius: 8px;
+  padding: 0.55rem 0.7rem;
+}
+.news-count { font-size: 0.95rem; color: var(--ink-soft); margin: 0 0 1rem; }
+.news-more { margin-top: 1.8rem; text-align: center; }
+.news-empty {
+  background: var(--paper);
+  border: 2px dashed var(--line);
+  border-radius: var(--radius);
+  padding: 1.6rem;
+  color: var(--ink-soft);
+}
