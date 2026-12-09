@@ -526,8 +526,8 @@
    "type": "newsroom",
    "tier": 2,
    "reliability": "high",
-   "method": "rss",
-   "feed": "https://groundup.org.za/feed/",
+   "method": "page",
+   "feed": null,
    "feedVerified": null,
    "geo": "ZA",
    "categories": [
@@ -536,7 +536,8 @@
     "youth",
     "funding"
    ],
-   "status": "active"
+   "status": "active",
+   "notes": "Feed address returned 404 on 2026-12-09; checked by page and search instead."
   },
   {
    "id": "sabc",
@@ -545,8 +546,8 @@
    "type": "newsroom",
    "tier": 2,
    "reliability": "high",
-   "method": "rss",
-   "feed": "https://www.sabcnews.com/sabcnews/feed/",
+   "method": "page",
+   "feed": null,
    "feedVerified": null,
    "geo": "ZA",
    "categories": [
@@ -558,7 +559,8 @@
     "careers",
     "digital"
    ],
-   "status": "active"
+   "status": "active",
+   "notes": "robots.txt does not allow automated feed reading (checked 2026-12-09); checked by page and search instead."
   },
   {
    "id": "dailymaverick",
@@ -569,7 +571,7 @@
    "reliability": "high",
    "method": "rss",
    "feed": "https://www.dailymaverick.co.za/dmrss/",
-   "feedVerified": null,
+   "feedVerified": "2026-12-09",
    "geo": "ZA",
    "categories": [
     "ngo",
@@ -590,8 +592,8 @@
    "type": "newsroom",
    "tier": 2,
    "reliability": "high",
-   "method": "rss",
-   "feed": "https://mg.co.za/feed/",
+   "method": "page",
+   "feed": null,
    "feedVerified": null,
    "geo": "ZA",
    "categories": [
@@ -604,7 +606,7 @@
     "digital"
    ],
    "status": "active",
-   "notes": "Sponsored content is labelled; never treat it as news."
+   "notes": "Sponsored content is labelled; never treat it as news. Feed address returned 404 on 2026-12-09; checked by page and search instead."
   },
   {
    "id": "news24",
@@ -613,8 +615,8 @@
    "type": "newsroom",
    "tier": 2,
    "reliability": "high",
-   "method": "rss",
-   "feed": "https://feeds.news24.com/articles/news24/SouthAfrica/rss",
+   "method": "page",
+   "feed": null,
    "feedVerified": null,
    "geo": "ZA",
    "categories": [
@@ -627,7 +629,7 @@
     "digital"
    ],
    "status": "active",
-   "notes": "Some articles are for subscribers only; use only what is free to read."
+   "notes": "Some articles are for subscribers only; use only what is free to read. robots.txt does not allow automated feed reading (checked 2026-12-09); checked by page and search instead."
   },
   {
    "id": "conversation-africa",
@@ -638,7 +640,7 @@
    "reliability": "high",
    "method": "rss",
    "feed": "https://theconversation.com/africa/articles.atom",
-   "feedVerified": null,
+   "feedVerified": "2026-12-09",
    "geo": "Africa",
    "categories": [
     "education",
@@ -654,15 +656,16 @@
    "type": "specialist",
    "tier": 2,
    "reliability": "high",
-   "method": "rss",
-   "feed": "https://www.universityworldnews.com/rss.php",
+   "method": "page",
+   "feed": null,
    "feedVerified": null,
    "geo": "Africa",
    "categories": [
     "education",
     "bursaries"
    ],
-   "status": "active"
+   "status": "active",
+   "notes": "Feed address returned 404 on 2026-12-09; checked by page and search instead."
   },
   {
    "id": "ngopulse",
@@ -671,15 +674,16 @@
    "type": "specialist",
    "tier": 3,
    "reliability": "medium",
-   "method": "rss",
-   "feed": "https://www.ngopulse.org/rss.xml",
+   "method": "page",
+   "feed": null,
    "feedVerified": null,
    "geo": "ZA",
    "categories": [
     "ngo",
     "funding"
    ],
-   "status": "active"
+   "status": "active",
+   "notes": "Feed address returned 404 on 2026-12-09; checked by page and search instead."
   },
   {
    "id": "mybroadband",
@@ -688,14 +692,15 @@
    "type": "specialist",
    "tier": 3,
    "reliability": "medium",
-   "method": "rss",
-   "feed": "https://mybroadband.co.za/news/feed",
+   "method": "page",
+   "feed": null,
    "feedVerified": null,
    "geo": "ZA",
    "categories": [
     "digital"
    ],
-   "status": "active"
+   "status": "active",
+   "notes": "robots.txt does not allow automated feed reading (checked 2026-12-09); checked by page and search instead."
   },
   {
    "id": "techcentral",
@@ -706,7 +711,7 @@
    "reliability": "medium",
    "method": "rss",
    "feed": "https://techcentral.co.za/feed/",
-   "feedVerified": null,
+   "feedVerified": "2026-12-09",
    "geo": "ZA",
    "categories": [
     "digital"

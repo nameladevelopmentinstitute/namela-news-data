@@ -1,8 +1,39 @@
 {
  "schema": 1,
- "updated": "2026-12-09T20:30:00+02:00",
+ "updated": "2026-12-09T21:10:00+02:00",
  "nextDue": "2026-12-12T07:19:00+02:00",
  "items": [
+  {
+   "id": "2026-12-09-icasa-thusong-centres-connectivity",
+   "headline": "171 Thusong Service Centres to get internet and public Wi-Fi",
+   "originalHeadline": "ICASA approves internet connectivity for 171 Thusong Service Centres",
+   "publisher": "SAnews",
+   "source": "sanews",
+   "url": "https://www.sanews.gov.za/south-africa/icasa-approves-internet-connectivity-171-thusong-service-centres",
+   "published": "2026-12-09",
+   "eventDate": null,
+   "added": "2026-12-09",
+   "checked": "2026-12-09",
+   "category": "digital",
+   "categories": [
+    "digital",
+    "ngo"
+   ],
+   "geo": "ZA",
+   "audience": [
+    "community",
+    "ngos",
+    "youth"
+   ],
+   "summary": "ICASA has approved changes to Telkom's universal service obligations that require it to connect 171 Thusong Service Centres to the internet at a minimum of 30 Mbps, each with a public Wi-Fi hotspot. Thusong centres are one-stop offices for services such as IDs, certificates, UIF applications and computer training. Telkom must submit a rollout plan within six months, and all centres must be connected within three years. The aim is to make online government and learning services easier to reach.",
+   "action": "Ask your nearest Thusong centre when its connection is planned.",
+   "deadline": null,
+   "radar": null,
+   "status": "active",
+   "correction": null,
+   "method": "ai",
+   "also": []
+  },
   {
    "id": "2026-12-04-nsfas-continuing-students-first",
    "headline": "NSFAS will fund continuing students first in 2027",

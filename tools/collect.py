@@ -37,16 +37,16 @@ KEYWORDS = {
             "early childhood", "ecd", "community development", "volunteer", "charity", "charities"],
     "education": ["school", "learner", "matric", "nsc", "teacher", "university", "universities", "tvet",
                   "college", "curriculum", "education", "umalusi", "admission", "literacy", "numeracy"],
-    "youth": ["youth", "young people", "children", "child", "learners", "neet", "career guidance",
+    "youth": ["youth", "young people", "children", "learners", "neet", "career guidance",
               "subject choice", "student"],
     "bursaries": ["bursary", "bursaries", "nsfas", "scholarship", "student funding", "funza lushaka",
                   "study grant", "financial aid"],
-    "funding": ["grant", "funding", "call for proposals", "lotteries", "csi", "donor", "foundation",
+    "funding": ["grant", "funding", "call for proposals", "lotteries", "csi", "donor", "donors",
                 "fund", "philanthrop"],
     "careers": ["learnership", "internship", "apprentice", "seta", "skills", "unemployment", "jobs",
                 "employment", "graduate programme", "labour market", "entrepreneur"],
     "digital": ["digital", "connectivity", "broadband", "internet", "data costs", "edtech", "coding",
-                "artificial intelligence", " ai ", "online learning", "devices", "wi-fi", "wifi"],
+                "artificial intelligence", "AI", "online learning", "devices", "wi-fi", "wifi"],
 }
 TRACKING = re.compile(r"^(utm_|fbclid|gclid|mc_)")
 
@@ -155,9 +155,13 @@ def allowed(url, cache):
     return cache[base].can_fetch(UA, url)
 
 
+PATTERNS = {c: re.compile(r"\b(" + "|".join(re.escape(w.strip()) for w in words) + r")", re.I)
+            for c, words in KEYWORDS.items()}
+
+
 def categorise(item):
-    hay = f" {item['title']} {item['excerpt']} ".lower()
-    return [c for c, words in KEYWORDS.items() if any(w in hay for w in words)]
+    hay = f"{item['title']} {item['excerpt']}"
+    return [c for c, rx in PATTERNS.items() if rx.search(hay)]
 
 
 def main():

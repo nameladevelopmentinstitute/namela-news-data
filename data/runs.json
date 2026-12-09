@@ -2,12 +2,12 @@
  "runs": [
   {
    "id": "2026-12-09-initial",
-   "at": "2026-12-09T20:30:00+02:00",
+   "at": "2026-12-09T21:10:00+02:00",
    "kind": "initial",
    "outcome": "published",
    "window": "2026-11-09 to 2026-12-09",
    "candidates": null,
-   "added": 4,
+   "added": 5,
    "updated": 0,
    "removed": 0,
    "rejected": 0,
@@ -20,10 +20,11 @@
     "nlc",
     "dsd",
     "dcdt",
-    "statssa"
+    "statssa",
+    "techcentral"
    ],
    "sourcesFailed": [],
-   "notes": "First publication, researched and verified by hand. Funding and Digital Inclusion had no verifiable item from the last 30 days, so those categories are empty."
+   "notes": "First publication, researched and verified by hand, plus one item from the first collector run (SAnews feed). Funding had no verifiable item from the last 30 days, so that category is empty."
   }
  ]
 }
