@@ -10,7 +10,7 @@ Work in South African time (Africa/Johannesburg) throughout.
 
 1. Read `data/latest.json` and `data/runs.json`.
 2. A full run is due when any of these is true:
-   - at least 66 hours have passed since `updated` in `data/latest.json`;
+   - at least 66 hours have passed since `updated` in `data/latest.json`, or it is less than one hour before `nextDue` (or later);
    - the last entry in `data/runs.json` has outcome `failed`, `partial` or `not_published`;
    - the task prompt includes the word **force**, or gives you a specific article to add.
 3. If no full run is due, change nothing, commit nothing, and report one line: `Not due. Last published <updated>. Next due <nextDue>.` Then stop.
