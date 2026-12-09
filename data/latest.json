@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-09T21:10:00+02:00",
+ "updated": "2026-12-09T21:13:13+02:00",
  "nextDue": "2026-12-12T07:19:00+02:00",
  "items": [
   {
@@ -27,6 +27,36 @@
    ],
    "summary": "ICASA has approved changes to Telkom's universal service obligations that require it to connect 171 Thusong Service Centres to the internet at a minimum of 30 Mbps, each with a public Wi-Fi hotspot. Thusong centres are one-stop offices for services such as IDs, certificates, UIF applications and computer training. Telkom must submit a rollout plan within six months, and all centres must be connected within three years. The aim is to make online government and learning services easier to reach.",
    "action": "Ask your nearest Thusong centre when its connection is planned.",
+   "deadline": null,
+   "radar": null,
+   "status": "active",
+   "correction": null,
+   "method": "ai",
+   "also": []
+  },
+  {
+   "id": "2026-12-07-ec-schools-funding-case-postponed",
+   "headline": "Eastern Cape schools' R1.1 billion funding case postponed to January",
+   "originalHeadline": "EC education department misses deadline in underspending court case",
+   "publisher": "GroundUp",
+   "source": "groundup",
+   "url": "https://groundup.org.za/article/ec-education-department-misses-deadline-in-underspending-court-case/",
+   "published": "2026-12-07",
+   "eventDate": "2027-01-15",
+   "added": "2026-12-09",
+   "checked": "2026-12-09",
+   "category": "education",
+   "categories": [
+    "education"
+   ],
+   "geo": "ZA",
+   "audience": [
+    "educators",
+    "parents",
+    "community"
+   ],
+   "summary": "Eleven school governing bodies and the Makhanda Circle of Unity are suing the Eastern Cape Department of Education for withholding 40% of every public school's allocation this financial year, about R1.1 billion. The department filed its court papers late, and the Makhanda High Court has postponed the case to 15 January 2027. The schools want the money paid by 31 March 2027. Preliminary 2027/28 budgets would fund no-fee schools at only 57% of the national target.",
+   "action": null,
    "deadline": null,
    "radar": null,
    "status": "active",

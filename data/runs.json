@@ -25,6 +25,44 @@
    ],
    "sourcesFailed": [],
    "notes": "First publication, researched and verified by hand, plus one item from the first collector run (SAnews feed). Funding had no verifiable item from the last 30 days, so that category is empty."
+  },
+  {
+   "id": "2026-12-09-run",
+   "at": "2026-12-09T21:13:13+02:00",
+   "kind": "scheduled",
+   "outcome": "published",
+   "window": "2026-12-06 to 2026-12-09",
+   "candidates": 27,
+   "added": 1,
+   "updated": 0,
+   "removed": 0,
+   "rejected": 26,
+   "duplicates": 1,
+   "sourcesChecked": [
+    "sanews",
+    "govza",
+    "dbe",
+    "dhet",
+    "dsd",
+    "nsfas",
+    "nyda",
+    "nlc",
+    "sars",
+    "statssa",
+    "fsdoe",
+    "pmg",
+    "groundup",
+    "sabc",
+    "techcentral",
+    "conversation-africa",
+    "dailymaverick",
+    "ufs",
+    "cut"
+   ],
+   "sourcesFailed": [
+    "sabc"
+   ],
+   "notes": "Forced run requested by Lethabo. Added one GroundUp item. Rejected the rest of the collector leads as opinion, out of scope or outside the window. DBE statement of 7 December that school meals for about 9.7 million learners are protected in 2027 was found only via Scrolla, Inside Education and other unregistered outlets; SABC News could not be fetched. SARS Tax Exempt Institutions Connect Issue 13 (3 December) fell before the window. Three current items could not be reopened this run because the fetch tool refused them; they were verified at 21:10 today."
   }
  ]
 }
