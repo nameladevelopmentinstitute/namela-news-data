@@ -1,0 +1,126 @@
+{
+ "month": "2026-12",
+ "items": [
+  {
+   "id": "2026-12-04-nsfas-continuing-students-first",
+   "headline": "NSFAS will fund continuing students first in 2027",
+   "originalHeadline": "NSFAS to prioritise continuing students in 2027 funding allocations",
+   "publisher": "SAnews",
+   "source": "sanews",
+   "url": "https://www.sanews.gov.za/node/86134",
+   "published": "2026-12-04",
+   "eventDate": null,
+   "added": "2026-12-09",
+   "checked": "2026-12-09",
+   "category": "bursaries",
+   "categories": [
+    "bursaries",
+    "education"
+   ],
+   "geo": "ZA",
+   "audience": [
+    "learners",
+    "students",
+    "parents"
+   ],
+   "summary": "NSFAS will first set aside full funding for continuing students who still qualify, and then allocate what remains to first-time applicants, the Deputy Minister of Higher Education told Parliament. The scheme faces a growing shortfall, and its revised budget brought no extra money. Some first-time applicants may not hear by the 10 December target, but anyone refused by then will be told that day. Everyone else should receive a status before matric results come out on 12 January.",
+   "action": "First-time applicants: check your status on myNSFAS. If you are refused, the appeal period starts on the day you are told.",
+   "deadline": null,
+   "radar": null,
+   "status": "active",
+   "correction": null,
+   "method": "ai",
+   "also": []
+  },
+  {
+   "id": "2026-12-02-aml-bill-npo-concerns",
+   "headline": "NPOs raise concerns about anti-money laundering bill in Parliament",
+   "originalHeadline": "General Laws (Anti-Money Laundering and Combating of Terrorism Financing) A/B: public hearings",
+   "publisher": "Parliamentary Monitoring Group",
+   "source": "pmg",
+   "url": "https://pmg.org.za/committee-meeting/44183/",
+   "published": "2026-12-02",
+   "eventDate": null,
+   "added": "2026-12-09",
+   "checked": "2026-12-09",
+   "category": "ngo",
+   "categories": [
+    "ngo"
+   ],
+   "geo": "ZA",
+   "audience": [
+    "ngos"
+   ],
+   "summary": "Non-profit organisations told Parliament's Select Committee on Finance that the anti-money laundering amendment bill treats administrative slips as harshly as serious offences. The bill would make registration compulsory for NPOs working across borders, with penalties of up to R1 million, five years in prison, or both. Submissions also linked much non-compliance to problems with the Department of Social Development's online reporting system. The committee planned to hear government's responses on 4 December.",
+   "action": "Make sure your NPO registration and annual reports are up to date on the Department of Social Development's system.",
+   "deadline": null,
+   "radar": null,
+   "status": "active",
+   "correction": null,
+   "method": "ai",
+   "also": []
+  },
+  {
+   "id": "2026-11-25-matric-2026-results-dates",
+   "headline": "Class of 2026 matric results will be announced on 11 January",
+   "originalHeadline": "DBE briefs Portfolio Committee on Higher Education on the release of the 2026 NSC examination results",
+   "publisher": "Department of Basic Education",
+   "source": "dbe",
+   "url": "https://www.education.gov.za/ArchivedDocuments/ArchivedArticles/NSCExaminationReleaseMeasures.aspx",
+   "published": "2026-11-25",
+   "eventDate": "2027-01-11",
+   "added": "2026-12-09",
+   "checked": "2026-12-09",
+   "category": "education",
+   "categories": [
+    "education",
+    "youth"
+   ],
+   "geo": "ZA",
+   "audience": [
+    "learners",
+    "parents",
+    "educators"
+   ],
+   "summary": "The Minister of Basic Education will announce the 2026 National Senior Certificate results on 11 January 2027, and provinces release them the next day, after Umalusi approves them on 7 January. Almost a million candidates wrote, the largest group so far. Learners who qualify for university but have no place can use the Central Application Clearing House. Those who need better results can turn to the Second Chance Matric Programme.",
+   "action": "Keep your examination number safe, and plan where you will apply if you do not get a place.",
+   "deadline": null,
+   "radar": null,
+   "status": "active",
+   "correction": null,
+   "method": "ai",
+   "also": []
+  },
+  {
+   "id": "2026-11-10-qlfs-q3-2026-unemployment",
+   "headline": "Unemployment edges up to 33.7% in the third quarter",
+   "originalHeadline": "Unemployment marginally increases in third quarter",
+   "publisher": "SAnews",
+   "source": "sanews",
+   "url": "https://www.sanews.gov.za/node/85558",
+   "published": "2026-11-10",
+   "eventDate": null,
+   "added": "2026-12-09",
+   "checked": "2026-12-09",
+   "category": "careers",
+   "categories": [
+    "careers",
+    "youth"
+   ],
+   "geo": "ZA",
+   "audience": [
+    "youth",
+    "jobseekers",
+    "educators"
+   ],
+   "summary": "South Africa's official unemployment rate rose slightly to 33.7% in the third quarter of 2026, according to Stats SA's latest labour force survey. Employment grew by 101 000 to 16.8 million, but the number of unemployed people also rose, by 97 000 to 8.6 million. Unemployment among people aged 15 to 34 eased to 47.3%. The number of discouraged work-seekers increased to 3.7 million.",
+   "action": null,
+   "deadline": null,
+   "radar": null,
+   "status": "active",
+   "correction": null,
+   "method": "ai",
+   "also": []
+  }
+ ]
+}

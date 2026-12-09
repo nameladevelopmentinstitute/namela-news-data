@@ -1,0 +1,22 @@
+name: Validate news data
+
+# Re-checks the data after every change. If this fails, GitHub emails the
+# account owner; fix the data or revert the commit.
+on:
+  push:
+    paths:
+      - "data/**"
+      - "tools/**"
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/validate.py

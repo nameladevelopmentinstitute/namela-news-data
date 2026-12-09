@@ -1,0 +1,717 @@
+{
+ "schema": 1,
+ "updated": "2026-12-09",
+ "note": "Approved sources. Items from sources with status active are published automatically once they pass every check in NEWS-RESEARCH.md. Feed health is recorded separately in data/feed-status.json.",
+ "sources": [
+  {
+   "id": "sanews",
+   "name": "SAnews (GCIS)",
+   "url": "https://www.sanews.gov.za",
+   "type": "government_news",
+   "tier": 1,
+   "reliability": "high",
+   "method": "rss",
+   "feed": "https://www.sanews.gov.za/rss.xml",
+   "feedVerified": "2026-12-09",
+   "geo": "ZA",
+   "categories": [
+    "ngo",
+    "education",
+    "youth",
+    "bursaries",
+    "funding",
+    "careers",
+    "digital"
+   ],
+   "status": "active"
+  },
+  {
+   "id": "govza",
+   "name": "South African Government (gov.za)",
+   "url": "https://www.gov.za/news",
+   "type": "government",
+   "tier": 1,
+   "reliability": "high",
+   "method": "page",
+   "feed": null,
+   "feedVerified": null,
+   "geo": "ZA",
+   "categories": [
+    "ngo",
+    "education",
+    "youth",
+    "bursaries",
+    "funding",
+    "careers",
+    "digital"
+   ],
+   "status": "active"
+  },
+  {
+   "id": "dbe",
+   "name": "Department of Basic Education",
+   "url": "https://www.education.gov.za",
+   "type": "government",
+   "tier": 1,
+   "reliability": "high",
+   "method": "page",
+   "feed": null,
+   "feedVerified": null,
+   "geo": "ZA",
+   "categories": [
+    "education",
+    "youth",
+    "digital"
+   ],
+   "status": "active"
+  },
+  {
+   "id": "dhet",
+   "name": "Department of Higher Education and Training",
+   "url": "https://www.dhet.gov.za",
+   "type": "government",
+   "tier": 1,
+   "reliability": "high",
+   "method": "page",
+   "feed": null,
+   "feedVerified": null,
+   "geo": "ZA",
+   "categories": [
+    "education",
+    "bursaries",
+    "careers"
+   ],
+   "status": "active"
+  },
+  {
+   "id": "dsd",
+   "name": "Department of Social Development",
+   "url": "https://www.dsd.gov.za",
+   "type": "government",
+   "tier": 1,
+   "reliability": "high",
+   "method": "page",
+   "feed": null,
+   "feedVerified": null,
+   "geo": "ZA",
+   "categories": [
+    "ngo",
+    "youth"
+   ],
+   "status": "active"
+  },
+  {
+   "id": "del",
+   "name": "Department of Employment and Labour",
+   "url": "https://www.labour.gov.za",
+   "type": "government",
+   "tier": 1,
+   "reliability": "high",
+   "method": "page",
+   "feed": null,
+   "feedVerified": null,
+   "geo": "ZA",
+   "categories": [
+    "careers",
+    "youth"
+   ],
+   "status": "active"
+  },
+  {
+   "id": "dcdt",
+   "name": "Department of Communications and Digital Technologies",
+   "url": "https://www.dcdt.gov.za",
+   "type": "government",
+   "tier": 1,
+   "reliability": "high",
+   "method": "page",
+   "feed": null,
+   "feedVerified": null,
+   "geo": "ZA",
+   "categories": [
+    "digital"
+   ],
+   "status": "active"
+  },
+  {
+   "id": "statssa",
+   "name": "Statistics South Africa",
+   "url": "https://www.statssa.gov.za",
+   "type": "government",
+   "tier": 1,
+   "reliability": "high",
+   "method": "page",
+   "feed": null,
+   "feedVerified": null,
+   "geo": "ZA",
+   "categories": [
+    "careers",
+    "youth",
+    "education"
+   ],
+   "status": "active"
+  },
+  {
+   "id": "nsfas",
+   "name": "National Student Financial Aid Scheme",
+   "url": "https://www.nsfas.org.za",
+   "type": "public_entity",
+   "tier": 1,
+   "reliability": "high",
+   "method": "page",
+   "feed": null,
+   "feedVerified": null,
+   "geo": "ZA",
+   "categories": [
+    "bursaries",
+    "education"
+   ],
+   "status": "active"
+  },
+  {
+   "id": "nyda",
+   "name": "National Youth Development Agency",
+   "url": "https://www.nyda.gov.za",
+   "type": "public_entity",
+   "tier": 1,
+   "reliability": "high",
+   "method": "page",
+   "feed": null,
+   "feedVerified": null,
+   "geo": "ZA",
+   "categories": [
+    "youth",
+    "careers",
+    "funding"
+   ],
+   "status": "active"
+  },
+  {
+   "id": "nlc",
+   "name": "National Lotteries Commission",
+   "url": "https://www.nlcsa.org.za",
+   "type": "public_entity",
+   "tier": 1,
+   "reliability": "high",
+   "method": "page",
+   "feed": null,
+   "feedVerified": null,
+   "geo": "ZA",
+   "categories": [
+    "funding",
+    "ngo"
+   ],
+   "status": "active"
+  },
+  {
+   "id": "sars",
+   "name": "South African Revenue Service (PBO and Section 18A)",
+   "url": "https://www.sars.gov.za",
+   "type": "public_entity",
+   "tier": 1,
+   "reliability": "high",
+   "method": "page",
+   "feed": null,
+   "feedVerified": null,
+   "geo": "ZA",
+   "categories": [
+    "ngo"
+   ],
+   "status": "active"
+  },
+  {
+   "id": "cipc",
+   "name": "Companies and Intellectual Property Commission",
+   "url": "https://www.cipc.co.za",
+   "type": "public_entity",
+   "tier": 1,
+   "reliability": "high",
+   "method": "page",
+   "feed": null,
+   "feedVerified": null,
+   "geo": "ZA",
+   "categories": [
+    "ngo"
+   ],
+   "status": "active"
+  },
+  {
+   "id": "inforeg",
+   "name": "Information Regulator",
+   "url": "https://inforegulator.org.za",
+   "type": "public_entity",
+   "tier": 1,
+   "reliability": "high",
+   "method": "page",
+   "feed": null,
+   "feedVerified": null,
+   "geo": "ZA",
+   "categories": [
+    "ngo",
+    "digital"
+   ],
+   "status": "active"
+  },
+  {
+   "id": "umalusi",
+   "name": "Umalusi",
+   "url": "https://www.umalusi.org.za",
+   "type": "public_entity",
+   "tier": 1,
+   "reliability": "high",
+   "method": "page",
+   "feed": null,
+   "feedVerified": null,
+   "geo": "ZA",
+   "categories": [
+    "education"
+   ],
+   "status": "active"
+  },
+  {
+   "id": "fsdoe",
+   "name": "Free State Department of Education",
+   "url": "https://www.fseducation.gov.za",
+   "type": "provincial_government",
+   "tier": 1,
+   "reliability": "high",
+   "method": "page",
+   "feed": null,
+   "feedVerified": null,
+   "geo": "ZA-FS",
+   "categories": [
+    "education",
+    "youth"
+   ],
+   "status": "active"
+  },
+  {
+   "id": "etdpseta",
+   "name": "ETDP SETA",
+   "url": "https://www.etdpseta.org.za",
+   "type": "seta",
+   "tier": 1,
+   "reliability": "high",
+   "method": "page",
+   "feed": null,
+   "feedVerified": null,
+   "geo": "ZA",
+   "categories": [
+    "careers",
+    "education",
+    "ngo"
+   ],
+   "status": "active"
+  },
+  {
+   "id": "mictseta",
+   "name": "MICT SETA",
+   "url": "https://www.mict.org.za",
+   "type": "seta",
+   "tier": 1,
+   "reliability": "high",
+   "method": "page",
+   "feed": null,
+   "feedVerified": null,
+   "geo": "ZA",
+   "categories": [
+    "careers",
+    "digital"
+   ],
+   "status": "active"
+  },
+  {
+   "id": "serviceseta",
+   "name": "Services SETA",
+   "url": "https://www.serviceseta.org.za",
+   "type": "seta",
+   "tier": 1,
+   "reliability": "high",
+   "method": "page",
+   "feed": null,
+   "feedVerified": null,
+   "geo": "ZA",
+   "categories": [
+    "careers"
+   ],
+   "status": "active"
+  },
+  {
+   "id": "parliament",
+   "name": "Parliament of South Africa",
+   "url": "https://www.parliament.gov.za",
+   "type": "legislature",
+   "tier": 1,
+   "reliability": "high",
+   "method": "page",
+   "feed": null,
+   "feedVerified": null,
+   "geo": "ZA",
+   "categories": [
+    "ngo",
+    "education",
+    "youth",
+    "bursaries",
+    "funding",
+    "careers",
+    "digital"
+   ],
+   "status": "active"
+  },
+  {
+   "id": "ufs",
+   "name": "University of the Free State",
+   "url": "https://www.ufs.ac.za",
+   "type": "university",
+   "tier": 1,
+   "reliability": "high",
+   "method": "page",
+   "feed": null,
+   "feedVerified": null,
+   "geo": "ZA-FS",
+   "categories": [
+    "education",
+    "bursaries"
+   ],
+   "status": "active"
+  },
+  {
+   "id": "cut",
+   "name": "Central University of Technology",
+   "url": "https://www.cut.ac.za",
+   "type": "university",
+   "tier": 1,
+   "reliability": "high",
+   "method": "page",
+   "feed": null,
+   "feedVerified": null,
+   "geo": "ZA-FS",
+   "categories": [
+    "education",
+    "careers"
+   ],
+   "status": "active"
+  },
+  {
+   "id": "unicef-za",
+   "name": "UNICEF South Africa",
+   "url": "https://www.unicef.org/southafrica",
+   "type": "international_organisation",
+   "tier": 1,
+   "reliability": "high",
+   "method": "page",
+   "feed": null,
+   "feedVerified": null,
+   "geo": "ZA",
+   "categories": [
+    "youth",
+    "education",
+    "ngo"
+   ],
+   "status": "active"
+  },
+  {
+   "id": "unesco",
+   "name": "UNESCO",
+   "url": "https://www.unesco.org",
+   "type": "international_organisation",
+   "tier": 1,
+   "reliability": "high",
+   "method": "page",
+   "feed": null,
+   "feedVerified": null,
+   "geo": "International",
+   "categories": [
+    "education",
+    "digital"
+   ],
+   "status": "active"
+  },
+  {
+   "id": "sadc",
+   "name": "Southern African Development Community",
+   "url": "https://www.sadc.int",
+   "type": "international_organisation",
+   "tier": 1,
+   "reliability": "high",
+   "method": "page",
+   "feed": null,
+   "feedVerified": null,
+   "geo": "SADC",
+   "categories": [
+    "education",
+    "youth"
+   ],
+   "status": "active"
+  },
+  {
+   "id": "au",
+   "name": "African Union",
+   "url": "https://au.int",
+   "type": "international_organisation",
+   "tier": 1,
+   "reliability": "high",
+   "method": "page",
+   "feed": null,
+   "feedVerified": null,
+   "geo": "Africa",
+   "categories": [
+    "education",
+    "youth"
+   ],
+   "status": "active"
+  },
+  {
+   "id": "harambee",
+   "name": "Harambee Youth Employment Accelerator",
+   "url": "https://www.harambee.co.za",
+   "type": "non_profit",
+   "tier": 2,
+   "reliability": "high",
+   "method": "page",
+   "feed": null,
+   "feedVerified": null,
+   "geo": "ZA",
+   "categories": [
+    "careers",
+    "youth"
+   ],
+   "status": "active"
+  },
+  {
+   "id": "dgmt",
+   "name": "DG Murray Trust",
+   "url": "https://dgmt.co.za",
+   "type": "foundation",
+   "tier": 2,
+   "reliability": "high",
+   "method": "page",
+   "feed": null,
+   "feedVerified": null,
+   "geo": "ZA",
+   "categories": [
+    "funding",
+    "youth",
+    "ngo"
+   ],
+   "status": "active"
+  },
+  {
+   "id": "pmg",
+   "name": "Parliamentary Monitoring Group",
+   "url": "https://pmg.org.za",
+   "type": "parliamentary_monitor",
+   "tier": 2,
+   "reliability": "high",
+   "method": "page",
+   "feed": null,
+   "feedVerified": null,
+   "geo": "ZA",
+   "categories": [
+    "ngo",
+    "education",
+    "youth",
+    "bursaries",
+    "funding",
+    "careers",
+    "digital"
+   ],
+   "status": "active",
+   "notes": "Committee meeting reports and replies to parliamentary questions."
+  },
+  {
+   "id": "groundup",
+   "name": "GroundUp",
+   "url": "https://groundup.org.za",
+   "type": "newsroom",
+   "tier": 2,
+   "reliability": "high",
+   "method": "rss",
+   "feed": "https://groundup.org.za/feed/",
+   "feedVerified": null,
+   "geo": "ZA",
+   "categories": [
+    "ngo",
+    "education",
+    "youth",
+    "funding"
+   ],
+   "status": "active"
+  },
+  {
+   "id": "sabc",
+   "name": "SABC News",
+   "url": "https://www.sabcnews.com",
+   "type": "newsroom",
+   "tier": 2,
+   "reliability": "high",
+   "method": "rss",
+   "feed": "https://www.sabcnews.com/sabcnews/feed/",
+   "feedVerified": null,
+   "geo": "ZA",
+   "categories": [
+    "ngo",
+    "education",
+    "youth",
+    "bursaries",
+    "funding",
+    "careers",
+    "digital"
+   ],
+   "status": "active"
+  },
+  {
+   "id": "dailymaverick",
+   "name": "Daily Maverick",
+   "url": "https://www.dailymaverick.co.za",
+   "type": "newsroom",
+   "tier": 2,
+   "reliability": "high",
+   "method": "rss",
+   "feed": "https://www.dailymaverick.co.za/dmrss/",
+   "feedVerified": null,
+   "geo": "ZA",
+   "categories": [
+    "ngo",
+    "education",
+    "youth",
+    "bursaries",
+    "funding",
+    "careers",
+    "digital"
+   ],
+   "status": "active",
+   "notes": "Some articles are for members only; use only what is free to read."
+  },
+  {
+   "id": "mg",
+   "name": "Mail & Guardian",
+   "url": "https://mg.co.za",
+   "type": "newsroom",
+   "tier": 2,
+   "reliability": "high",
+   "method": "rss",
+   "feed": "https://mg.co.za/feed/",
+   "feedVerified": null,
+   "geo": "ZA",
+   "categories": [
+    "ngo",
+    "education",
+    "youth",
+    "bursaries",
+    "funding",
+    "careers",
+    "digital"
+   ],
+   "status": "active",
+   "notes": "Sponsored content is labelled; never treat it as news."
+  },
+  {
+   "id": "news24",
+   "name": "News24",
+   "url": "https://www.news24.com",
+   "type": "newsroom",
+   "tier": 2,
+   "reliability": "high",
+   "method": "rss",
+   "feed": "https://feeds.news24.com/articles/news24/SouthAfrica/rss",
+   "feedVerified": null,
+   "geo": "ZA",
+   "categories": [
+    "ngo",
+    "education",
+    "youth",
+    "bursaries",
+    "funding",
+    "careers",
+    "digital"
+   ],
+   "status": "active",
+   "notes": "Some articles are for subscribers only; use only what is free to read."
+  },
+  {
+   "id": "conversation-africa",
+   "name": "The Conversation Africa",
+   "url": "https://theconversation.com/africa",
+   "type": "newsroom",
+   "tier": 2,
+   "reliability": "high",
+   "method": "rss",
+   "feed": "https://theconversation.com/africa/articles.atom",
+   "feedVerified": null,
+   "geo": "Africa",
+   "categories": [
+    "education",
+    "youth",
+    "digital"
+   ],
+   "status": "active"
+  },
+  {
+   "id": "uwn",
+   "name": "University World News (Africa)",
+   "url": "https://www.universityworldnews.com",
+   "type": "specialist",
+   "tier": 2,
+   "reliability": "high",
+   "method": "rss",
+   "feed": "https://www.universityworldnews.com/rss.php",
+   "feedVerified": null,
+   "geo": "Africa",
+   "categories": [
+    "education",
+    "bursaries"
+   ],
+   "status": "active"
+  },
+  {
+   "id": "ngopulse",
+   "name": "NGO Pulse (SANGONeT)",
+   "url": "https://www.ngopulse.org",
+   "type": "specialist",
+   "tier": 3,
+   "reliability": "medium",
+   "method": "rss",
+   "feed": "https://www.ngopulse.org/rss.xml",
+   "feedVerified": null,
+   "geo": "ZA",
+   "categories": [
+    "ngo",
+    "funding"
+   ],
+   "status": "active"
+  },
+  {
+   "id": "mybroadband",
+   "name": "MyBroadband",
+   "url": "https://mybroadband.co.za",
+   "type": "specialist",
+   "tier": 3,
+   "reliability": "medium",
+   "method": "rss",
+   "feed": "https://mybroadband.co.za/news/feed",
+   "feedVerified": null,
+   "geo": "ZA",
+   "categories": [
+    "digital"
+   ],
+   "status": "active"
+  },
+  {
+   "id": "techcentral",
+   "name": "TechCentral",
+   "url": "https://techcentral.co.za",
+   "type": "specialist",
+   "tier": 3,
+   "reliability": "medium",
+   "method": "rss",
+   "feed": "https://techcentral.co.za/feed/",
+   "feedVerified": null,
+   "geo": "ZA",
+   "categories": [
+    "digital"
+   ],
+   "status": "active"
+  }
+ ]
+}
