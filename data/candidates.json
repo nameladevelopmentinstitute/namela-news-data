@@ -1,8 +1,245 @@
 {
- "collected": "2026-12-09T19:37:13+02:00",
+ "collected": "2026-12-10T21:39:57+02:00",
  "windowDays": 10,
  "note": "Written by the collector GitHub Action. Unverified leads for the curator; never shown on the website.",
  "items": [
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "FUNDING CRISIS: Treasury tells NSFAS to live within its budget as it faces R20bn hole",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-10-treasury-tells-nsfas-to-live-within-its-budget-as-it-faces-r20bn-hole/",
+   "published": "2026-12-10T23:33+02:00",
+   "excerpt": "NSFAS owes universities and TVET colleges R20.1bn. Treasury says the shortfall must be met from within the education budget.",
+   "categories": [
+    "education",
+    "bursaries",
+    "funding"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "After The Bell: Roadblocks, retail and fading greetings — the 12 signs of Christmas in Johannesburg",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-10-roadblocks-retail-and-fading-greetings-the-12-signs-of-christmas-in-johannesburg/",
+   "published": "2026-12-10T22:53+02:00",
+   "excerpt": "A festive Johannesburg reflection on roadblocks, subdued spending, AI-driven shopping, disappearing Christmas cards and the enduring value of human connection.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "BANKING ON TECH: AI’s promises and perils are a central theme for banks at global summit",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-10-ais-promises-and-perils-are-a-central-theme-for-banks-at-global-summit/",
+   "published": "2026-12-10T22:41+02:00",
+   "excerpt": "The new technology is presenting both a threat to traditional banks and an opportunity for them to use it internally and be more efficient.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "READY TO GLOW: Gqeberha’s iconic Shark Rock Pier set to shine again after years of darkness",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-10-gqeberhas-iconic-shark-rock-pier-set-to-shine-again-after-years-of-darkness/",
+   "published": "2026-12-10T21:46+02:00",
+   "excerpt": "A community fundraising drive and a Mandela Bay Development Agency partnership will see all 24 lights beneath Gqeberha’s iconic Shark Rock Pier replaced.",
+   "categories": [
+    "funding"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "The Khampepe Commission and the truth about the poisoning of Siphiwo Mthimkulu",
+   "url": "https://www.dailymaverick.co.za/opinionista/2026-12-10-the-khampepe-commission-and-the-truth-about-the-poisoning-of-siphiwo-mthimkulu-1/",
+   "published": "2026-12-10T19:28+02:00",
+   "excerpt": "Decades after student activist Siphiwo Mthimkulu was tortured by Port Elizabeth security police, poisoned with thallium and murdered by apartheid security forces, nobody has been held accountable. Eugene de Kock’s testimony to the Khampepe Commission has reopened questions…",
+   "categories": [
+    "youth"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "techcentral",
+   "publisher": "TechCentral",
+   "title": "Old Mutual gives its tech chief a seat at the top table",
+   "url": "https://techcentral.co.za/dhesen-ramsamy-joins-old-mutual-exco/289435/",
+   "published": "2026-12-10T13:44+02:00",
+   "excerpt": "Dhesen Ramsamy joins Old Mutual's executive committee in January as technology, data and AI move centre stage.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 3
+  },
+  {
+   "source": "sanews",
+   "publisher": "SAnews (GCIS)",
+   "title": "Ramokgopa announces key energy procurement milestones",
+   "url": "https://www.sanews.gov.za/south-africa/ramokgopa-announces-key-energy-procurement-milestones",
+   "published": "2026-12-10T12:59+02:00",
+   "excerpt": "Ramokgopa announces key energy procurement milestones Electricity and Energy Minister, Dr Kgosientsho Ramokgopa, has outlined key energy procurement milestones aimed at accelerating private sector investment in energy and electricity infrastructure, maintaining procurement…",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 1
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "MOTHER TONGUE EDUCATION: Counting on isiXhosa — inside SA’s biggest language experiment",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-10-counting-on-isixhosa-inside-sas-biggest-language-experiment/",
+   "published": "2026-12-10T12:22+02:00",
+   "excerpt": "In deep-rural Bizana in the Eastern Cape, teachers say children understand maths and science better in isiXhosa. The textbooks, the training and the proof are still catching up.",
+   "categories": [
+    "education",
+    "youth"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "ONLY SPECIALS PLEASE: How a Dutch family turned deadly odds into a lot of heart",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-10-how-a-dutch-family-defied-deadly-odds-to-build-a-future-in-hermanus/",
+   "published": "2026-12-10T12:00+02:00",
+   "excerpt": "A heart-tugging business devoted to young people with intellectual disabilities is at the core of a handful of hospitality businesses a Dutch family has developed in coastal Hermanus.",
+   "categories": [
+    "youth"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "techcentral",
+   "publisher": "TechCentral",
+   "title": "Octotel backer AIIM buys hyperscale data centre in Johannesburg",
+   "url": "https://techcentral.co.za/octotel-aiim-hyperscale-data-centre/289415/",
+   "published": "2026-12-10T11:12+02:00",
+   "excerpt": "AIIM has taken control of a 16MW Waterfall City data centre from Vantage Data Centers.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 3
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "Worried by AI data collectors, South Korean publishers team up to negotiate book deals",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-10-worried-by-ai-data-collectors-south-korean-publishers-team-up-to-negotiate-book-deals/",
+   "published": "2026-12-10T10:51+02:00",
+   "excerpt": "South Korea’s largest publishing association said it will launch a platform that will enable publishers to license their works to AI companies, as they try to improve the industry’s position in negotiations with deep-pocketed tech firms.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "sanews",
+   "publisher": "SAnews (GCIS)",
+   "title": "North West Premier, MEC lead anti-GBVF march",
+   "url": "https://www.sanews.gov.za/south-africa/north-west-premier-mec-lead-anti-gbvf-march",
+   "published": "2026-12-10T10:24+02:00",
+   "excerpt": "North West Premier, MEC lead anti-GBVF march North West Premier Lazarus Kagiso Mokgosi and MEC for Social Development, Basetsana Rebecca Sussana Dantjie will today lead a march and prayer against Gender-Based Violence and Femicide (GBVF) in Rustenburg. The march on Thursday is…",
+   "categories": [
+    "ngo"
+   ],
+   "geo": "ZA",
+   "tier": 1
+  },
+  {
+   "source": "techcentral",
+   "publisher": "TechCentral",
+   "title": "Microsoft’s Copilot may be sending your data offshore",
+   "url": "https://techcentral.co.za/microsofts-copilot-data-offshore/289391/",
+   "published": "2026-12-10T08:51+02:00",
+   "excerpt": "South African companies' Microsoft 365 data is stored locally, but the AI that reads it may run elsewhere.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 3
+  },
+  {
+   "source": "techcentral",
+   "publisher": "TechCentral",
+   "title": "‘Biggest shift since piracy’: Spotify cuts jobs despite ‘strong’ business",
+   "url": "https://techcentral.co.za/spotify-job-cuts-biggest-shift-since-piracy/289396/",
+   "published": "2026-12-10T07:51+02:00",
+   "excerpt": "Spotify's co-CEOs say the music industry is going through its biggest shift since the piracy era.",
+   "categories": [
+    "careers"
+   ],
+   "geo": "ZA",
+   "tier": 3
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "Australia calls for global response to wave of AI-fuelled hacks",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-10-australia-calls-for-global-response-to-wave-of-ai-fuelled-hacks/",
+   "published": "2026-12-10T06:55+02:00",
+   "excerpt": "SYDNEY, Dec 10 (Reuters) - Australian Prime Minister Anthony Albanese called on Thursday for a global response to AI-driven cyberattacks after a wave of hacks on some of the country’s best-known companies.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "techcentral",
+   "publisher": "TechCentral",
+   "title": "Address SaaS governance gaps before scaling AI",
+   "url": "https://techcentral.co.za/saas-governance-before-scaling-ai-obsidian/289455/",
+   "published": "2026-12-10T06:55+02:00",
+   "excerpt": "AI makes old permissions easier to find. Obsidian offers five SaaS resilience principles.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 3
+  },
+  {
+   "source": "techcentral",
+   "publisher": "TechCentral",
+   "title": "New AI workloads change the storage equation",
+   "url": "https://techcentral.co.za/dell-storage-pinnacle-capacity-ai/289397/",
+   "published": "2026-12-10T06:06+02:00",
+   "excerpt": "Storage decisions now hinge on performance, recovery and growth, not just on capacity.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 3
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "WIRELESS WAVES: SA’s biggest community radio station under threat of imminent closure",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-10-sas-biggest-community-radio-station-under-threat-of-imminent-closure/",
+   "published": "2026-12-10T02:28+02:00",
+   "excerpt": "Jozi FM has been slapped with a suspension notice by the Independent Communications Authority of South Africa, meaning the Soweto-based broadcaster could be forced off the air within days.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
   {
    "source": "dailymaverick",
    "publisher": "Daily Maverick",
