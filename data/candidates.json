@@ -1,8 +1,116 @@
 {
- "collected": "2026-12-10T21:39:57+02:00",
+ "collected": "2026-12-11T22:50:06+02:00",
  "windowDays": 10,
  "note": "Written by the collector GitHub Action. Unverified leads for the curator; never shown on the website.",
  "items": [
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "Deadly serious: Terbufos still sells for R9 despite deaths of six Soweto children",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-11-terbufos-still-sells-for-r9-despite-deaths-of-six-soweto-children/",
+   "published": "2026-12-11T17:20+02:00",
+   "excerpt": "Despite being linked to the deaths of six Soweto children in 2024, banned pesticide Terbufos remains on sale in some communities for as little as R9. Nobel laureate Navi Pillay, who campaigned for its prohibition, has highlighted the ongoing fight to get it off the streets,…",
+   "categories": [
+    "youth"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "sanews",
+   "publisher": "SAnews (GCIS)",
+   "title": "Apply for clerk positions at Labour",
+   "url": "https://www.sanews.gov.za/south-africa/apply-clerk-positions-labour",
+   "published": "2026-12-11T14:45+02:00",
+   "excerpt": "Apply for clerk positions at Labour For those hoping to get a foot in the door in the public service, the Department of Employment and Labour is on the search for four Employer Assessment Clerks with no experience required. With a closing date of 21 December 2026, the job…",
+   "categories": [
+    "careers"
+   ],
+   "geo": "ZA",
+   "tier": 1
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "Food Justice: Students sip nectar of success with Sluk, fighting waste and empowering women",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-11-students-sip-nectar-of-success-with-sluk-fighting-waste-and-empowering-women/",
+   "published": "2026-12-11T12:55+02:00",
+   "excerpt": "Six UCT students have won the university’s Genesis Award for their small business, Sluk. The start-up addresses the challenges of unemployment and food waste, employing women in early childhood development centres to turn surplus and imperfect produce into smoothies.",
+   "categories": [
+    "ngo",
+    "education",
+    "youth",
+    "careers"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "NEXT-WAVE SPLASH: Record week for SA’s interprovincial schools water polo tournament",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-11-record-week-for-sas-interprovincial-schools-water-polo-tournament/",
+   "published": "2026-12-11T12:27+02:00",
+   "excerpt": "In ‘the biggest IPT yet’, more than 1,900 boys and girls from under-13 to under-19, played in the Schools Water Polo South Africa Inter-Provincial Tournament in Cape Town in December, boosting tourism coffers and South Africa’s international polo chances at school level.",
+   "categories": [
+    "education"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "techcentral",
+   "publisher": "TechCentral",
+   "title": "Chinese AI champion DeepSeek readies blockbuster Shanghai IPO",
+   "url": "https://techcentral.co.za/deepseek-250-billion-ipo-valuation-shanghai/289467/",
+   "published": "2026-12-11T09:06+02:00",
+   "excerpt": "DeepSeek wants a $250-billion valuation for its Shanghai listing, nearly triple its October funding round.",
+   "categories": [
+    "funding",
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 3
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "Paraguay races to restore services after storm leaves thousands without power",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-11-paraguay-races-to-restore-services-after-storm-leaves-thousands-without-power/",
+   "published": "2026-12-11T07:02+02:00",
+   "excerpt": "ASUNCION, Dec 10 (Reuters) - Large swathes of Paraguay remained without electricity and internet connectivity on Thursday, as recovery efforts continued after heavy storms and winds exceeding 100 kilometres per hour (63 mph) battered the South American country earlier in the…",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "Rio de Janeiro lawmakers approve tourist fee",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-11-rio-de-janeiro-lawmakers-approve-tourist-fee/",
+   "published": "2026-12-11T07:00+02:00",
+   "excerpt": "RIO DE JANEIRO, Dec 10 (Reuters) - Rio de Janeiro’s lawmakers on Thursday approved a bill that creates a fee of as much as 20 reais ($3.49) per night to be paid by each tourist visiting the Brazilian city, in a move they said will help the city hall to fund tourism-related…",
+   "categories": [
+    "funding"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "MAJORITY RULING: ‘Brutal and genocidal’ — high court upholds UCT’s Gaza resolutions in split decision",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-11-brutal-and-genocidal-high-court-upholds-ucts-gaza-resolutions-in-split-decision/",
+   "published": "2026-12-11T03:09+02:00",
+   "excerpt": "In a 2-1 ruling, the Western Cape Division of the High Court has dismissed Professor Adam Mendelsohn’s bid to overturn the University of Cape Town’s so-called ‘Gaza resolutions’. The majority anchored its judgment in the South African Constitution and the preliminary findings…",
+   "categories": [
+    "education"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
   {
    "source": "dailymaverick",
    "publisher": "Daily Maverick",
