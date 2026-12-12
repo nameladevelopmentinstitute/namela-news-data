@@ -1,8 +1,21 @@
 {
- "collected": "2026-12-11T22:50:06+02:00",
+ "collected": "2026-12-12T21:38:01+02:00",
  "windowDays": 10,
  "note": "Written by the collector GitHub Action. Unverified leads for the curator; never shown on the website.",
  "items": [
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "Diplomatic deadlocks, children’s rights and the constitutional cost of government inaction",
+   "url": "https://www.dailymaverick.co.za/opinionista/2026-12-12-diplomatic-deadlocks-childrens-rights-and-the-constitutional-cost-of-government-inaction/",
+   "published": "2026-12-12T10:00+02:00",
+   "excerpt": "South Africa’s 12-year diplomatic impasse with Rwanda should not block a Rwandan father from applying for a short-term visitor’s visa to see his three-year-old South African child. It is time for government to stop hiding behind prolonged diplomatic assurances and silences, and…",
+   "categories": [
+    "youth"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
   {
    "source": "dailymaverick",
    "publisher": "Daily Maverick",
@@ -687,19 +700,6 @@
    "excerpt": "Before chasing Silicon Valley ambitions, President Ramaphosa’s AI task team must get the sequence right – starting with clean audits, working wastewater systems and digital identity.",
    "categories": [
     "digital"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "SA has wealth and know-how — build crucial infrastructure, now",
-   "url": "https://www.dailymaverick.co.za/opinionista/2026-12-02-sa-has-wealth-and-know-how-build-crucial-infrastructure-now/",
-   "published": "2026-12-02T13:27+02:00",
-   "excerpt": "We have the money, we have the skills, the needs are clear – it’s time to make infrastructure projects happen, now.",
-   "categories": [
-    "careers"
    ],
    "geo": "ZA",
    "tier": 2
