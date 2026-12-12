@@ -11,7 +11,7 @@
    "published": "2026-12-09",
    "eventDate": null,
    "added": "2026-12-09",
-   "checked": "2026-12-09",
+   "checked": "2026-12-12",
    "category": "digital",
    "categories": [
     "digital",
@@ -42,7 +42,7 @@
    "published": "2026-12-04",
    "eventDate": null,
    "added": "2026-12-09",
-   "checked": "2026-12-09",
+   "checked": "2026-12-12",
    "category": "bursaries",
    "categories": [
     "bursaries",
@@ -73,7 +73,7 @@
    "published": "2026-12-02",
    "eventDate": null,
    "added": "2026-12-09",
-   "checked": "2026-12-09",
+   "checked": "2026-12-12",
    "category": "ngo",
    "categories": [
     "ngo"
@@ -101,7 +101,7 @@
    "published": "2026-11-25",
    "eventDate": "2027-01-11",
    "added": "2026-12-09",
-   "checked": "2026-12-09",
+   "checked": "2026-12-12",
    "category": "education",
    "categories": [
     "education",
@@ -132,7 +132,7 @@
    "published": "2026-11-10",
    "eventDate": null,
    "added": "2026-12-09",
-   "checked": "2026-12-09",
+   "checked": "2026-12-12",
    "category": "careers",
    "categories": [
     "careers",
@@ -148,7 +148,7 @@
    "action": null,
    "deadline": null,
    "radar": null,
-   "status": "active",
+   "status": "archived",
    "correction": null,
    "method": "ai",
    "also": []
@@ -176,6 +176,37 @@
    ],
    "summary": "Eleven school governing bodies and the Makhanda Circle of Unity are suing the Eastern Cape Department of Education for withholding 40% of every public school's allocation this financial year, about R1.1 billion. The department filed its court papers late, and the Makhanda High Court has postponed the case to 15 January 2027. The schools want the money paid by 31 March 2027. Preliminary 2027/28 budgets would fund no-fee schools at only 57% of the national target.",
    "action": null,
+   "deadline": null,
+   "radar": null,
+   "status": "active",
+   "correction": null,
+   "method": "ai",
+   "also": []
+  },
+  {
+   "id": "2026-12-10-nsfas-r20bn-funding-gap-treasury",
+   "headline": "Treasury tells NSFAS to stay within its budget as funding gap reaches R20.1 billion",
+   "originalHeadline": "Treasury tells NSFAS to live within its budget as it faces R20bn hole",
+   "publisher": "Daily Maverick",
+   "source": "dailymaverick",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-10-treasury-tells-nsfas-to-live-within-its-budget-as-it-faces-r20bn-hole/",
+   "published": "2026-12-10",
+   "eventDate": null,
+   "added": "2026-12-12",
+   "checked": "2026-12-12",
+   "category": "bursaries",
+   "categories": [
+    "bursaries",
+    "education"
+   ],
+   "geo": "ZA",
+   "audience": [
+    "students",
+    "learners",
+    "parents"
+   ],
+   "summary": "NSFAS faces a total funding gap of R20.1 billion, and National Treasury says the scheme must stay within its budget. Universities are owed R9.55 billion for 2026 and TVET colleges R834.8 million, while colleges also need about R2 billion in upfront payments for early 2027. NSFAS received R54.3 billion this year, down from R58 billion, to fund more than 700 000 students. Talks between Treasury and the Department of Higher Education and Training are continuing.",
+   "action": "Students and applicants: check your myNSFAS account and official NSFAS channels for funding news.",
    "deadline": null,
    "radar": null,
    "status": "active",

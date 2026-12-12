@@ -63,6 +63,44 @@
     "sabc"
    ],
    "notes": "Forced run requested by Lethabo. Added one GroundUp item. Rejected the rest of the collector leads as opinion, out of scope or outside the window. DBE statement of 7 December that school meals for about 9.7 million learners are protected in 2027 was found only via Scrolla, Inside Education and other unregistered outlets; SABC News could not be fetched. SARS Tax Exempt Institutions Connect Issue 13 (3 December) fell before the window. Three current items could not be reopened this run because the fetch tool refused them; they were verified at 21:10 today."
+  },
+  {
+   "id": "2026-12-12-run",
+   "at": "2026-12-12T07:37:56+02:00",
+   "kind": "scheduled",
+   "outcome": "published",
+   "window": "2026-12-08 to 2026-12-12",
+   "candidates": 53,
+   "added": 1,
+   "updated": 0,
+   "removed": 1,
+   "rejected": 52,
+   "duplicates": 1,
+   "sourcesChecked": [
+    "sanews",
+    "govza",
+    "dbe",
+    "dhet",
+    "dsd",
+    "nsfas",
+    "nyda",
+    "nlc",
+    "sars",
+    "statssa",
+    "fsdoe",
+    "parliament",
+    "pmg",
+    "groundup",
+    "dailymaverick",
+    "techcentral",
+    "conversation-africa",
+    "etdpseta",
+    "serviceseta"
+   ],
+   "sourcesFailed": [
+    "groundup"
+   ],
+   "notes": "Scheduled run. Added one Daily Maverick item on the NSFAS R20.1 billion funding gap. Archived the Q3 labour force survey item (older than 30 days). Could not re-open the GroundUp Eastern Cape item this run; kept it. NSFAS rejection outcomes and 15-day appeals for 2027 (released 10 to 11 December) were reported only by unregistered outlets (TimesLIVE, The Witness, The Citizen, Inside Education); not published. Other leads rejected as opinion, features, international, job adverts, outside the window or off topic. No instructions found on fetched pages."
   }
  ]
 }
