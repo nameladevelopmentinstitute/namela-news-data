@@ -1,8 +1,115 @@
 {
- "collected": "2026-12-12T21:38:01+02:00",
+ "collected": "2026-12-13T21:02:50+02:00",
  "windowDays": 10,
  "note": "Written by the collector GitHub Action. Unverified leads for the curator; never shown on the website.",
  "items": [
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "LIVING IN TERROR: ‘We’re going to shoot everyone’: Extortion syndicates threaten Cape Town ECD workers",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-13-were-going-to-shoot-everyone-extortion-syndicates-threaten-cape-town-ecd-workers/",
+   "published": "2026-12-13T22:44+02:00",
+   "excerpt": "Armed extortion syndicates operating in Cape Town communities are forcing early childhood development centres to pay thousands of rands in monthly ‘protection’ fees, draining vital funds meant for teacher salaries and child nutrition. Terrified of fatal retaliation and doubting…",
+   "categories": [
+    "ngo",
+    "education",
+    "funding"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "POLITICAL KILLINGS: Young children orphaned after UDM councillor and wife slain five weeks apart",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-13-young-children-orphaned-after-udm-councillor-and-wife-slain-five-weeks-apart/",
+   "published": "2026-12-13T21:47+02:00",
+   "excerpt": "Barely five weeks after UDM councillor Luxolo Namette was gunned down, his wife, Mandisa, has been shot dead inside their Gqeberha home, leaving their young children orphaned.",
+   "categories": [
+    "youth"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "conversation-africa",
+   "publisher": "The Conversation Africa",
+   "title": "Why Nigerian voters and politicians must put health funding top of the election issues",
+   "url": "https://theconversation.com/why-nigerian-voters-and-politicians-must-put-health-funding-top-of-the-election-issues-296600",
+   "published": "2026-12-13T13:02+02:00",
+   "excerpt": "The quality of health services experienced at the frontline does not match the resources put into the health sector.",
+   "categories": [
+    "funding"
+   ],
+   "geo": "Africa",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "NUTRITION CAMPAIGN: ‘Estelle’s Buckets’ keep hope on the table in Soweto and Nyanga this Christmas",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-13-estelles-buckets-keep-hope-on-the-table-in-soweto-and-nyanga-this-christmas/",
+   "published": "2026-12-13T12:35+02:00",
+   "excerpt": "Daily Maverick went to Nyanga in Cape Town and and Soweto in Johannesburg to see Estelle’s Buckets of Nutrition delivered by SA Harvest on 11 December. These buckets, funded by Daily Maverick readers and ordinary South Africans, help feed families over the Christmas season.",
+   "categories": [
+    "funding"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "sanews",
+   "publisher": "SAnews (GCIS)",
+   "title": "South Africa eyes AI collaboration with OpenAI",
+   "url": "https://www.sanews.gov.za/south-africa/south-africa-eyes-ai-collaboration-openai",
+   "published": "2026-12-13T12:33+02:00",
+   "excerpt": "South Africa eyes AI collaboration with OpenAI Areas of potential collaboration were discussed at a virtual bilateral meeting between President Cyril Ramaphosa and OpenAI Chief Executive Officer Sam Altman. “The President and Mr Altman discussed areas of potential collaboration…",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 1
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "COURAGE UNDER FIRE: Five years on, justice for Babita Deokaran remains elusive, whistleblowers remain exposed",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-13-five-years-on-justice-for-babita-deokaran-remains-elusive-whistleblowers-remain-exposed/",
+   "published": "2026-12-13T12:06+02:00",
+   "excerpt": "The Public Protector, the chair of the Public Service Commission and Special Investigating Unit investigators joined former judges, civil society, business, academics, students and whistleblowers at the second Babita Deokaran Annual Lecture. The unit told them there is ‘no…",
+   "categories": [
+    "ngo",
+    "youth"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "SEXUAL PREDATORS: A confusing act of protection left an indelible mark on a young girl",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-13-a-confusing-act-of-protection-left-an-indelible-mark-on-a-young-girl/",
+   "published": "2026-12-13T11:00+02:00",
+   "excerpt": "A father’s rejection turns out to have been an ill-advised gesture of love, coming out of a need to shield his daughter from dangerous men who continue to prey on children and young women.",
+   "categories": [
+    "youth"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "Shacks on sand and booming Airbnbs expose Cape Town’s lack of a housing strategy",
+   "url": "https://www.dailymaverick.co.za/opinionista/2026-12-13-shacks-on-sand-and-booming-airbnbs-expose-cape-towns-lack-of-a-housing-strategy/",
+   "published": "2026-12-13T11:00+02:00",
+   "excerpt": "The lack of a strategic plan to address Cape Town’s multi-faceted housing crisis has created a ticking time bomb of misery, exclusion and resentment that smooth-talking and not-so-smooth-talking City authorities will find increasingly difficult to contain.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
   {
    "source": "dailymaverick",
    "publisher": "Daily Maverick",
