@@ -1,8 +1,200 @@
 {
- "collected": "2026-12-13T21:02:50+02:00",
+ "collected": "2026-12-14T22:49:52+02:00",
  "windowDays": 10,
  "note": "Written by the collector GitHub Action. Unverified leads for the curator; never shown on the website.",
  "items": [
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "Tensions over Ukraine war dominate opening of Trump’s G20 summit",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-14-tensions-over-ukraine-war-dominate-opening-of-trumps-g20-summit/",
+   "published": "2026-12-14T23:26+02:00",
+   "excerpt": "DORAL, Florida, Dec 14 (Reuters) - Tensions over Russia’s war in Ukraine were laid bare on Monday as dozens of world leaders gathered at US President Donald Trump’s sprawling Florida golf club for a Group of 20 summit focused on trade, artificial intelligence and global…",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "STATE OF OUR BEACHES: South Africa’s beaches put to the test: Where it’s safe to swim",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-14-south-africas-beaches-put-to-the-test-where-its-safe-to-swim/",
+   "published": "2026-12-14T22:23+02:00",
+   "excerpt": "Its Dezemba again! Schools are out, several offices have closed and many of us are heading for the beach to soak up the sun, get wet and have some fun.",
+   "categories": [
+    "education"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "THE CONVERSATION: The psychology that can lead investors to make bad financial decisions",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-14-the-psychology-that-can-lead-investors-to-make-bad-financial-decisions/",
+   "published": "2026-12-14T21:57+02:00",
+   "excerpt": "A study of finance postgraduate students shows how investors credit skill for gains, blame bad luck for losses and need structure to counter behavioural biases.",
+   "categories": [
+    "youth"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "THE CONVERSATION: Why offloading memories into technology might help with your to-do list",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-14-why-offloading-memories-into-technology-might-help-with-your-to-do-list/",
+   "published": "2026-12-14T18:30+02:00",
+   "excerpt": "New research suggests storing shopping lists and other mundane information on devices can reduce memory for those details while expanding our overall capacity to focus.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "FINANCIAL SQUEEZE: ‘Our big problem is money’ — Manamela warns of 2027 student funding crisis",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-14-our-big-problem-is-money-manamela-warns-of-2027-student-funding-crisis/",
+   "published": "2026-12-14T17:45+02:00",
+   "excerpt": "Higher Education and Training Minister Buti Manamela warns that a severe funding squeeze threatens to exclude new entrants and strain infrastructure, although places are lined up across South Africa’s 26 public universities and 50 TVET colleges for 2027. NSFAS is calling on…",
+   "categories": [
+    "education",
+    "youth",
+    "bursaries",
+    "funding"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "sanews",
+   "publisher": "SAnews (GCIS)",
+   "title": "Manamela calls for sustainable student funding",
+   "url": "https://www.sanews.gov.za/south-africa/manamela-calls-sustainable-student-funding",
+   "published": "2026-12-14T14:30+02:00",
+   "excerpt": "Manamela calls for sustainable student funding Higher Education and Training Minister Buti Manamela has called for a reformed student funding model to ensure its long-term sustainability. Manamela reaffirmed government’s commitment to fee-free higher education and training for…",
+   "categories": [
+    "education",
+    "youth",
+    "bursaries",
+    "funding"
+   ],
+   "geo": "ZA",
+   "tier": 1
+  },
+  {
+   "source": "sanews",
+   "publisher": "SAnews (GCIS)",
+   "title": "Over 230 000 universities enrolment targets approved",
+   "url": "https://www.sanews.gov.za/south-africa/over-230-000-universities-enrolment-targets-approved",
+   "published": "2026-12-14T13:56+02:00",
+   "excerpt": "Over 230 000 universities enrolment targets approved The 2027 enrolment targets for the country’s 26 public universities have been approved, with the system expected to accommodate 231 877 first-time entering students within a total headcount of approximately 1 155 765.…",
+   "categories": [
+    "education",
+    "youth"
+   ],
+   "geo": "ZA",
+   "tier": 1
+  },
+  {
+   "source": "sanews",
+   "publisher": "SAnews (GCIS)",
+   "title": "CSIR, GCIS to host cybercrime awareness session",
+   "url": "https://www.sanews.gov.za/south-africa/csir-gcis-host-cybercrime-awareness-session",
+   "published": "2026-12-14T13:40+02:00",
+   "excerpt": "CSIR, GCIS to host cybercrime awareness session Cybercrime risks during the festive season and practical guidance on protecting individuals and organisations from digital fraud will come to the fore at a virtual roundtable discussion that will be hosted by the Council for…",
+   "categories": [
+    "funding",
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 1
+  },
+  {
+   "source": "techcentral",
+   "publisher": "TechCentral",
+   "title": "A social media ban for kids? Yes, because children can’t choose their parents",
+   "url": "https://techcentral.co.za/social-media-ban-kids-south-africa-fanie-van-rooyen/289566/",
+   "published": "2026-12-14T13:11+02:00",
+   "excerpt": "A ban protects the children whose parents can't or won't, and it needn't cost your privacy.",
+   "categories": [
+    "youth"
+   ],
+   "geo": "ZA",
+   "tier": 3
+  },
+  {
+   "source": "sanews",
+   "publisher": "SAnews (GCIS)",
+   "title": "Post-school sector ready for 2027 enrolments amid funding pressure",
+   "url": "https://www.sanews.gov.za/south-africa/post-school-sector-ready-2027-enrolments-amid-funding-pressure",
+   "published": "2026-12-14T13:06+02:00",
+   "excerpt": "Post-school sector ready for 2027 enrolments amid funding pressure Higher Education and Training Minister Buti Manamela says South Africa’s post-school education and training (PSET) sector is ready to accommodate students for the 2027 academic year, however financial…",
+   "categories": [
+    "education",
+    "youth",
+    "funding"
+   ],
+   "geo": "ZA",
+   "tier": 1
+  },
+  {
+   "source": "sanews",
+   "publisher": "SAnews (GCIS)",
+   "title": "PKTT arrests two in connection with fraud and theft of community trust funds",
+   "url": "https://www.sanews.gov.za/south-africa/pktt-arrests-two-connection-fraud-and-theft-community-trust-funds",
+   "published": "2026-12-14T12:07+02:00",
+   "excerpt": "PKTT arrests two in connection with fraud and theft of community trust funds The Political Killings Task Team (PKTT) in KwaZulu-Natal has arrested a 41-year-old Eastern Cape Induna and a 54-year-old Community leader in connection with the alleged fraud and theft of community…",
+   "categories": [
+    "funding"
+   ],
+   "geo": "ZA",
+   "tier": 1
+  },
+  {
+   "source": "techcentral",
+   "publisher": "TechCentral",
+   "title": "Riemann, Navier-Stokes and the AI revolution in maths",
+   "url": "https://techcentral.co.za/riemann-navier-stokes-ai-revolution-maths/289505/",
+   "published": "2026-12-14T08:32+02:00",
+   "excerpt": "One professor says maths has changed more in a couple of months than in a century.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 3
+  },
+  {
+   "source": "techcentral",
+   "publisher": "TechCentral",
+   "title": "Governments step in to prop up Asia’s once-hot AI trade",
+   "url": "https://techcentral.co.za/asia-ai-trade-doubt-governments-step-in/289596/",
+   "published": "2026-12-14T07:00+02:00",
+   "excerpt": "Asian governments are propping up chip-heavy markets, but investors doubt that will revive the AI trade.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 3
+  },
+  {
+   "source": "techcentral",
+   "publisher": "TechCentral",
+   "title": "Build it with AI, then defend it: new CambriLearn course",
+   "url": "https://techcentral.co.za/cambrilearn-applied-ai-course-teenagers/289539/",
+   "published": "2026-12-14T06:09+02:00",
+   "excerpt": "CambriLearn's Applied AI course has teenagers build software with AI, then defend every project.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 3
+  },
   {
    "source": "dailymaverick",
    "publisher": "Daily Maverick",
@@ -794,19 +986,6 @@
    "excerpt": "",
    "categories": [
     "funding"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "An open letter to the President — where SA’s AI plan should begin",
-   "url": "https://www.dailymaverick.co.za/opinionista/2026-12-04-an-open-letter-to-the-president-where-sas-ai-plan-should-begin/",
-   "published": "2026-12-04T15:13+02:00",
-   "excerpt": "Before chasing Silicon Valley ambitions, President Ramaphosa’s AI task team must get the sequence right – starting with clean audits, working wastewater systems and digital identity.",
-   "categories": [
-    "digital"
    ],
    "geo": "ZA",
    "tier": 2
