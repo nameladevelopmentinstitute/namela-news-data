@@ -1,8 +1,21 @@
 {
- "collected": "2026-12-16T02:21:04+02:00",
+ "collected": "2026-12-16T17:22:30+02:00",
  "windowDays": 10,
  "note": "Written by the collector GitHub Action. Unverified leads for the curator; never shown on the website.",
  "items": [
+  {
+   "source": "sanews",
+   "publisher": "SAnews (GCIS)",
+   "title": "Mashatile says economic justice key to meaningful reconciliation",
+   "url": "https://www.sanews.gov.za/south-africa/mashatile-says-economic-justice-key-meaningful-reconciliation",
+   "published": "2026-12-16T13:27+02:00",
+   "excerpt": "Mashatile says economic justice key to meaningful reconciliation Deputy President Paul Mashatile has emphasised that South Africa's reconciliation project cannot be complete, while millions of people continue to experience poverty, unemployment and inequality. Mashatile said…",
+   "categories": [
+    "careers"
+   ],
+   "geo": "ZA",
+   "tier": 1
+  },
   {
    "source": "dailymaverick",
    "publisher": "Daily Maverick",
@@ -1080,45 +1093,6 @@
    ],
    "geo": "ZA",
    "tier": 3
-  },
-  {
-   "source": "conversation-africa",
-   "publisher": "The Conversation Africa",
-   "title": "Africa’s push for climate funding: what can Ethiopia’s COP presidency do?",
-   "url": "https://theconversation.com/africas-push-for-climate-funding-what-can-ethiopias-cop-presidency-do-298067",
-   "published": "2026-12-06T12:09+02:00",
-   "excerpt": "Climate finance talks stalled at COP 31. Ethiopia could bring finance ministers together to agree on funding for climate adaptation before it hosts COP 32 in 2027.",
-   "categories": [
-    "funding"
-   ],
-   "geo": "Africa",
-   "tier": 2
-  },
-  {
-   "source": "conversation-africa",
-   "publisher": "The Conversation Africa",
-   "title": "Ebola’s return shows the cost of Africa’s broken promise to fund health",
-   "url": "https://theconversation.com/ebolas-return-shows-the-cost-of-africas-broken-promise-to-fund-health-297852",
-   "published": "2026-12-06T12:09+02:00",
-   "excerpt": "Twenty-five years ago, African leaders pledged 15% of their budgets to health. The Ebola outbreak in the DRC shows what happens when that promise is not kept.",
-   "categories": [
-    "funding"
-   ],
-   "geo": "Africa",
-   "tier": 2
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "Watch – Outgoing councillors to get R300m from infrastructure grant",
-   "url": "https://www.dailymaverick.co.za/video/2026-12-06-watch-outgoing-councillors-to-get-r300m-from-infrastructure-grant/",
-   "published": "2026-12-06T10:31+02:00",
-   "excerpt": "",
-   "categories": [
-    "funding"
-   ],
-   "geo": "ZA",
-   "tier": 2
   }
  ]
 }
