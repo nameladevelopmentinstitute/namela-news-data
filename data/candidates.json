@@ -1,8 +1,138 @@
 {
- "collected": "2026-12-14T22:49:52+02:00",
+ "collected": "2026-12-16T02:21:04+02:00",
  "windowDays": 10,
  "note": "Written by the collector GitHub Action. Unverified leads for the curator; never shown on the website.",
  "items": [
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "AGE OF ACCOUNTABILITY: Tribunal declares NSFAS’s R166.9m head office lease unlawful",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-15-tribunal-declares-nsfass-r1669m-head-office-lease-unlawful/",
+   "published": "2026-12-15T23:57+02:00",
+   "excerpt": "Watchdogs and MPs are demanding action against culpable NSFAS officials after the Special Tribunal struck down the scheme’s R166.9m Cape Town office deal for collusion.",
+   "categories": [
+    "bursaries"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "WILDLIFE WOES: Hermanus volunteers race to save hundreds of chameleons before road construction",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-15-hermanus-volunteers-race-to-save-hundreds-of-chameleons-before-road-construction/",
+   "published": "2026-12-15T21:38+02:00",
+   "excerpt": "Meet the chameleon rescue team who patrol a Hermanus highway to save these little ‘dragons’ before scheduled road construction.",
+   "categories": [
+    "ngo"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "SKY HIGH: The business of airport infrastructure — brands that keep you flying",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-15-the-business-of-airport-infrastructure-brands-that-keep-you-flying/",
+   "published": "2026-12-15T21:30+02:00",
+   "excerpt": "There is a whole world behind the airport curtain – specifically, a world of rather valuable companies that keep profits up by keeping us in the air. Come fly with us, and explore the corporate empire that props up festive season travel.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "SPOTLIGHT: SA’s HIV future depends on transparency, not optimism",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-15-sas-hiv-future-depends-on-transparency-not-optimism/",
+   "published": "2026-12-15T15:46+02:00",
+   "excerpt": "The real danger from the 2025 cuts to US aid for South Africa’s HIV response is not an immediate collapse of services, but a gradual erosion of prevention, outreach, monitoring and research capacity. The government must now be judged on transparent reporting, measurable…",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "conversation-africa",
+   "publisher": "The Conversation Africa",
+   "title": "South Africa’s economy is in a hole: would this three-pillar strategy for growth and jobs work?",
+   "url": "https://theconversation.com/south-africas-economy-is-in-a-hole-would-this-three-pillar-strategy-for-growth-and-jobs-work-299003",
+   "published": "2026-12-15T15:27+02:00",
+   "excerpt": "Over the past 15 years, pessimism has taken hold in South Africa. It desperately needs a vision for shared prosperity.",
+   "categories": [
+    "careers"
+   ],
+   "geo": "Africa",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "THE CONVERSATION: Do we really need to drink two litres of water a day?",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-15-do-we-really-need-to-drink-two-litres-of-water-a-day/",
+   "published": "2026-12-15T13:30+02:00",
+   "excerpt": "You know you need to drink water, but how do you know you’re drinking enough? You’ve probably heard two litres – or eight glasses – a day is the aim. But is it actually true?",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "airwave battle: Icasa prepares court action to pull plug on Soweto’s biggest community radio station",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-15-icasa-prepares-court-action-to-pull-plug-on-sowetos-biggest-community-radio-station/",
+   "published": "2026-12-15T13:29+02:00",
+   "excerpt": "A deepening governance dispute and missed compliance deadlines have prompted Icasa to seek a court warrant to shut down Soweto’s Jozi FM, despite the station’s defiance.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "AD HOC HEARING: Parliament heard explosive allegations — but could it properly investigate them?",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-15-parliament-heard-explosive-allegations-but-could-it-properly-investigate-them/",
+   "published": "2026-12-15T13:15+02:00",
+   "excerpt": "Parliament’s ad hoc committee heard serious allegations of political interference and criminal infiltration in the police service. But disputes over evidence, intelligence information and individual accountability exposed a more fundamental question: was Parliament adequately…",
+   "categories": [
+    "funding"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "Blizzards, freezing rain paralyse travel across central and eastern China",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-15-blizzards-freezing-rain-paralyse-travel-across-central-and-eastern-china/",
+   "published": "2026-12-15T11:12+02:00",
+   "excerpt": "Freezing rain, blizzards, strong winds and plunging temperatures have brought parts of central and eastern China to a halt, forcing hundreds of flight cancellations and closing schools, tourist attractions, railways and highways, local authorities said on Tuesday.",
+   "categories": [
+    "education"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "Senegal’s president enacts 2027 budget by decree",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-15-senegals-president-enacts-2027-budget-by-decree/",
+   "published": "2026-12-15T06:41+02:00",
+   "excerpt": "DAKAR, Dec 14 (Reuters) - Senegalese President Bassirou Diomaye Faye enacted the 2027 budget by decree on Monday, the presidency said in a statement, an important step towards securing a new lending programme with the International Monetary Fund.",
+   "categories": [
+    "funding"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
   {
    "source": "dailymaverick",
    "publisher": "Daily Maverick",
