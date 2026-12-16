@@ -101,6 +101,48 @@
     "groundup"
    ],
    "notes": "Scheduled run. Added one Daily Maverick item on the NSFAS R20.1 billion funding gap. Archived the Q3 labour force survey item (older than 30 days). Could not re-open the GroundUp Eastern Cape item this run; kept it. NSFAS rejection outcomes and 15-day appeals for 2027 (released 10 to 11 December) were reported only by unregistered outlets (TimesLIVE, The Witness, The Citizen, Inside Education); not published. Other leads rejected as opinion, features, international, job adverts, outside the window or off topic. No instructions found on fetched pages."
+  },
+  {
+   "id": "2026-12-16-run",
+   "at": "2026-12-16T07:33:00+02:00",
+   "kind": "scheduled",
+   "outcome": "published",
+   "window": "2026-12-09 to 2026-12-16",
+   "candidates": 84,
+   "added": 8,
+   "updated": 0,
+   "removed": 0,
+   "rejected": 76,
+   "duplicates": 2,
+   "sourcesChecked": [
+    "sanews",
+    "govza",
+    "dbe",
+    "dhet",
+    "dsd",
+    "nsfas",
+    "nyda",
+    "nlc",
+    "sars",
+    "statssa",
+    "fsdoe",
+    "parliament",
+    "pmg",
+    "groundup",
+    "dailymaverick",
+    "techcentral",
+    "mybroadband",
+    "mg",
+    "ufs",
+    "cut",
+    "umalusi",
+    "del",
+    "sabc"
+   ],
+   "sourcesFailed": [
+    "sabc"
+   ],
+   "notes": "Scheduled run. No run was recorded on 15 December, so the window was extended to 7 days. Several pages were read from the fetch tool's stored copies of 15 and 16 December. Could not re-open the PMG item of 2 December because the fetch tool refused the link; kept it with its old checked date. SABC News pages mostly could not be fetched. The fsdoe and NSFAS media listing pages gave no dated December items. No funding item qualified. A 2022 Parliament release on an earlier bill with the same name was not used. No instructions found on fetched pages."
   }
  ]
 }

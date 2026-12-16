@@ -11,7 +11,7 @@
    "published": "2026-12-09",
    "eventDate": null,
    "added": "2026-12-09",
-   "checked": "2026-12-12",
+   "checked": "2026-12-16",
    "category": "digital",
    "categories": [
     "digital",
@@ -42,7 +42,7 @@
    "published": "2026-12-04",
    "eventDate": null,
    "added": "2026-12-09",
-   "checked": "2026-12-12",
+   "checked": "2026-12-16",
    "category": "bursaries",
    "categories": [
     "bursaries",
@@ -101,7 +101,7 @@
    "published": "2026-11-25",
    "eventDate": "2027-01-11",
    "added": "2026-12-09",
-   "checked": "2026-12-12",
+   "checked": "2026-12-16",
    "category": "education",
    "categories": [
     "education",
@@ -163,7 +163,7 @@
    "published": "2026-12-07",
    "eventDate": "2027-01-15",
    "added": "2026-12-09",
-   "checked": "2026-12-09",
+   "checked": "2026-12-16",
    "category": "education",
    "categories": [
     "education"
@@ -193,7 +193,7 @@
    "published": "2026-12-10",
    "eventDate": null,
    "added": "2026-12-12",
-   "checked": "2026-12-12",
+   "checked": "2026-12-16",
    "category": "bursaries",
    "categories": [
     "bursaries",
@@ -213,6 +213,267 @@
    "correction": null,
    "method": "ai",
    "also": []
+  },
+  {
+   "id": "2026-12-15-nsfas-head-office-lease-unlawful",
+   "headline": "Special Tribunal finds NSFAS's R166.9 million head office lease unlawful",
+   "originalHeadline": "Tribunal declares NSFAS’s R166.9m head office lease unlawful",
+   "publisher": "Daily Maverick",
+   "source": "dailymaverick",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-15-tribunal-declares-nsfass-r1669m-head-office-lease-unlawful/",
+   "published": "2026-12-15",
+   "eventDate": "2026-12-15",
+   "added": "2026-12-16",
+   "checked": "2026-12-16",
+   "category": "bursaries",
+   "categories": [
+    "bursaries"
+   ],
+   "geo": "ZA",
+   "audience": [
+    "students",
+    "learners",
+    "parents"
+   ],
+   "summary": "The Special Tribunal has ruled that the R166.9 million lease for the NSFAS head office in Cape Town is unlawful. The company that won the tender did not have a required title deed or signed lease. The companies and two directors must repay profits, after an accounting review sets the amount. NSFAS is due to leave the building in January 2027 and has not yet said where students will be able to reach it.",
+   "action": "Use myNSFAS and official NSFAS channels, and check for a new address before you travel to the Cape Town office.",
+   "deadline": null,
+   "radar": null,
+   "status": "active",
+   "correction": null,
+   "method": "ai",
+   "also": []
+  },
+  {
+   "id": "2026-12-15-festive-identity-theft-scams",
+   "headline": "Experts warn of fake job adverts and identity theft scams this festive season",
+   "originalHeadline": "Experts share festive season identity theft scams to watch out for",
+   "publisher": "SAnews",
+   "source": "sanews",
+   "url": "https://www.sanews.gov.za/south-africa/experts-share-festive-season-identity-theft-scams-watch-out",
+   "published": "2026-12-15",
+   "eventDate": "2026-12-15",
+   "added": "2026-12-16",
+   "checked": "2026-12-16",
+   "category": "digital",
+   "categories": [
+    "digital",
+    "careers"
+   ],
+   "geo": "ZA",
+   "audience": [
+    "community",
+    "jobseekers",
+    "youth"
+   ],
+   "summary": "Cybercrime experts have warned the public about identity theft scams over the festive season. Speaking at an online discussion hosted by the CSIR and government communicators, they listed fake job adverts, false traffic fine messages and people posing as officials. Others include fake product adverts, travel offers and requests for extra payment to release an order or prize. Criminals can use stolen personal details to commit fraud or open accounts in your name.",
+   "action": "Check that a job advert or company is real before you send documents, and do not trust links in messages.",
+   "deadline": null,
+   "radar": null,
+   "status": "active",
+   "correction": null,
+   "method": "ai",
+   "also": []
+  },
+  {
+   "id": "2026-12-14-university-tvet-enrolment-targets-2027",
+   "headline": "Universities plan for 231 877 first-year students in 2027, while TVET numbers fall",
+   "originalHeadline": "Over 230 000 universities enrolment targets approved",
+   "publisher": "SAnews",
+   "source": "sanews",
+   "url": "https://www.sanews.gov.za/south-africa/over-230-000-universities-enrolment-targets-approved",
+   "published": "2026-12-14",
+   "eventDate": null,
+   "added": "2026-12-16",
+   "checked": "2026-12-16",
+   "category": "education",
+   "categories": [
+    "education",
+    "bursaries"
+   ],
+   "geo": "ZA",
+   "audience": [
+    "learners",
+    "students",
+    "parents"
+   ],
+   "summary": "South Africa's 26 public universities are expected to take 231 877 first-time students in 2027, under newly approved enrolment targets. The 50 public TVET colleges project 369 996 students, which is 93 442 fewer than their 2026 plan. Student financial aid for 2027 is set at about R52.55 billion, which the Minister of Higher Education and Training says is not enough to meet demand. He will lead a registration war room that includes NSFAS, universities and colleges.",
+   "action": "Matric learners: have more than one study option ready, including TVET and community colleges.",
+   "deadline": null,
+   "radar": null,
+   "status": "active",
+   "correction": null,
+   "method": "ai",
+   "also": [
+    {
+     "publisher": "SAnews",
+     "url": "https://www.sanews.gov.za/south-africa/post-school-sector-ready-2027-enrolments-amid-funding-pressure"
+    },
+    {
+     "publisher": "Daily Maverick",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-14-our-big-problem-is-money-manamela-warns-of-2027-student-funding-crisis/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-student-funding-reform-loan-repayment",
+   "headline": "Minister wants new student funding model and asks working graduates to repay NSFAS loans",
+   "originalHeadline": "Manamela calls for sustainable student funding",
+   "publisher": "SAnews",
+   "source": "sanews",
+   "url": "https://www.sanews.gov.za/south-africa/manamela-calls-sustainable-student-funding",
+   "published": "2026-12-14",
+   "eventDate": null,
+   "added": "2026-12-16",
+   "checked": "2026-12-16",
+   "category": "bursaries",
+   "categories": [
+    "bursaries",
+    "education"
+   ],
+   "geo": "ZA",
+   "audience": [
+    "students",
+    "learners",
+    "parents"
+   ],
+   "summary": "Higher Education and Training Minister Buti Manamela wants to reform student funding so that it lasts. The state funds about 65% of undergraduates at public universities, but he says budgets are not keeping up with demand and costs. Ideas include help for the \"missing middle\" and contributions from employers, but these are proposals, not decisions. He also asked former students who can afford it to repay their NSFAS loans, which total about R49.5 billion, but this does not apply to bursaries.",
+   "action": "If you have an old NSFAS loan and are working, ask for a statement at collections@nsfas.org.za.",
+   "deadline": null,
+   "radar": null,
+   "status": "active",
+   "correction": null,
+   "method": "ai",
+   "also": []
+  },
+  {
+   "id": "2026-12-13-cape-town-ecd-centres-extortion",
+   "headline": "Cape Town ECD centres report being forced to pay monthly extortion fees",
+   "originalHeadline": "‘We’re going to shoot everyone’: Extortion syndicates threaten Cape Town ECD workers",
+   "publisher": "Daily Maverick",
+   "source": "dailymaverick",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-13-were-going-to-shoot-everyone-extortion-syndicates-threaten-cape-town-ecd-workers/",
+   "published": "2026-12-13",
+   "eventDate": null,
+   "added": "2026-12-16",
+   "checked": "2026-12-16",
+   "category": "ngo",
+   "categories": [
+    "ngo"
+   ],
+   "geo": "ZA",
+   "audience": [
+    "ecd",
+    "ngos",
+    "community"
+   ],
+   "summary": "Early childhood development centres in some Cape Town townships say armed groups force them to pay monthly \"protection\" fees. Centre heads, who spoke without giving their real names, described paying from just over R1 000 to R10 000 a month. Some avoid applying for subsidies or new funding because they fear bigger demands. Police say they have no recorded cases from ECD centres in Gugulethu, Philippi or Nyanga, and accept that fear of revenge stops people from reporting.",
+   "action": "Report extortion anonymously to the SAPS Extortion Hotline on 0800 314 444.",
+   "deadline": null,
+   "radar": null,
+   "status": "active",
+   "correction": null,
+   "method": "ai",
+   "also": []
+  },
+  {
+   "id": "2026-12-11-mobile-data-prices-fall",
+   "headline": "Average price of a 1GB to 1.5GB data bundle fell to R84.75 in 2025",
+   "originalHeadline": "Good news about mobile data prices in South Africa",
+   "publisher": "MyBroadband",
+   "source": "mybroadband",
+   "url": "https://mybroadband.co.za/news/cellular/683045-good-news-about-mobile-data-prices-in-south-africa.html",
+   "published": "2026-12-11",
+   "eventDate": null,
+   "added": "2026-12-16",
+   "checked": "2026-12-16",
+   "category": "digital",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "audience": [
+    "community",
+    "learners",
+    "youth"
+   ],
+   "summary": "The average price of a 1GB to 1.5GB mobile data bundle dropped to R84.75 in 2025, according to figures from the regulator ICASA. Prices of selected bundles of this size fell by between 4% and 20.2% from 2020 to 2025. Data costs affect how easily people can study, look for work and use online services. ICASA is also studying whether communication services are affordable, with a focus on low-income homes, rural areas and young people.",
+   "action": "Compare bundle prices and sizes across networks before you buy.",
+   "deadline": null,
+   "radar": null,
+   "status": "active",
+   "correction": null,
+   "method": "ai",
+   "also": []
+  },
+  {
+   "id": "2026-12-10-nsfas-2027-rejections-appeals",
+   "headline": "NSFAS releases first 2027 rejections, with 15 days to appeal",
+   "originalHeadline": "2027 FUNDING APPLICATIONS UPDATE",
+   "publisher": "National Student Financial Aid Scheme",
+   "source": "nsfas",
+   "url": "https://nsfas.org.za/content/media-releases/NSFAS%20MEDIA%20STATEMENT%20ON%202027%20FUNDING%20APPLICATIONS%20UPDATE%20.pdf",
+   "published": "2026-12-10",
+   "eventDate": "2026-12-24",
+   "added": "2026-12-16",
+   "checked": "2026-12-16",
+   "category": "bursaries",
+   "categories": [
+    "bursaries",
+    "education"
+   ],
+   "geo": "ZA",
+   "audience": [
+    "learners",
+    "students",
+    "parents"
+   ],
+   "summary": "NSFAS released the first group of unsuccessful 2027 applications on 10 December. Where a rejection can be appealed, the applicant has 15 days from the day their own result is released. If your status is \"Application in progress\", you are still being considered and may qualify. Continuing university students will get their 2027 funding results on 24 December, and continuing TVET college students will get theirs in January.",
+   "action": "Log in to myNSFAS now, read the reason for any rejection and appeal with your documents within 15 days. Help: 0800 067 327.",
+   "deadline": null,
+   "radar": null,
+   "status": "active",
+   "correction": null,
+   "method": "ai",
+   "also": [
+    {
+     "publisher": "SAnews",
+     "url": "https://www.sanews.gov.za/south-africa/post-school-sector-ready-2027-enrolments-amid-funding-pressure"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-aml-bill-sent-to-president",
+   "headline": "Anti-money laundering bill that affects NPOs goes to the President to be signed",
+   "originalHeadline": "General Laws (Anti-Money Laundering and Combating Terrorism Financing) Amendment Bill (B15-2026)",
+   "publisher": "Parliament of South Africa",
+   "source": "parliament",
+   "url": "https://www.parliament.gov.za/bill/2330292",
+   "published": "2026-12-09",
+   "eventDate": "2026-12-09",
+   "added": "2026-12-16",
+   "checked": "2026-12-16",
+   "category": "ngo",
+   "categories": [
+    "ngo"
+   ],
+   "geo": "ZA",
+   "audience": [
+    "ngos"
+   ],
+   "summary": "Parliament has finished its work on the anti-money laundering amendment bill and sent it to be signed into law on 9 December. The bill changes five laws, including the Nonprofit Organisations Act. It would give the NPO Directorate the job of monitoring and enforcing compliance, and let its director impose administrative penalties, which organisations could appeal against. The bill only becomes law once the President signs it.",
+   "action": "Bring your NPO registration and annual reports up to date with the Department of Social Development.",
+   "deadline": null,
+   "radar": null,
+   "status": "active",
+   "correction": null,
+   "method": "ai",
+   "also": [
+    {
+     "publisher": "Parliamentary Monitoring Group",
+     "url": "https://pmg.org.za/committee-meeting/44222/"
+    }
+   ]
   }
  ]
 }
