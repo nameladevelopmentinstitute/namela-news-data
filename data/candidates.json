@@ -1,15 +1,106 @@
 {
- "collected": "2026-12-16T17:22:30+02:00",
+ "collected": "2026-12-17T12:57:15+02:00",
  "windowDays": 10,
  "note": "Written by the collector GitHub Action. Unverified leads for the curator; never shown on the website.",
  "items": [
   {
+   "source": "techcentral",
+   "publisher": "TechCentral",
+   "title": "Airtel Money plugs six African markets into TerraPay’s Xend",
+   "url": "https://techcentral.co.za/airtel-money-terrapay-xend-cross-border-payments/289704/",
+   "published": "2026-12-17T11:31+02:00",
+   "excerpt": "Customers in Kenya, Uganda, Tanzania, Rwanda, Malawi and Zambia can now send money between wallets.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 3
+  },
+  {
+   "source": "techcentral",
+   "publisher": "TechCentral",
+   "title": "GradStar names its 2026 ’10 of the Finest’",
+   "url": "https://techcentral.co.za/gradstar-awards-2026-10-of-the-finest/289699/",
+   "published": "2026-12-17T11:13+02:00",
+   "excerpt": "South Africa's most employable students spent a day in workshops, before a gala evening.",
+   "categories": [
+    "youth"
+   ],
+   "geo": "ZA",
+   "tier": 3
+  },
+  {
    "source": "sanews",
    "publisher": "SAnews (GCIS)",
-   "title": "Mashatile says economic justice key to meaningful reconciliation",
+   "title": "Kruger National Park urges day visitors to complete digital indemnity form before arriving",
+   "url": "https://www.sanews.gov.za/south-africa/kruger-national-park-urges-day-visitors-complete-digital-indemnity-form-arriving",
+   "published": "2026-12-17T09:53+02:00",
+   "excerpt": "Kruger National Park urges day visitors to complete digital indemnity form before arriving The Kruger National Park has encouraged all day visitors to complete the digital indemnity form before arriving at any park entrance gate, except the airport. The initiative is part of…",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 1
+  },
+  {
+   "source": "sanews",
+   "publisher": "SAnews (GCIS)",
+   "title": "Spend wisely this festive season",
+   "url": "https://www.sanews.gov.za/south-africa/spend-wisely-festive-season-0",
+   "published": "2026-12-17T09:32+02:00",
+   "excerpt": "Spend wisely this festive season With festive cheer in the air, the Department of Trade, Industry and Competition (the dtic) and the National Credit Regulator (NCR) are appealing to consumers to plan their spending, prioritise essential expenses, and understand the full cost of…",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 1
+  },
+  {
+   "source": "sanews",
+   "publisher": "SAnews (GCIS)",
+   "title": "SASSA offices to close temporarily over festive season",
+   "url": "https://www.sanews.gov.za/south-africa/sassa-offices-close-temporarily-over-festive-season",
+   "published": "2026-12-17T08:00+02:00",
+   "excerpt": "SASSA offices to close temporarily over festive season The South African Social Security Agency (SASSA) will temporarily close all its offices countrywide from 28 December 2026 until 4 January 2027 for the festive season. The agency has assured social grant beneficiaries that…",
+   "categories": [
+    "funding"
+   ],
+   "geo": "ZA",
+   "tier": 1
+  },
+  {
+   "source": "conversation-africa",
+   "publisher": "The Conversation Africa",
+   "title": "Ebola survey in DRC reveals what people know and who they trust with their lives",
+   "url": "https://theconversation.com/ebola-survey-in-drc-reveals-what-people-know-and-who-they-trust-with-their-lives-298639",
+   "published": "2026-12-17T07:31+02:00",
+   "excerpt": "Investing in community trust, locally informed risk communication and practical support is fundamental to curbing the outbreak.",
+   "categories": [
+    "funding"
+   ],
+   "geo": "Africa",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "NERSA STALEMATE: A R50m electricity tariff delay puts Transalloys jobs on the line",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-16-a-r50m-electricity-tariff-delay-puts-transalloys-jobs-on-the-line/",
+   "published": "2026-12-16T22:31+02:00",
+   "excerpt": "While Nersa delays approving an Eskom tariff deal, South Africa’s last manganese smelter is losing R1.2m a day, putting hundreds of jobs at risk as it struggles to stay afloat.",
+   "categories": [
+    "careers"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "sanews",
+   "publisher": "SAnews (GCIS)",
+   "title": "Mashatile says economic justice is key to meaningful reconciliation",
    "url": "https://www.sanews.gov.za/south-africa/mashatile-says-economic-justice-key-meaningful-reconciliation",
    "published": "2026-12-16T13:27+02:00",
-   "excerpt": "Mashatile says economic justice key to meaningful reconciliation Deputy President Paul Mashatile has emphasised that South Africa's reconciliation project cannot be complete, while millions of people continue to experience poverty, unemployment and inequality. Mashatile said…",
+   "excerpt": "Mashatile says economic justice is key to meaningful reconciliation Deputy President Paul Mashatile has emphasised that South Africa's reconciliation project cannot be complete, while millions of people continue to experience poverty, unemployment and inequality. Mashatile said…",
    "categories": [
     "careers"
    ],
