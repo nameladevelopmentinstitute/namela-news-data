@@ -1,8 +1,127 @@
 {
- "collected": "2026-12-17T12:57:15+02:00",
+ "collected": "2026-12-18T12:31:46+02:00",
  "windowDays": 10,
  "note": "Written by the collector GitHub Action. Unverified leads for the curator; never shown on the website.",
  "items": [
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "AN AIR FRYER CHRISTMAS: Putting the countertop oven to work for festive feasting",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-18-putting-the-countertop-oven-to-work-for-festive-feasting/",
+   "published": "2026-12-18T12:00+02:00",
+   "excerpt": "Here’s a Christmas feast cooked in your air fryer, or use your big oven for some of it and bring in the air fryer to lighten the cooking load.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "techcentral",
+   "publisher": "TechCentral",
+   "title": "Agentic IT operations can end alert fatigue",
+   "url": "https://techcentral.co.za/agentic-ai-it-operations-pinnacle/289738/",
+   "published": "2026-12-18T11:48+02:00",
+   "excerpt": "Agentic AI can help IT teams cut through alert noise to find what matters.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 3
+  },
+  {
+   "source": "sanews",
+   "publisher": "SAnews (GCIS)",
+   "title": "Gauteng opens late applications for 2027 Grade 1 and 8 placements",
+   "url": "https://www.sanews.gov.za/south-africa/gauteng-opens-late-applications-2027-grade-1-and-8-placements",
+   "published": "2026-12-18T10:43+02:00",
+   "excerpt": "Gauteng opens late applications for 2027 Grade 1 and 8 placements The Gauteng Department of Education (GDE) has opened late applications for Grade 1 and Grade 8 placements in public schools for the 2027 academic year, giving parents and guardians who missed the initial…",
+   "categories": [
+    "education"
+   ],
+   "geo": "ZA",
+   "tier": 1
+  },
+  {
+   "source": "sanews",
+   "publisher": "SAnews (GCIS)",
+   "title": "DWYPD welcomes court ruling on consent",
+   "url": "https://www.sanews.gov.za/south-africa/dwypd-welcomes-court-ruling-consent",
+   "published": "2026-12-18T10:40+02:00",
+   "excerpt": "DWYPD welcomes court ruling on consent The Department of Women, Youth and Persons with Disabilities has welcomed a Constitutional Court judgment that strengthens legal protection for survivors of sexual violence. The judgment, handed down on Tuesday (15 December 2026), declared…",
+   "categories": [
+    "youth"
+   ],
+   "geo": "ZA",
+   "tier": 1
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "Cuba bolsters defenses as US military surveillance intensifies",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-18-cuba-bolsters-defenses-as-us-military-surveillance-intensifies/",
+   "published": "2026-12-18T07:00+02:00",
+   "excerpt": "Dec 17 (Reuters) - Cuba said on Thursday it had updated its defense plans and stepped up military preparations as tensions with the US worsen, warning it is preparing for possible airstrikes or other attacks.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "The demise of The Star and the contradictions of the commercial media",
+   "url": "https://www.dailymaverick.co.za/opinionista/2026-12-17-the-demise-of-the-star-and-the-contradictions-of-the-commercial-media/",
+   "published": "2026-12-18T00:57+02:00",
+   "excerpt": "The Star’s closure exposes commercial media’s market contradictions and Big Tech dominance, making an urgent case for publicly funded journalism.",
+   "categories": [
+    "funding"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "THE EDUCATION DESK: Locked doors, missing pages — a mother’s reckoning with Durban’s public libraries crisis",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-17-locked-doors-missing-pages-a-mothers-reckoning-with-durbans-public-libraries-crisis/",
+   "published": "2026-12-17T23:14+02:00",
+   "excerpt": "A mom’s search for isiZulu and isiXhosa books for her seven-year-old daughter exposes her to the cracks in eThekwini’s public libraries – and what disappearing reading spaces mean for young pupils and local communities.",
+   "categories": [
+    "education"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "EDUCATION RIGHTS: Mdantsane schools left to fail as filmmaker exposes years of neglect",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-17-mdantsane-schools-left-to-fail-as-filmmaker-exposes-years-of-neglect/",
+   "published": "2026-12-17T21:30+02:00",
+   "excerpt": "Frustrated by mainstream neglect and official inaction, filmmaker Siphosethu Hermans documented the deteriorating state of Mdantsane’s public schools, and is now screening her investigation inside local classrooms to demand accountability.",
+   "categories": [
+    "education"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "BUDGET GAP: NSFAS cannot fund every eligible student in 2027 as funding crisis deepens",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-17-nsfas-cannot-fund-every-eligible-student-in-2027-as-funding-crisis-deepens/",
+   "published": "2026-12-17T15:02+02:00",
+   "excerpt": "NSFAS says its money will not stretch to every eligible student in 2027. The board calls the funding model “simply unsustainable” and warns that students who miss out may protest. Student organisation Saus says a protest will come early next year due to students being locked…",
+   "categories": [
+    "youth",
+    "bursaries",
+    "funding"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
   {
    "source": "techcentral",
    "publisher": "TechCentral",
@@ -12,19 +131,6 @@
    "excerpt": "Customers in Kenya, Uganda, Tanzania, Rwanda, Malawi and Zambia can now send money between wallets.",
    "categories": [
     "digital"
-   ],
-   "geo": "ZA",
-   "tier": 3
-  },
-  {
-   "source": "techcentral",
-   "publisher": "TechCentral",
-   "title": "GradStar names its 2026 ’10 of the Finest’",
-   "url": "https://techcentral.co.za/gradstar-awards-2026-10-of-the-finest/289699/",
-   "published": "2026-12-17T11:13+02:00",
-   "excerpt": "South Africa's most employable students spent a day in workshops, before a gala evening.",
-   "categories": [
-    "youth"
    ],
    "geo": "ZA",
    "tier": 3
@@ -69,6 +175,19 @@
    "tier": 1
   },
   {
+   "source": "techcentral",
+   "publisher": "TechCentral",
+   "title": "Trump and Xi weigh AI guardrails",
+   "url": "https://techcentral.co.za/trump-and-xi-weigh-ai-guardrails/289723/",
+   "published": "2026-12-17T07:35+02:00",
+   "excerpt": "Donald Trump says Xi Jinping appeared open to AI safeguards, and the two discussed chip sales.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 3
+  },
+  {
    "source": "conversation-africa",
    "publisher": "The Conversation Africa",
    "title": "Ebola survey in DRC reveals what people know and who they trust with their lives",
@@ -80,6 +199,32 @@
    ],
    "geo": "Africa",
    "tier": 2
+  },
+  {
+   "source": "techcentral",
+   "publisher": "TechCentral",
+   "title": "Deloitte ends Absa’s run as students’ top graduate employer",
+   "url": "https://techcentral.co.za/gradstar-students-choice-awards-2026-winners/289713/",
+   "published": "2026-12-17T06:35+02:00",
+   "excerpt": "GradStar Students' Choice Awards 2026 the students have spoken, and the employers listened.",
+   "categories": [
+    "youth"
+   ],
+   "geo": "ZA",
+   "tier": 3
+  },
+  {
+   "source": "techcentral",
+   "publisher": "TechCentral",
+   "title": "GradStar names its 2026 ’10 of the Finest’",
+   "url": "https://techcentral.co.za/gradstar-awards-2026-10-of-the-finest/289699/",
+   "published": "2026-12-17T06:13+02:00",
+   "excerpt": "South Africa's most employable students spent a day in workshops, before a gala evening.",
+   "categories": [
+    "youth"
+   ],
+   "geo": "ZA",
+   "tier": 3
   },
   {
    "source": "dailymaverick",
@@ -1158,32 +1303,6 @@
    ],
    "geo": "Africa",
    "tier": 2
-  },
-  {
-   "source": "techcentral",
-   "publisher": "TechCentral",
-   "title": "Encryption isn’t broken. The way AI labs handled it is",
-   "url": "https://techcentral.co.za/ai-encryption-scare-anthropic-nsa/289215/",
-   "published": "2026-12-08T10:37+02:00",
-   "excerpt": "Reckless messaging about AI and encryption cost people billions, and invites the wrong kind of rules.",
-   "categories": [
-    "digital"
-   ],
-   "geo": "ZA",
-   "tier": 3
-  },
-  {
-   "source": "techcentral",
-   "publisher": "TechCentral",
-   "title": "UK offers SA £27-million for research, nothing earmarked for AI",
-   "url": "https://techcentral.co.za/uk-south-africa-research-funding-ai-pledge/289244/",
-   "published": "2026-12-08T10:10+02:00",
-   "excerpt": "The two governments have promised to deepen AI cooperation, but the only money on the table is for research in general.",
-   "categories": [
-    "digital"
-   ],
-   "geo": "ZA",
-   "tier": 3
   }
  ]
 }
