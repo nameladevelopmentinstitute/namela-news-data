@@ -1,8 +1,35 @@
 {
- "collected": "2026-12-19T12:00:41+02:00",
+ "collected": "2026-12-20T12:07:10+02:00",
  "windowDays": 10,
  "note": "Written by the collector GitHub Action. Unverified leads for the curator; never shown on the website.",
  "items": [
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "WINDOWS TO THE SOUL: From a mother’s Christmas decorations to an African first — Brixton lights up",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-20-from-a-mothers-christmas-decorations-to-an-african-first-brixton-lights-up/",
+   "published": "2026-12-20T13:11+02:00",
+   "excerpt": "Brixton residents are lighting up the street-facing windows of their homes in the countdown to Christmas, inviting people from across Johannesburg to enjoy the displays in a community initiative aimed at making streets safer and bringing neighbours together.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "INSPIRED PATH: Lori Lake, the ‘boundary worker’ championing children’s rights",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-20-lori-lake-the-boundary-worker-championing-childrens-rights/",
+   "published": "2026-12-20T13:07+02:00",
+   "excerpt": "Lori Lake is a children’s rights activist and communications and education specialist at the Children’s Institute at the University of Cape Town and an advocacy lead at the National Child Health Priorities Association. Lake discussed her career and passion for children’s rights…",
+   "categories": [
+    "education",
+    "youth"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
   {
    "source": "sanews",
    "publisher": "SAnews (GCIS)",
@@ -996,256 +1023,6 @@
    "excerpt": "In deep-rural Bizana in the Eastern Cape, teachers say children understand maths and science better in isiXhosa. The textbooks, the training and the proof are still catching up.",
    "categories": [
     "education",
-    "youth"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "ONLY SPECIALS PLEASE: How a Dutch family turned deadly odds into a lot of heart",
-   "url": "https://www.dailymaverick.co.za/article/2026-12-10-how-a-dutch-family-defied-deadly-odds-to-build-a-future-in-hermanus/",
-   "published": "2026-12-10T12:00+02:00",
-   "excerpt": "A heart-tugging business devoted to young people with intellectual disabilities is at the core of a handful of hospitality businesses a Dutch family has developed in coastal Hermanus.",
-   "categories": [
-    "youth"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "techcentral",
-   "publisher": "TechCentral",
-   "title": "Octotel backer AIIM buys hyperscale data centre in Johannesburg",
-   "url": "https://techcentral.co.za/octotel-aiim-hyperscale-data-centre/289415/",
-   "published": "2026-12-10T11:12+02:00",
-   "excerpt": "AIIM has taken control of a 16MW Waterfall City data centre from Vantage Data Centers.",
-   "categories": [
-    "digital"
-   ],
-   "geo": "ZA",
-   "tier": 3
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "Worried by AI data collectors, South Korean publishers team up to negotiate book deals",
-   "url": "https://www.dailymaverick.co.za/article/2026-12-10-worried-by-ai-data-collectors-south-korean-publishers-team-up-to-negotiate-book-deals/",
-   "published": "2026-12-10T10:51+02:00",
-   "excerpt": "South Korea’s largest publishing association said it will launch a platform that will enable publishers to license their works to AI companies, as they try to improve the industry’s position in negotiations with deep-pocketed tech firms.",
-   "categories": [
-    "digital"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "sanews",
-   "publisher": "SAnews (GCIS)",
-   "title": "North West Premier, MEC lead anti-GBVF march",
-   "url": "https://www.sanews.gov.za/south-africa/north-west-premier-mec-lead-anti-gbvf-march",
-   "published": "2026-12-10T10:24+02:00",
-   "excerpt": "North West Premier, MEC lead anti-GBVF march North West Premier Lazarus Kagiso Mokgosi and MEC for Social Development, Basetsana Rebecca Sussana Dantjie will today lead a march and prayer against Gender-Based Violence and Femicide (GBVF) in Rustenburg. The march on Thursday is…",
-   "categories": [
-    "ngo"
-   ],
-   "geo": "ZA",
-   "tier": 1
-  },
-  {
-   "source": "techcentral",
-   "publisher": "TechCentral",
-   "title": "Microsoft’s Copilot may be sending your data offshore",
-   "url": "https://techcentral.co.za/microsofts-copilot-data-offshore/289391/",
-   "published": "2026-12-10T08:51+02:00",
-   "excerpt": "South African companies' Microsoft 365 data is stored locally, but the AI that reads it may run elsewhere.",
-   "categories": [
-    "digital"
-   ],
-   "geo": "ZA",
-   "tier": 3
-  },
-  {
-   "source": "techcentral",
-   "publisher": "TechCentral",
-   "title": "‘Biggest shift since piracy’: Spotify cuts jobs despite ‘strong’ business",
-   "url": "https://techcentral.co.za/spotify-job-cuts-biggest-shift-since-piracy/289396/",
-   "published": "2026-12-10T07:51+02:00",
-   "excerpt": "Spotify's co-CEOs say the music industry is going through its biggest shift since the piracy era.",
-   "categories": [
-    "careers"
-   ],
-   "geo": "ZA",
-   "tier": 3
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "Australia calls for global response to wave of AI-fuelled hacks",
-   "url": "https://www.dailymaverick.co.za/article/2026-12-10-australia-calls-for-global-response-to-wave-of-ai-fuelled-hacks/",
-   "published": "2026-12-10T06:55+02:00",
-   "excerpt": "SYDNEY, Dec 10 (Reuters) - Australian Prime Minister Anthony Albanese called on Thursday for a global response to AI-driven cyberattacks after a wave of hacks on some of the country’s best-known companies.",
-   "categories": [
-    "digital"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "techcentral",
-   "publisher": "TechCentral",
-   "title": "Address SaaS governance gaps before scaling AI",
-   "url": "https://techcentral.co.za/saas-governance-before-scaling-ai-obsidian/289455/",
-   "published": "2026-12-10T06:55+02:00",
-   "excerpt": "AI makes old permissions easier to find. Obsidian offers five SaaS resilience principles.",
-   "categories": [
-    "digital"
-   ],
-   "geo": "ZA",
-   "tier": 3
-  },
-  {
-   "source": "techcentral",
-   "publisher": "TechCentral",
-   "title": "New AI workloads change the storage equation",
-   "url": "https://techcentral.co.za/dell-storage-pinnacle-capacity-ai/289397/",
-   "published": "2026-12-10T06:06+02:00",
-   "excerpt": "Storage decisions now hinge on performance, recovery and growth, not just on capacity.",
-   "categories": [
-    "digital"
-   ],
-   "geo": "ZA",
-   "tier": 3
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "WIRELESS WAVES: SA’s biggest community radio station under threat of imminent closure",
-   "url": "https://www.dailymaverick.co.za/article/2026-12-10-sas-biggest-community-radio-station-under-threat-of-imminent-closure/",
-   "published": "2026-12-10T02:28+02:00",
-   "excerpt": "Jozi FM has been slapped with a suspension notice by the Independent Communications Authority of South Africa, meaning the Soweto-based broadcaster could be forced off the air within days.",
-   "categories": [
-    "digital"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "AN ELEPHANTINE DECEIT: The great trophy hunting deception — is conservation keeping the killing industry alive?",
-   "url": "https://www.dailymaverick.co.za/article/2026-12-09-the-great-trophy-hunting-deception-is-conservation-keeping-the-killing-industry-alive/",
-   "published": "2026-12-09T21:27+02:00",
-   "excerpt": "New scientific research on Botswana’s elephants challenges the very foundations of the trophy hunting industry’s claims to sustainability, revealing that its commercial success may depend on the conservation achievements of areas where killing elephants is prohibited.",
-   "categories": [
-    "funding"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "conversation-africa",
-   "publisher": "The Conversation Africa",
-   "title": "Can kids learn about democracy and citizenship at school? Insights from Liberia on what’s possible",
-   "url": "https://theconversation.com/can-kids-learn-about-democracy-and-citizenship-at-school-insights-from-liberia-on-whats-possible-295116",
-   "published": "2026-12-09T15:47+02:00",
-   "excerpt": "A simple, textbook-based approach can improve civic knowledge across a broad range of students.",
-   "categories": [
-    "education",
-    "youth"
-   ],
-   "geo": "Africa",
-   "tier": 2
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "20 Questions: 20 Questions with Koena Mashale",
-   "url": "https://www.dailymaverick.co.za/article/2026-12-09-20-questions-with-koena-mashale/",
-   "published": "2026-12-09T15:15+02:00",
-   "excerpt": "Born in Pretoria and raised in Medigen, Limpopo, Koena previously covered stories for the Sowetan before joining Daily Maverick as a business reporter. She holds a diploma and advanced diploma in journalism from Tshwane University of Technology, as well as an honours degree…",
-   "categories": [
-    "education"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "sanews",
-   "publisher": "SAnews (GCIS)",
-   "title": "Women's department welcomes life sentence for Kirsten Kluyts’ killer",
-   "url": "https://www.sanews.gov.za/south-africa/womens-department-welcomes-life-sentence-kirsten-kluyts-killer",
-   "published": "2026-12-09T14:33+02:00",
-   "excerpt": "Women's department welcomes life sentence for Kirsten Kluyts’ killer The Department of Women, Youth and Persons with Disabilities (DWYPD) has welcomed the life sentence handed down to Bafana Mahungela for the murder of teacher Kirsten Kluyts in October 2023 while participating…",
-   "categories": [
-    "education",
-    "youth"
-   ],
-   "geo": "ZA",
-   "tier": 1
-  },
-  {
-   "source": "techcentral",
-   "publisher": "TechCentral",
-   "title": "Paratus Namibia connects everyone at the Nedbank Desert Dash",
-   "url": "https://techcentral.co.za/paratus-namibia-nedbank-desert-dash/289383/",
-   "published": "2026-12-09T13:40+02:00",
-   "excerpt": "Paratus Namibia will set up satellite Wi-Fi hotspots along the 401km Desert Dash route.",
-   "categories": [
-    "digital"
-   ],
-   "geo": "ZA",
-   "tier": 3
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "POLITICALLY AWEH: It’s Dezemba — Mashaba is mayor again, and the GBV plan is still unfunded",
-   "url": "https://www.dailymaverick.co.za/article/2026-12-09-its-dezemba-mashaba-is-mayor-again-and-the-gbv-plan-is-still-unfunded/",
-   "published": "2026-12-09T13:30+02:00",
-   "excerpt": "It’s Dezemba and South Africa’s politicians are already in the festive spirit: dancing in AI videos, jumping into bed with old enemies and handing out year-end bonuses. In the last Weekly Aweh before we go on holiday, KG Mokgadi, Zoë Human and Stephen Horn round up mayor…",
-   "categories": [
-    "funding",
-    "digital"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "ENTRENCHED GRAFT OP-ED: Voices silenced, lives extinguished — what anti-corruption reforms fail to address",
-   "url": "https://www.dailymaverick.co.za/article/2026-12-09-voices-silenced-lives-extinguished-what-anti-corruption-reforms-fail-to-address/",
-   "published": "2026-12-09T13:25+02:00",
-   "excerpt": "Corruption is fundamentally about unequal power. It enables wealthy, well-connected or politically dominant groups to bend and evade rules and or use legal institutions to protect gains. Political scientist Francis Fukuyama and his colleagues remind us that anti-corruption…",
-   "categories": [
-    "funding"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "SA biodiversity plan is too weak to attract the necessary funding",
-   "url": "https://www.dailymaverick.co.za/opinionista/2026-12-09-sa-biodiversity-plan-is-too-weak-to-attract-the-necessary-funding/",
-   "published": "2026-12-09T13:00+02:00",
-   "excerpt": "Overly cautious and uninspiring, the draft 2026–2035 National Biodiversity Strategy and Action Plan to prevent nature loss has produced weak targets relative to global biodiversity goals. But if these are not addressed, under-investment will increase disaster vulnerability and…",
-   "categories": [
-    "funding"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "In the face of rape crisis, Eastern Cape principals refuse to become powerless",
-   "url": "https://www.dailymaverick.co.za/opinionista/2026-12-09-in-the-face-of-rape-crisis-eastern-cape-principals-refuse-to-become-powerless/",
-   "published": "2026-12-09T12:58+02:00",
-   "excerpt": "As we near the end 16 Days of Activism for No Violence Against Women and Children, it can be difficult not to feel hopeless. What can be done, when it feels like nothing can be done? Here’s how one group took steps towards hope.",
-   "categories": [
     "youth"
    ],
    "geo": "ZA",
