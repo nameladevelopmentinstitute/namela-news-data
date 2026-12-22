@@ -1,8 +1,142 @@
 {
- "collected": "2026-12-21T13:46:45+02:00",
+ "collected": "2026-12-22T13:33:05+02:00",
  "windowDays": 10,
  "note": "Written by the collector GitHub Action. Unverified leads for the curator; never shown on the website.",
  "items": [
+  {
+   "source": "techcentral",
+   "publisher": "TechCentral",
+   "title": "Malware baked into Android firmware spreading on cheap devices",
+   "url": "https://techcentral.co.za/preinstalled-android-malware-kaspersky-triada-keenadu/289806/",
+   "published": "2026-12-22T12:01+02:00",
+   "excerpt": "Kaspersky says preinstalled Android malware has more than doubled. Its own chart and Google's data tell a more measured story.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 3
+  },
+  {
+   "source": "sanews",
+   "publisher": "SAnews (GCIS)",
+   "title": "NSFAS releases second batch of unsuccessful 2027 applications",
+   "url": "https://www.sanews.gov.za/south-africa/nsfas-releases-second-batch-unsuccessful-2027-applications",
+   "published": "2026-12-22T10:41+02:00",
+   "excerpt": "NSFAS releases second batch of unsuccessful 2027 applications The National Student Financial Aid Scheme (NSFAS) has released the second batch of unsuccessful applications for the 2027 academic year, with affected applicants able to view their rejection status and reasons…",
+   "categories": [
+    "youth",
+    "bursaries",
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 1
+  },
+  {
+   "source": "sanews",
+   "publisher": "SAnews (GCIS)",
+   "title": "Gauteng mourns dance choreographer Dorah Mbokazi",
+   "url": "https://www.sanews.gov.za/south-africa/gauteng-mourns-dance-choreographer-dorah-mbokazi",
+   "published": "2026-12-22T10:03+02:00",
+   "excerpt": "Gauteng mourns dance choreographer Dorah Mbokazi Gauteng has paid tribute to renowned dance teacher and choreographer Dorah Mbokazi, whose work in developing dance talent and promoting cultural expression has left a lasting mark on the province’s arts and culture sector.…",
+   "categories": [
+    "education"
+   ],
+   "geo": "ZA",
+   "tier": 1
+  },
+  {
+   "source": "techcentral",
+   "publisher": "TechCentral",
+   "title": "Best AI models get locked away from most users",
+   "url": "https://techcentral.co.za/frontier-ai-access-restricted-openai-anthropic/289798/",
+   "published": "2026-12-22T09:45+02:00",
+   "excerpt": "AI labs increasingly reserve top models for vetted organisations, with Washington helping choose who qualifies.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 3
+  },
+  {
+   "source": "sanews",
+   "publisher": "SAnews (GCIS)",
+   "title": "Free State government receives 1 665 applications for 2027 provincial bursaries",
+   "url": "https://www.sanews.gov.za/south-africa/free-state-government-receives-1-665-applications-2027-provincial-bursaries",
+   "published": "2026-12-22T09:39+02:00",
+   "excerpt": "Free State government receives 1 665 applications for 2027 provincial bursaries The Free State Provincial Government has received 1 665 applications for its 2027 Provincial Bursary Programme, following the introduction of its first-ever online application system aimed at…",
+   "categories": [
+    "bursaries",
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 1
+  },
+  {
+   "source": "sanews",
+   "publisher": "SAnews (GCIS)",
+   "title": "Northern Cape mourns death of two initiates",
+   "url": "https://www.sanews.gov.za/south-africa/northern-cape-mourns-death-two-initiates",
+   "published": "2026-12-22T09:08+02:00",
+   "excerpt": "Northern Cape mourns death of two initiates Northern Cape Cooperative Governance, Human Settlements and Traditional Affairs MEC Lebogang Motlhaping has sent condolences following the deaths of two initiates at legal initiation schools in the province. This comes after two…",
+   "categories": [
+    "education"
+   ],
+   "geo": "ZA",
+   "tier": 1
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "OP-ED: The second great handover — when AI agents take autonomy from humans",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-22-the-second-great-handover-when-ai-agents-take-autonomy-from-humans/",
+   "published": "2026-12-22T07:30+02:00",
+   "excerpt": "As AI agents begin collaborating, taking action and potentially improving their successors, governments and technology companies must confront the risks of handing machines greater autonomy.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "sanews",
+   "publisher": "SAnews (GCIS)",
+   "title": "Chikunga calls for safer digital platforms that empower young people",
+   "url": "https://www.sanews.gov.za/south-africa/chikunga-calls-safer-digital-platforms-empower-young-people",
+   "published": "2026-12-22T07:00+02:00",
+   "excerpt": "Chikunga calls for safer digital platforms that empower young people Minister in the Presidency for Women, Youth and Persons with Disabilities, Sindisiwe Chikunga, has appealed to social media platforms to prioritise the safety of children while creating digital environments…",
+   "categories": [
+    "youth",
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 1
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "ANALYSIS: Data deep dive — R1.3bn in declared party donations unpacked",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-21-data-deep-dive-r13bn-in-declared-party-donations-unpacked/",
+   "published": "2026-12-21T21:58+02:00",
+   "excerpt": "Political parties have received more than R1.3bn in declared donor funding since the Political Funding Act’s disclosure mechanism kicked into gear in 2021. Daily Maverick analysed the Electoral Commission’s donations data alongside hundreds of company records and director…",
+   "categories": [
+    "funding"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "SIGHT UNSEEN: AI smart glasses hit SA as Meta faces price, patchy connectivity and privacy problems",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-21-ai-smart-glasses-hit-sa-as-meta-faces-price-patchy-connectivity-and-privacy-problems/",
+   "published": "2026-12-21T18:41+02:00",
+   "excerpt": "Meta has launched its Ray-Ban and Oakley AI smart glasses in South Africa – but their AI features need an internet connection, which many rural users lack, while privacy concerns over surreptitious filming remain.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
   {
    "source": "dailymaverick",
    "publisher": "Daily Maverick",
@@ -881,45 +1015,6 @@
    ],
    "geo": "ZA",
    "tier": 2
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "Diplomatic deadlocks, children’s rights and the constitutional cost of government inaction",
-   "url": "https://www.dailymaverick.co.za/opinionista/2026-12-12-diplomatic-deadlocks-childrens-rights-and-the-constitutional-cost-of-government-inaction/",
-   "published": "2026-12-12T10:00+02:00",
-   "excerpt": "South Africa’s 12-year diplomatic impasse with Rwanda should not block a Rwandan father from applying for a short-term visitor’s visa to see his three-year-old South African child. It is time for government to stop hiding behind prolonged diplomatic assurances and silences, and…",
-   "categories": [
-    "youth"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "Deadly serious: Terbufos still sells for R9 despite deaths of six Soweto children",
-   "url": "https://www.dailymaverick.co.za/article/2026-12-11-terbufos-still-sells-for-r9-despite-deaths-of-six-soweto-children/",
-   "published": "2026-12-11T17:20+02:00",
-   "excerpt": "Despite being linked to the deaths of six Soweto children in 2024, banned pesticide Terbufos remains on sale in some communities for as little as R9. Nobel laureate Navi Pillay, who campaigned for its prohibition, has highlighted the ongoing fight to get it off the streets,…",
-   "categories": [
-    "youth"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "sanews",
-   "publisher": "SAnews (GCIS)",
-   "title": "Apply for clerk positions at Labour",
-   "url": "https://www.sanews.gov.za/south-africa/apply-clerk-positions-labour",
-   "published": "2026-12-11T14:45+02:00",
-   "excerpt": "Apply for clerk positions at Labour For those hoping to get a foot in the door in the public service, the Department of Employment and Labour is on the search for four Employer Assessment Clerks with no experience required. With a closing date of 21 December 2026, the job…",
-   "categories": [
-    "careers"
-   ],
-   "geo": "ZA",
-   "tier": 1
   }
  ]
 }
