@@ -1,8 +1,115 @@
 {
- "collected": "2026-12-22T13:33:05+02:00",
+ "collected": "2026-12-23T13:28:02+02:00",
  "windowDays": 10,
  "note": "Written by the collector GitHub Action. Unverified leads for the curator; never shown on the website.",
  "items": [
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "IMPACT REPORT: NSFAS reporting puts spotlight on scheme’s dodgy spending habits",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-23-nsfas-reporting-puts-spotlight-on-schemes-dodgy-spending-habits/",
+   "published": "2026-12-23T13:42+02:00",
+   "excerpt": "For students relying on the National Student Financial Aid Scheme the frustrations are familiar: delayed funding, accommodation problems and an allowance that has to stretch further than it reasonably can. But in 2026, while students were asking where their money was, Daily…",
+   "categories": [
+    "youth",
+    "bursaries",
+    "funding",
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "sanews",
+   "publisher": "SAnews (GCIS)",
+   "title": "Gauteng Health warns against hubbly-bubbly usage among children",
+   "url": "https://www.sanews.gov.za/south-africa/gauteng-health-warns-against-hubbly-bubbly-usage-among-children",
+   "published": "2026-12-23T11:24+02:00",
+   "excerpt": "Gauteng Health warns against hubbly-bubbly usage among children The Gauteng Department of Health (GDoH) has warned the public against normalising the use of hookah, known as hubbly-bubbly, and vaping products among children. “The department warns that these products are not…",
+   "categories": [
+    "youth"
+   ],
+   "geo": "ZA",
+   "tier": 1
+  },
+  {
+   "source": "sanews",
+   "publisher": "SAnews (GCIS)",
+   "title": "Joburg directed to fast-track assistance for Alexandra fire victims",
+   "url": "https://www.sanews.gov.za/south-africa/joburg-directed-fast-track-assistance-alexandra-fire-victims",
+   "published": "2026-12-23T10:10+02:00",
+   "excerpt": "Joburg directed to fast-track assistance for Alexandra fire victims The National Department of Human Settlements has directed the City of Johannesburg to use a portion of its 1% allocation under the 2026/2027 Informal Settlements Upgrading Programme Grant (ISUPG) to provide…",
+   "categories": [
+    "funding"
+   ],
+   "geo": "ZA",
+   "tier": 1
+  },
+  {
+   "source": "sanews",
+   "publisher": "SAnews (GCIS)",
+   "title": "Malatsi recommends four candidates for ICASA Council",
+   "url": "https://www.sanews.gov.za/south-africa/malatsi-recommends-four-candidates-icasa-council",
+   "published": "2026-12-23T09:34+02:00",
+   "excerpt": "Malatsi recommends four candidates for ICASA Council The Minister of Communications and Digital Technologies, Solly Malatsi, has submitted his recommendations to the National Assembly for the filling of four vacancies on the Council of the Independent Communications Authority…",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 1
+  },
+  {
+   "source": "techcentral",
+   "publisher": "TechCentral",
+   "title": "AI regulation: guardrails for thee, but not for me",
+   "url": "https://techcentral.co.za/ai-regulation-guardrails-for-thee-but-not-for-me/289820/",
+   "published": "2026-12-23T06:30+02:00",
+   "excerpt": "Governments want AI rules to stop hacking, poisoning and spying. They have done all three, and conveniently exempt themselves.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 3
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "COLLECTION DRIVE: Real test of Joburg’s revenue drive comes when January bills arrive",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-22-real-test-of-joburgs-revenue-drive-comes-when-january-bills-arrive/",
+   "published": "2026-12-22T23:02+02:00",
+   "excerpt": "Joburg’s R900-million festive season revenue drive has lifted cash coverage from eight to 14 days, even as residemts still face outages and throttling. With January’s higher water tariffs about to drop alongside back-to-school costs, can cash-strapped households actually afford…",
+   "categories": [
+    "education"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "NOXIOUS AIR: Punishing pong still plagues Pinelands despite R284m sewerage works upgrade",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-22-punishing-pong-still-plagues-pinelands-despite-r284m-sewerage-works-upgrade/",
+   "published": "2026-12-22T21:23+02:00",
+   "excerpt": "For years, the City of Cape Town has denied the presence of a noxious odour along the southern edge of Pinelands – which can be smelt from the highway – as official complaints pile up, along with residents’ reports of chronic conditions. A R284-million upgrade to the facility…",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "GRASSROOTS VISION: Early learning activist dreams of the day his work becomes obsolete",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-22-early-learning-activist-dreams-of-the-day-his-work-becomes-obsolete/",
+   "published": "2026-12-22T16:46+02:00",
+   "excerpt": "Tshepo Mantjé dreams of a South Africa where his early childhood development advocacy is no longer needed because the country has finally become the best place in the world to be a child. Drawing strength and inspiration from the women who form the backbone of the childcare…",
+   "categories": [
+    "ngo"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
   {
    "source": "techcentral",
    "publisher": "TechCentral",
@@ -933,85 +1040,6 @@
    "excerpt": "Barely five weeks after UDM councillor Luxolo Namette was gunned down, his wife, Mandisa, has been shot dead inside their Gqeberha home, leaving their young children orphaned.",
    "categories": [
     "youth"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "conversation-africa",
-   "publisher": "The Conversation Africa",
-   "title": "Why Nigerian voters and politicians must put health funding top of the election issues",
-   "url": "https://theconversation.com/why-nigerian-voters-and-politicians-must-put-health-funding-top-of-the-election-issues-296600",
-   "published": "2026-12-13T13:02+02:00",
-   "excerpt": "The quality of health services experienced at the frontline does not match the resources put into the health sector.",
-   "categories": [
-    "funding"
-   ],
-   "geo": "Africa",
-   "tier": 2
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "NUTRITION CAMPAIGN: ‘Estelle’s Buckets’ keep hope on the table in Soweto and Nyanga this Christmas",
-   "url": "https://www.dailymaverick.co.za/article/2026-12-13-estelles-buckets-keep-hope-on-the-table-in-soweto-and-nyanga-this-christmas/",
-   "published": "2026-12-13T12:35+02:00",
-   "excerpt": "Daily Maverick went to Nyanga in Cape Town and and Soweto in Johannesburg to see Estelle’s Buckets of Nutrition delivered by SA Harvest on 11 December. These buckets, funded by Daily Maverick readers and ordinary South Africans, help feed families over the Christmas season.",
-   "categories": [
-    "funding"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "sanews",
-   "publisher": "SAnews (GCIS)",
-   "title": "South Africa eyes AI collaboration with OpenAI",
-   "url": "https://www.sanews.gov.za/south-africa/south-africa-eyes-ai-collaboration-openai",
-   "published": "2026-12-13T12:33+02:00",
-   "excerpt": "South Africa eyes AI collaboration with OpenAI Areas of potential collaboration were discussed at a virtual bilateral meeting between President Cyril Ramaphosa and OpenAI Chief Executive Officer Sam Altman. “The President and Mr Altman discussed areas of potential collaboration…",
-   "categories": [
-    "digital"
-   ],
-   "geo": "ZA",
-   "tier": 1
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "COURAGE UNDER FIRE: Five years on, justice for Babita Deokaran remains elusive, whistleblowers remain exposed",
-   "url": "https://www.dailymaverick.co.za/article/2026-12-13-five-years-on-justice-for-babita-deokaran-remains-elusive-whistleblowers-remain-exposed/",
-   "published": "2026-12-13T12:06+02:00",
-   "excerpt": "The Public Protector, the chair of the Public Service Commission and Special Investigating Unit investigators joined former judges, civil society, business, academics, students and whistleblowers at the second Babita Deokaran Annual Lecture. The unit told them there is ‘no…",
-   "categories": [
-    "ngo",
-    "youth"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "SEXUAL PREDATORS: A confusing act of protection left an indelible mark on a young girl",
-   "url": "https://www.dailymaverick.co.za/article/2026-12-13-a-confusing-act-of-protection-left-an-indelible-mark-on-a-young-girl/",
-   "published": "2026-12-13T11:00+02:00",
-   "excerpt": "A father’s rejection turns out to have been an ill-advised gesture of love, coming out of a need to shield his daughter from dangerous men who continue to prey on children and young women.",
-   "categories": [
-    "youth"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "Shacks on sand and booming Airbnbs expose Cape Town’s lack of a housing strategy",
-   "url": "https://www.dailymaverick.co.za/opinionista/2026-12-13-shacks-on-sand-and-booming-airbnbs-expose-cape-towns-lack-of-a-housing-strategy/",
-   "published": "2026-12-13T11:00+02:00",
-   "excerpt": "The lack of a strategic plan to address Cape Town’s multi-faceted housing crisis has created a ticking time bomb of misery, exclusion and resentment that smooth-talking and not-so-smooth-talking City authorities will find increasingly difficult to contain.",
-   "categories": [
-    "digital"
    ],
    "geo": "ZA",
    "tier": 2
