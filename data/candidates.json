@@ -1,8 +1,60 @@
 {
- "collected": "2026-12-23T13:28:02+02:00",
+ "collected": "2026-12-24T13:27:44+02:00",
  "windowDays": 10,
  "note": "Written by the collector GitHub Action. Unverified leads for the curator; never shown on the website.",
  "items": [
+  {
+   "source": "sanews",
+   "publisher": "SAnews (GCIS)",
+   "title": "Government steps up efforts to strengthen cybersecurity amid rising threats",
+   "url": "https://www.sanews.gov.za/south-africa/government-steps-efforts-strengthen-cybersecurity-amid-rising-threats",
+   "published": "2026-12-24T09:48+02:00",
+   "excerpt": "Government steps up efforts to strengthen cybersecurity amid rising threats Government is strengthening the country’s cybersecurity preparedness and response capabilities amid an increase in reported cyber incidents and the growing sophistication of digital threats. In a…",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 1
+  },
+  {
+   "source": "sanews",
+   "publisher": "SAnews (GCIS)",
+   "title": "DBE reports progress in vetting 683 250 public school employees",
+   "url": "https://www.sanews.gov.za/south-africa/dbe-reports-progress-vetting-683-250-public-school-employees",
+   "published": "2026-12-24T09:36+02:00",
+   "excerpt": "DBE reports progress in vetting 683 250 public school employees The Department of Basic Education (DBE) has vetted 683 250 employees at public schools against the Child Protection Register as part of efforts to strengthen learner safety, while more than 1500 Grade R…",
+   "categories": [
+    "education"
+   ],
+   "geo": "ZA",
+   "tier": 1
+  },
+  {
+   "source": "sanews",
+   "publisher": "SAnews (GCIS)",
+   "title": "Keep safe this festive season: Tips for drivers, passengers and pedestrians",
+   "url": "https://www.sanews.gov.za/south-africa/keep-safe-festive-season-tips-drivers-passengers-and-pedestrians",
+   "published": "2026-12-24T08:56+02:00",
+   "excerpt": "Keep safe this festive season: Tips for drivers, passengers and pedestrians The Department of Transport has this year embarked on a public education drive to make South Africa’s roads safer. Speaking during the launch of the Safe Festive Season campaign on Sunday, 29 November…",
+   "categories": [
+    "education"
+   ],
+   "geo": "ZA",
+   "tier": 1
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "YEAR OF THE FIRE HORSE: How chaos, geopolitical disruption, superstition, anarchy, political battles and AI scares defined 2026",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-23-how-chaos-geopolitical-disruption-superstition-anarchy-political-battles-and-ai-scares-defined-2026/",
+   "published": "2026-12-23T21:30+02:00",
+   "excerpt": "In 2026, Chinese astrologers predicted that the Year of the Fire Horse would bring rebellion, volatility, innovation and dramatic change. They were uncannily accurate.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
   {
    "source": "dailymaverick",
    "publisher": "Daily Maverick",
@@ -935,114 +987,6 @@
    ],
    "geo": "ZA",
    "tier": 1
-  },
-  {
-   "source": "techcentral",
-   "publisher": "TechCentral",
-   "title": "A social media ban for kids? Yes, because children can’t choose their parents",
-   "url": "https://techcentral.co.za/social-media-ban-kids-south-africa-fanie-van-rooyen/289566/",
-   "published": "2026-12-14T13:11+02:00",
-   "excerpt": "A ban protects the children whose parents can't or won't, and it needn't cost your privacy.",
-   "categories": [
-    "youth"
-   ],
-   "geo": "ZA",
-   "tier": 3
-  },
-  {
-   "source": "sanews",
-   "publisher": "SAnews (GCIS)",
-   "title": "Post-school sector ready for 2027 enrolments amid funding pressure",
-   "url": "https://www.sanews.gov.za/south-africa/post-school-sector-ready-2027-enrolments-amid-funding-pressure",
-   "published": "2026-12-14T13:06+02:00",
-   "excerpt": "Post-school sector ready for 2027 enrolments amid funding pressure Higher Education and Training Minister Buti Manamela says South Africa’s post-school education and training (PSET) sector is ready to accommodate students for the 2027 academic year, however financial…",
-   "categories": [
-    "education",
-    "youth",
-    "funding"
-   ],
-   "geo": "ZA",
-   "tier": 1
-  },
-  {
-   "source": "sanews",
-   "publisher": "SAnews (GCIS)",
-   "title": "PKTT arrests two in connection with fraud and theft of community trust funds",
-   "url": "https://www.sanews.gov.za/south-africa/pktt-arrests-two-connection-fraud-and-theft-community-trust-funds",
-   "published": "2026-12-14T12:07+02:00",
-   "excerpt": "PKTT arrests two in connection with fraud and theft of community trust funds The Political Killings Task Team (PKTT) in KwaZulu-Natal has arrested a 41-year-old Eastern Cape Induna and a 54-year-old Community leader in connection with the alleged fraud and theft of community…",
-   "categories": [
-    "funding"
-   ],
-   "geo": "ZA",
-   "tier": 1
-  },
-  {
-   "source": "techcentral",
-   "publisher": "TechCentral",
-   "title": "Riemann, Navier-Stokes and the AI revolution in maths",
-   "url": "https://techcentral.co.za/riemann-navier-stokes-ai-revolution-maths/289505/",
-   "published": "2026-12-14T08:32+02:00",
-   "excerpt": "One professor says maths has changed more in a couple of months than in a century.",
-   "categories": [
-    "digital"
-   ],
-   "geo": "ZA",
-   "tier": 3
-  },
-  {
-   "source": "techcentral",
-   "publisher": "TechCentral",
-   "title": "Governments step in to prop up Asia’s once-hot AI trade",
-   "url": "https://techcentral.co.za/asia-ai-trade-doubt-governments-step-in/289596/",
-   "published": "2026-12-14T07:00+02:00",
-   "excerpt": "Asian governments are propping up chip-heavy markets, but investors doubt that will revive the AI trade.",
-   "categories": [
-    "digital"
-   ],
-   "geo": "ZA",
-   "tier": 3
-  },
-  {
-   "source": "techcentral",
-   "publisher": "TechCentral",
-   "title": "Build it with AI, then defend it: new CambriLearn course",
-   "url": "https://techcentral.co.za/cambrilearn-applied-ai-course-teenagers/289539/",
-   "published": "2026-12-14T06:09+02:00",
-   "excerpt": "CambriLearn's Applied AI course has teenagers build software with AI, then defend every project.",
-   "categories": [
-    "digital"
-   ],
-   "geo": "ZA",
-   "tier": 3
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "LIVING IN TERROR: ‘We’re going to shoot everyone’: Extortion syndicates threaten Cape Town ECD workers",
-   "url": "https://www.dailymaverick.co.za/article/2026-12-13-were-going-to-shoot-everyone-extortion-syndicates-threaten-cape-town-ecd-workers/",
-   "published": "2026-12-13T22:44+02:00",
-   "excerpt": "Armed extortion syndicates operating in Cape Town communities are forcing early childhood development centres to pay thousands of rands in monthly ‘protection’ fees, draining vital funds meant for teacher salaries and child nutrition. Terrified of fatal retaliation and doubting…",
-   "categories": [
-    "ngo",
-    "education",
-    "funding"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "POLITICAL KILLINGS: Young children orphaned after UDM councillor and wife slain five weeks apart",
-   "url": "https://www.dailymaverick.co.za/article/2026-12-13-young-children-orphaned-after-udm-councillor-and-wife-slain-five-weeks-apart/",
-   "published": "2026-12-13T21:47+02:00",
-   "excerpt": "Barely five weeks after UDM councillor Luxolo Namette was gunned down, his wife, Mandisa, has been shot dead inside their Gqeberha home, leaving their young children orphaned.",
-   "categories": [
-    "youth"
-   ],
-   "geo": "ZA",
-   "tier": 2
   }
  ]
 }
