@@ -1,8 +1,34 @@
 {
- "collected": "2026-12-24T13:27:44+02:00",
+ "collected": "2026-12-25T13:30:07+02:00",
  "windowDays": 10,
  "note": "Written by the collector GitHub Action. Unverified leads for the curator; never shown on the website.",
  "items": [
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "CHILDREN FROM THE ASHES OP-ED: Holocaust centre should have courage of Jewish hero it honours and speak on Gaza",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-24-holocaust-centre-should-have-courage-of-jewish-hero-it-honours-and-speak-on-gaza/",
+   "published": "2026-12-24T23:03+02:00",
+   "excerpt": "As Cape Town’s Jewish Museum and Holocaust and Genocide Centre honour the ‘children from the ashes’ of Eastern Europe, their refusal to acknowledge the children living and dying in the ashes of Gaza betrays the promise of ‘never again’.",
+   "categories": [
+    "youth"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "techcentral",
+   "publisher": "TechCentral",
+   "title": "AI fear is a fallacy of faith",
+   "url": "https://techcentral.co.za/ai-fear-is-a-fallacy-of-faith/289858/",
+   "published": "2026-12-24T16:43+02:00",
+   "excerpt": "The AI safety campaign is driven by ignoramuses, vested interests and cultists.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 3
+  },
   {
    "source": "sanews",
    "publisher": "SAnews (GCIS)",
@@ -823,170 +849,6 @@
    ],
    "geo": "ZA",
    "tier": 2
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "airwave battle: Icasa prepares court action to pull plug on Soweto’s biggest community radio station",
-   "url": "https://www.dailymaverick.co.za/article/2026-12-15-icasa-prepares-court-action-to-pull-plug-on-sowetos-biggest-community-radio-station/",
-   "published": "2026-12-15T13:29+02:00",
-   "excerpt": "A deepening governance dispute and missed compliance deadlines have prompted Icasa to seek a court warrant to shut down Soweto’s Jozi FM, despite the station’s defiance.",
-   "categories": [
-    "digital"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "AD HOC HEARING: Parliament heard explosive allegations — but could it properly investigate them?",
-   "url": "https://www.dailymaverick.co.za/article/2026-12-15-parliament-heard-explosive-allegations-but-could-it-properly-investigate-them/",
-   "published": "2026-12-15T13:15+02:00",
-   "excerpt": "Parliament’s ad hoc committee heard serious allegations of political interference and criminal infiltration in the police service. But disputes over evidence, intelligence information and individual accountability exposed a more fundamental question: was Parliament adequately…",
-   "categories": [
-    "funding"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "Blizzards, freezing rain paralyse travel across central and eastern China",
-   "url": "https://www.dailymaverick.co.za/article/2026-12-15-blizzards-freezing-rain-paralyse-travel-across-central-and-eastern-china/",
-   "published": "2026-12-15T11:12+02:00",
-   "excerpt": "Freezing rain, blizzards, strong winds and plunging temperatures have brought parts of central and eastern China to a halt, forcing hundreds of flight cancellations and closing schools, tourist attractions, railways and highways, local authorities said on Tuesday.",
-   "categories": [
-    "education"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "Senegal’s president enacts 2027 budget by decree",
-   "url": "https://www.dailymaverick.co.za/article/2026-12-15-senegals-president-enacts-2027-budget-by-decree/",
-   "published": "2026-12-15T06:41+02:00",
-   "excerpt": "DAKAR, Dec 14 (Reuters) - Senegalese President Bassirou Diomaye Faye enacted the 2027 budget by decree on Monday, the presidency said in a statement, an important step towards securing a new lending programme with the International Monetary Fund.",
-   "categories": [
-    "funding"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "Tensions over Ukraine war dominate opening of Trump’s G20 summit",
-   "url": "https://www.dailymaverick.co.za/article/2026-12-14-tensions-over-ukraine-war-dominate-opening-of-trumps-g20-summit/",
-   "published": "2026-12-14T23:26+02:00",
-   "excerpt": "DORAL, Florida, Dec 14 (Reuters) - Tensions over Russia’s war in Ukraine were laid bare on Monday as dozens of world leaders gathered at US President Donald Trump’s sprawling Florida golf club for a Group of 20 summit focused on trade, artificial intelligence and global…",
-   "categories": [
-    "digital"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "STATE OF OUR BEACHES: South Africa’s beaches put to the test: Where it’s safe to swim",
-   "url": "https://www.dailymaverick.co.za/article/2026-12-14-south-africas-beaches-put-to-the-test-where-its-safe-to-swim/",
-   "published": "2026-12-14T22:23+02:00",
-   "excerpt": "Its Dezemba again! Schools are out, several offices have closed and many of us are heading for the beach to soak up the sun, get wet and have some fun.",
-   "categories": [
-    "education"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "THE CONVERSATION: The psychology that can lead investors to make bad financial decisions",
-   "url": "https://www.dailymaverick.co.za/article/2026-12-14-the-psychology-that-can-lead-investors-to-make-bad-financial-decisions/",
-   "published": "2026-12-14T21:57+02:00",
-   "excerpt": "A study of finance postgraduate students shows how investors credit skill for gains, blame bad luck for losses and need structure to counter behavioural biases.",
-   "categories": [
-    "youth"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "THE CONVERSATION: Why offloading memories into technology might help with your to-do list",
-   "url": "https://www.dailymaverick.co.za/article/2026-12-14-why-offloading-memories-into-technology-might-help-with-your-to-do-list/",
-   "published": "2026-12-14T18:30+02:00",
-   "excerpt": "New research suggests storing shopping lists and other mundane information on devices can reduce memory for those details while expanding our overall capacity to focus.",
-   "categories": [
-    "digital"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "FINANCIAL SQUEEZE: ‘Our big problem is money’ — Manamela warns of 2027 student funding crisis",
-   "url": "https://www.dailymaverick.co.za/article/2026-12-14-our-big-problem-is-money-manamela-warns-of-2027-student-funding-crisis/",
-   "published": "2026-12-14T17:45+02:00",
-   "excerpt": "Higher Education and Training Minister Buti Manamela warns that a severe funding squeeze threatens to exclude new entrants and strain infrastructure, although places are lined up across South Africa’s 26 public universities and 50 TVET colleges for 2027. NSFAS is calling on…",
-   "categories": [
-    "education",
-    "youth",
-    "bursaries",
-    "funding"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "sanews",
-   "publisher": "SAnews (GCIS)",
-   "title": "Manamela calls for sustainable student funding",
-   "url": "https://www.sanews.gov.za/south-africa/manamela-calls-sustainable-student-funding",
-   "published": "2026-12-14T14:30+02:00",
-   "excerpt": "Manamela calls for sustainable student funding Higher Education and Training Minister Buti Manamela has called for a reformed student funding model to ensure its long-term sustainability. Manamela reaffirmed government’s commitment to fee-free higher education and training for…",
-   "categories": [
-    "education",
-    "youth",
-    "bursaries",
-    "funding"
-   ],
-   "geo": "ZA",
-   "tier": 1
-  },
-  {
-   "source": "sanews",
-   "publisher": "SAnews (GCIS)",
-   "title": "Over 230 000 universities enrolment targets approved",
-   "url": "https://www.sanews.gov.za/south-africa/over-230-000-universities-enrolment-targets-approved",
-   "published": "2026-12-14T13:56+02:00",
-   "excerpt": "Over 230 000 universities enrolment targets approved The 2027 enrolment targets for the country’s 26 public universities have been approved, with the system expected to accommodate 231 877 first-time entering students within a total headcount of approximately 1 155 765.…",
-   "categories": [
-    "education",
-    "youth"
-   ],
-   "geo": "ZA",
-   "tier": 1
-  },
-  {
-   "source": "sanews",
-   "publisher": "SAnews (GCIS)",
-   "title": "CSIR, GCIS to host cybercrime awareness session",
-   "url": "https://www.sanews.gov.za/south-africa/csir-gcis-host-cybercrime-awareness-session",
-   "published": "2026-12-14T13:40+02:00",
-   "excerpt": "CSIR, GCIS to host cybercrime awareness session Cybercrime risks during the festive season and practical guidance on protecting individuals and organisations from digital fraud will come to the fore at a virtual roundtable discussion that will be hosted by the Council for…",
-   "categories": [
-    "funding",
-    "digital"
-   ],
-   "geo": "ZA",
-   "tier": 1
   }
  ]
 }
