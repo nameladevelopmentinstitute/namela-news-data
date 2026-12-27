@@ -2,29 +2,29 @@
  "month": "2026-12",
  "items": [
   {
-   "id": "2026-12-09-icasa-thusong-centres-connectivity",
-   "headline": "171 Thusong Service Centres to get internet and public Wi-Fi",
-   "originalHeadline": "ICASA approves internet connectivity for 171 Thusong Service Centres",
+   "id": "2026-12-24-school-staff-child-protection-vetting",
+   "headline": "More than 680 000 public school staff checked against the Child Protection Register",
+   "originalHeadline": "DBE reports progress in vetting 683 250 public school employees",
    "publisher": "SAnews",
    "source": "sanews",
-   "url": "https://www.sanews.gov.za/south-africa/icasa-approves-internet-connectivity-171-thusong-service-centres",
-   "published": "2026-12-09",
-   "eventDate": null,
-   "added": "2026-12-09",
-   "checked": "2026-12-16",
-   "category": "digital",
+   "url": "https://www.sanews.gov.za/south-africa/dbe-reports-progress-vetting-683-250-public-school-employees",
+   "published": "2026-12-24",
+   "eventDate": "2027-03-31",
+   "added": "2026-12-27",
+   "checked": "2026-12-27",
+   "category": "education",
    "categories": [
-    "digital",
-    "ngo"
+    "education",
+    "youth"
    ],
    "geo": "ZA",
    "audience": [
-    "community",
-    "ngos",
-    "youth"
+    "parents",
+    "educators",
+    "learners"
    ],
-   "summary": "ICASA has approved changes to Telkom's universal service obligations that require it to connect 171 Thusong Service Centres to the internet at a minimum of 30 Mbps, each with a public Wi-Fi hotspot. Thusong centres are one-stop offices for services such as IDs, certificates, UIF applications and computer training. Telkom must submit a rollout plan within six months, and all centres must be connected within three years. The aim is to make online government and learning services easier to reach.",
-   "action": "Ask your nearest Thusong centre when its connection is planned.",
+   "summary": "The Department of Basic Education says it has checked 683 250 public school employees against the Child Protection Register, and that none were found unsuitable to work with children. A court order requires all existing public school staff to be checked by 31 March 2027. This register is separate from the National Register for Sex Offenders. The department also says more than 1 500 Grade R practitioners are getting financial help to upgrade their qualifications.",
+   "action": "School governing bodies: make sure all your staff, including those you employ yourselves, have been checked.",
    "deadline": null,
    "radar": null,
    "status": "active",
@@ -33,16 +33,16 @@
    "also": []
   },
   {
-   "id": "2026-12-04-nsfas-continuing-students-first",
-   "headline": "NSFAS will fund continuing students first in 2027",
-   "originalHeadline": "NSFAS to prioritise continuing students in 2027 funding allocations",
+   "id": "2026-12-22-nsfas-second-batch-rejections",
+   "headline": "NSFAS releases second group of unsuccessful 2027 applications",
+   "originalHeadline": "NSFAS releases second batch of unsuccessful 2027 applications",
    "publisher": "SAnews",
    "source": "sanews",
-   "url": "https://www.sanews.gov.za/node/86134",
-   "published": "2026-12-04",
-   "eventDate": null,
-   "added": "2026-12-09",
-   "checked": "2026-12-16",
+   "url": "https://www.sanews.gov.za/south-africa/nsfas-releases-second-batch-unsuccessful-2027-applications",
+   "published": "2026-12-22",
+   "eventDate": "2026-12-21",
+   "added": "2026-12-27",
+   "checked": "2026-12-27",
    "category": "bursaries",
    "categories": [
     "bursaries",
@@ -54,8 +54,8 @@
     "students",
     "parents"
    ],
-   "summary": "NSFAS will first set aside full funding for continuing students who still qualify, and then allocate what remains to first-time applicants, the Deputy Minister of Higher Education told Parliament. The scheme faces a growing shortfall, and its revised budget brought no extra money. Some first-time applicants may not hear by the 10 December target, but anyone refused by then will be told that day. Everyone else should receive a status before matric results come out on 12 January.",
-   "action": "First-time applicants: check your status on myNSFAS. If you are refused, the appeal period starts on the day you are told.",
+   "summary": "NSFAS released a second group of unsuccessful 2027 applications on 21 December. If the reason can be appealed, an appeal button appears on myNSFAS, and each applicant has 15 days from the day their own rejection was released. People whose applications are still in progress may still qualify for funding, but some have been asked for more documents. Continuing TVET college students will get their results in January 2027.",
+   "action": "Log in to myNSFAS, read the reason for any rejection and upload your appeal documents within 15 days.",
    "deadline": null,
    "radar": null,
    "status": "active",
@@ -64,26 +64,61 @@
    "also": []
   },
   {
-   "id": "2026-12-02-aml-bill-npo-concerns",
-   "headline": "NPOs raise concerns about anti-money laundering bill in Parliament",
-   "originalHeadline": "General Laws (Anti-Money Laundering and Combating of Terrorism Financing) A/B: public hearings",
-   "publisher": "Parliamentary Monitoring Group",
-   "source": "pmg",
-   "url": "https://pmg.org.za/committee-meeting/44183/",
-   "published": "2026-12-02",
+   "id": "2026-12-22-free-state-bursary-applications-2027",
+   "headline": "Free State still assessing 1 665 applications for 2027 provincial bursaries",
+   "originalHeadline": "Free State government receives 1 665 applications for 2027 provincial bursaries",
+   "publisher": "SAnews",
+   "source": "sanews",
+   "url": "https://www.sanews.gov.za/south-africa/free-state-government-receives-1-665-applications-2027-provincial-bursaries",
+   "published": "2026-12-22",
    "eventDate": null,
-   "added": "2026-12-09",
-   "checked": "2026-12-12",
+   "added": "2026-12-27",
+   "checked": "2026-12-27",
+   "category": "bursaries",
+   "categories": [
+    "bursaries",
+    "education"
+   ],
+   "geo": "ZA-FS",
+   "audience": [
+    "learners",
+    "students",
+    "parents"
+   ],
+   "summary": "The Free State government received 1 665 applications for its 2027 bursary programme, the first time people could apply online. The online system went offline for a time, and a team is working to restore it so that applications can be assessed. No date has been given for the results. The province has asked applicants to be patient and says it is also processing outstanding allowances for current bursary holders.",
+   "action": "Applicants: wait for results on the province's official channels, and keep other funding options open.",
+   "deadline": null,
+   "radar": null,
+   "status": "active",
+   "correction": null,
+   "method": "ai",
+   "also": []
+  },
+  {
+   "id": "2026-12-20-school-meals-2027-ecd-pilot-stalled",
+   "headline": "School meals protected in 2027, but Eastern Cape ECD meal pilot is stalled",
+   "originalHeadline": "Empty plates and unspent millions: Eastern Cape’s ECD stalled nutrition pilot",
+   "publisher": "Daily Maverick",
+   "source": "dailymaverick",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-20-empty-plates-and-unspent-millions-eastern-capes-ecd-stalled-nutrition-pilot/",
+   "published": "2026-12-20",
+   "eventDate": null,
+   "added": "2026-12-27",
+   "checked": "2026-12-27",
    "category": "ngo",
    "categories": [
-    "ngo"
+    "ngo",
+    "education"
    ],
    "geo": "ZA",
    "audience": [
+    "ecd",
+    "parents",
+    "educators",
     "ngos"
    ],
-   "summary": "Non-profit organisations told Parliament's Select Committee on Finance that the anti-money laundering amendment bill treats administrative slips as harshly as serious offences. The bill would make registration compulsory for NPOs working across borders, with penalties of up to R1 million, five years in prison, or both. Submissions also linked much non-compliance to problems with the Department of Social Development's online reporting system. The committee planned to hear government's responses on 4 December.",
-   "action": "Make sure your NPO registration and annual reports are up to date on the Department of Social Development's system.",
+   "summary": "The Department of Basic Education says the school nutrition programme will continue in 2027 and that no current beneficiary will lose meals. The programme feeds 9.7 million learners at 19 683 schools. A separate pilot to feed 26 620 children at 1 035 early childhood centres in the Eastern Cape has stalled. No service providers have been appointed, and there is no start date for the meals yet.",
+   "action": "Do not share messages claiming that school meals will stop in 2027. The department says this is not true.",
    "deadline": null,
    "radar": null,
    "status": "active",
@@ -92,16 +127,45 @@
    "also": []
   },
   {
-   "id": "2026-11-25-matric-2026-results-dates",
-   "headline": "Class of 2026 matric results will be announced on 11 January",
-   "originalHeadline": "DBE briefs Portfolio Committee on Higher Education on the release of the 2026 NSC examination results",
-   "publisher": "Department of Basic Education",
-   "source": "dbe",
-   "url": "https://www.education.gov.za/ArchivedDocuments/ArchivedArticles/NSCExaminationReleaseMeasures.aspx",
-   "published": "2026-11-25",
+   "id": "2026-12-18-gauteng-late-school-applications",
+   "headline": "Gauteng late applications for Grade 1 and Grade 8 are open until 31 January",
+   "originalHeadline": "Gauteng opens late applications for 2027 Grade 1 and 8 placements",
+   "publisher": "SAnews",
+   "source": "sanews",
+   "url": "https://www.sanews.gov.za/south-africa/gauteng-opens-late-applications-2027-grade-1-and-8-placements",
+   "published": "2026-12-18",
+   "eventDate": "2027-01-31",
+   "added": "2026-12-27",
+   "checked": "2026-12-27",
+   "category": "education",
+   "categories": [
+    "education"
+   ],
+   "geo": "ZA",
+   "audience": [
+    "parents",
+    "learners"
+   ],
+   "summary": "Parents who missed the first round can still apply for Grade 1 or Grade 8 at a Gauteng public school for 2027. Late applications opened on 17 December and close at midnight on 31 January 2027. The online system shows only schools with space, and you may choose one school. The placement is final, so you cannot decline it, ask for another school or appeal.",
+   "action": "Have your ID, the child's birth certificate and proof of address ready, then apply at www.gdeadmissions.gov.za.",
+   "deadline": null,
+   "radar": null,
+   "status": "active",
+   "correction": null,
+   "method": "ai",
+   "also": []
+  },
+  {
+   "id": "2026-12-18-matric-marking-complete-results-january",
+   "headline": "Matric marking is complete and results are on track for 11 January",
+   "originalHeadline": "Matric marking completed, results to be announced in January",
+   "publisher": "SAnews",
+   "source": "sanews",
+   "url": "https://www.sanews.gov.za/south-africa/matric-marking-completed-results-be-announced-january",
+   "published": "2026-12-18",
    "eventDate": "2027-01-11",
-   "added": "2026-12-09",
-   "checked": "2026-12-16",
+   "added": "2026-12-27",
+   "checked": "2026-12-27",
    "category": "education",
    "categories": [
     "education",
@@ -113,8 +177,8 @@
     "parents",
     "educators"
    ],
-   "summary": "The Minister of Basic Education will announce the 2026 National Senior Certificate results on 11 January 2027, and provinces release them the next day, after Umalusi approves them on 7 January. Almost a million candidates wrote, the largest group so far. Learners who qualify for university but have no place can use the Central Application Clearing House. Those who need better results can turn to the Second Chance Matric Programme.",
-   "action": "Keep your examination number safe, and plan where you will apply if you do not get a place.",
+   "summary": "Marking of the 2026 matric exams is complete, with more than 57 000 markers working through about 12.4 million scripts. If Umalusi approves the results, the Minister of Basic Education will announce the national results on Monday 11 January 2027. Learners can get their own results from Tuesday 12 January through their schools and other authorised channels. The department says no question paper leaks had been confirmed.",
+   "action": "Keep your exam number safe, and plan a second study option before results day.",
    "deadline": null,
    "radar": null,
    "status": "active",
@@ -123,47 +187,16 @@
    "also": []
   },
   {
-   "id": "2026-11-10-qlfs-q3-2026-unemployment",
-   "headline": "Unemployment edges up to 33.7% in the third quarter",
-   "originalHeadline": "Unemployment marginally increases in third quarter",
+   "id": "2026-12-18-provincial-matric-rankings-scrapped",
+   "headline": "Provinces will no longer be ranked by matric pass rate",
+   "originalHeadline": "Basic Education to scrap provincial matric pass rate rankings",
    "publisher": "SAnews",
    "source": "sanews",
-   "url": "https://www.sanews.gov.za/node/85558",
-   "published": "2026-11-10",
+   "url": "https://www.sanews.gov.za/south-africa/basic-education-scrap-provincial-matric-pass-rate-rankings",
+   "published": "2026-12-18",
    "eventDate": null,
-   "added": "2026-12-09",
-   "checked": "2026-12-12",
-   "category": "careers",
-   "categories": [
-    "careers",
-    "youth"
-   ],
-   "geo": "ZA",
-   "audience": [
-    "youth",
-    "jobseekers",
-    "educators"
-   ],
-   "summary": "South Africa's official unemployment rate rose slightly to 33.7% in the third quarter of 2026, according to Stats SA's latest labour force survey. Employment grew by 101 000 to 16.8 million, but the number of unemployed people also rose, by 97 000 to 8.6 million. Unemployment among people aged 15 to 34 eased to 47.3%. The number of discouraged work-seekers increased to 3.7 million.",
-   "action": null,
-   "deadline": null,
-   "radar": null,
-   "status": "archived",
-   "correction": null,
-   "method": "ai",
-   "also": []
-  },
-  {
-   "id": "2026-12-07-ec-schools-funding-case-postponed",
-   "headline": "Eastern Cape schools' R1.1 billion funding case postponed to January",
-   "originalHeadline": "EC education department misses deadline in underspending court case",
-   "publisher": "GroundUp",
-   "source": "groundup",
-   "url": "https://groundup.org.za/article/ec-education-department-misses-deadline-in-underspending-court-case/",
-   "published": "2026-12-07",
-   "eventDate": "2027-01-15",
-   "added": "2026-12-09",
-   "checked": "2026-12-16",
+   "added": "2026-12-27",
+   "checked": "2026-12-27",
    "category": "education",
    "categories": [
     "education"
@@ -172,10 +205,10 @@
    "audience": [
     "educators",
     "parents",
-    "community"
+    "learners"
    ],
-   "summary": "Eleven school governing bodies and the Makhanda Circle of Unity are suing the Eastern Cape Department of Education for withholding 40% of every public school's allocation this financial year, about R1.1 billion. The department filed its court papers late, and the Makhanda High Court has postponed the case to 15 January 2027. The schools want the money paid by 31 March 2027. Preliminary 2027/28 budgets would fund no-fee schools at only 57% of the national target.",
-   "action": null,
+   "summary": "The Department of Basic Education will stop ranking provinces by their overall matric pass rate, starting with the 2026 results in January. Provinces will be judged on several measures instead. These include how many learners reach matric, bachelor's passes, distinctions, and results in subjects such as Mathematics, Physical Sciences and Accounting. The department says the pass rate alone does not give a full picture of a province's schools.",
+   "action": "When results come out, look at bachelor's passes and subject results, not only the pass rate.",
    "deadline": null,
    "radar": null,
    "status": "active",
@@ -184,16 +217,16 @@
    "also": []
   },
   {
-   "id": "2026-12-10-nsfas-r20bn-funding-gap-treasury",
-   "headline": "Treasury tells NSFAS to stay within its budget as funding gap reaches R20.1 billion",
-   "originalHeadline": "Treasury tells NSFAS to live within its budget as it faces R20bn hole",
+   "id": "2026-12-17-nsfas-cannot-fund-all-2027",
+   "headline": "NSFAS says it cannot fund every student who qualifies in 2027",
+   "originalHeadline": "NSFAS cannot fund every eligible student in 2027 as funding crisis deepens",
    "publisher": "Daily Maverick",
    "source": "dailymaverick",
-   "url": "https://www.dailymaverick.co.za/article/2026-12-10-treasury-tells-nsfas-to-live-within-its-budget-as-it-faces-r20bn-hole/",
-   "published": "2026-12-10",
-   "eventDate": null,
-   "added": "2026-12-12",
-   "checked": "2026-12-16",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-17-nsfas-cannot-fund-every-eligible-student-in-2027-as-funding-crisis-deepens/",
+   "published": "2026-12-17",
+   "eventDate": "2027-01-10",
+   "added": "2026-12-27",
+   "checked": "2026-12-27",
    "category": "bursaries",
    "categories": [
     "bursaries",
@@ -201,12 +234,12 @@
    ],
    "geo": "ZA",
    "audience": [
-    "students",
     "learners",
+    "students",
     "parents"
    ],
-   "summary": "NSFAS faces a total funding gap of R20.1 billion, and National Treasury says the scheme must stay within its budget. Universities are owed R9.55 billion for 2026 and TVET colleges R834.8 million, while colleges also need about R2 billion in upfront payments for early 2027. NSFAS received R54.3 billion this year, down from R58 billion, to fund more than 700 000 students. Talks between Treasury and the Department of Higher Education and Training are continuing.",
-   "action": "Students and applicants: check your myNSFAS account and official NSFAS channels for funding news.",
+   "summary": "NSFAS says its 2027 budget will not cover every student who qualifies, as it received 1.4 million new applications and estimates that about 800 000 are eligible. Continuing students will be funded first, which leaves about 155 000 places for new students at universities and TVET colleges. New applicants will be ranked using a means test. NSFAS aims to give new applicants provisional decisions by 10 January 2027.",
+   "action": "First-time applicants: apply for other bursaries too, and do not rely on NSFAS alone.",
    "deadline": null,
    "radar": null,
    "status": "active",
@@ -407,6 +440,37 @@
    "also": []
   },
   {
+   "id": "2026-12-10-nsfas-r20bn-funding-gap-treasury",
+   "headline": "Treasury tells NSFAS to stay within its budget as funding gap reaches R20.1 billion",
+   "originalHeadline": "Treasury tells NSFAS to live within its budget as it faces R20bn hole",
+   "publisher": "Daily Maverick",
+   "source": "dailymaverick",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-10-treasury-tells-nsfas-to-live-within-its-budget-as-it-faces-r20bn-hole/",
+   "published": "2026-12-10",
+   "eventDate": null,
+   "added": "2026-12-12",
+   "checked": "2026-12-16",
+   "category": "bursaries",
+   "categories": [
+    "bursaries",
+    "education"
+   ],
+   "geo": "ZA",
+   "audience": [
+    "students",
+    "learners",
+    "parents"
+   ],
+   "summary": "NSFAS faces a total funding gap of R20.1 billion, and National Treasury says the scheme must stay within its budget. Universities are owed R9.55 billion for 2026 and TVET colleges R834.8 million, while colleges also need about R2 billion in upfront payments for early 2027. NSFAS received R54.3 billion this year, down from R58 billion, to fund more than 700 000 students. Talks between Treasury and the Department of Higher Education and Training are continuing.",
+   "action": "Students and applicants: check your myNSFAS account and official NSFAS channels for funding news.",
+   "deadline": null,
+   "radar": null,
+   "status": "active",
+   "correction": null,
+   "method": "ai",
+   "also": []
+  },
+  {
    "id": "2026-12-10-nsfas-2027-rejections-appeals",
    "headline": "NSFAS releases first 2027 rejections, with 15 days to appeal",
    "originalHeadline": "2027 FUNDING APPLICATIONS UPDATE",
@@ -443,6 +507,37 @@
    ]
   },
   {
+   "id": "2026-12-09-icasa-thusong-centres-connectivity",
+   "headline": "171 Thusong Service Centres to get internet and public Wi-Fi",
+   "originalHeadline": "ICASA approves internet connectivity for 171 Thusong Service Centres",
+   "publisher": "SAnews",
+   "source": "sanews",
+   "url": "https://www.sanews.gov.za/south-africa/icasa-approves-internet-connectivity-171-thusong-service-centres",
+   "published": "2026-12-09",
+   "eventDate": null,
+   "added": "2026-12-09",
+   "checked": "2026-12-16",
+   "category": "digital",
+   "categories": [
+    "digital",
+    "ngo"
+   ],
+   "geo": "ZA",
+   "audience": [
+    "community",
+    "ngos",
+    "youth"
+   ],
+   "summary": "ICASA has approved changes to Telkom's universal service obligations that require it to connect 171 Thusong Service Centres to the internet at a minimum of 30 Mbps, each with a public Wi-Fi hotspot. Thusong centres are one-stop offices for services such as IDs, certificates, UIF applications and computer training. Telkom must submit a rollout plan within six months, and all centres must be connected within three years. The aim is to make online government and learning services easier to reach.",
+   "action": "Ask your nearest Thusong centre when its connection is planned.",
+   "deadline": null,
+   "radar": null,
+   "status": "active",
+   "correction": null,
+   "method": "ai",
+   "also": []
+  },
+  {
    "id": "2026-12-09-aml-bill-sent-to-president",
    "headline": "Anti-money laundering bill that affects NPOs goes to the President to be signed",
    "originalHeadline": "General Laws (Anti-Money Laundering and Combating Terrorism Financing) Amendment Bill (B15-2026)",
@@ -474,6 +569,157 @@
      "url": "https://pmg.org.za/committee-meeting/44222/"
     }
    ]
+  },
+  {
+   "id": "2026-12-07-ec-schools-funding-case-postponed",
+   "headline": "Eastern Cape schools' R1.1 billion funding case postponed to January",
+   "originalHeadline": "EC education department misses deadline in underspending court case",
+   "publisher": "GroundUp",
+   "source": "groundup",
+   "url": "https://groundup.org.za/article/ec-education-department-misses-deadline-in-underspending-court-case/",
+   "published": "2026-12-07",
+   "eventDate": "2027-01-15",
+   "added": "2026-12-09",
+   "checked": "2026-12-16",
+   "category": "education",
+   "categories": [
+    "education"
+   ],
+   "geo": "ZA",
+   "audience": [
+    "educators",
+    "parents",
+    "community"
+   ],
+   "summary": "Eleven school governing bodies and the Makhanda Circle of Unity are suing the Eastern Cape Department of Education for withholding 40% of every public school's allocation this financial year, about R1.1 billion. The department filed its court papers late, and the Makhanda High Court has postponed the case to 15 January 2027. The schools want the money paid by 31 March 2027. Preliminary 2027/28 budgets would fund no-fee schools at only 57% of the national target.",
+   "action": null,
+   "deadline": null,
+   "radar": null,
+   "status": "active",
+   "correction": null,
+   "method": "ai",
+   "also": []
+  },
+  {
+   "id": "2026-12-04-nsfas-continuing-students-first",
+   "headline": "NSFAS will fund continuing students first in 2027",
+   "originalHeadline": "NSFAS to prioritise continuing students in 2027 funding allocations",
+   "publisher": "SAnews",
+   "source": "sanews",
+   "url": "https://www.sanews.gov.za/node/86134",
+   "published": "2026-12-04",
+   "eventDate": null,
+   "added": "2026-12-09",
+   "checked": "2026-12-16",
+   "category": "bursaries",
+   "categories": [
+    "bursaries",
+    "education"
+   ],
+   "geo": "ZA",
+   "audience": [
+    "learners",
+    "students",
+    "parents"
+   ],
+   "summary": "NSFAS will first set aside full funding for continuing students who still qualify, and then allocate what remains to first-time applicants, the Deputy Minister of Higher Education told Parliament. The scheme faces a growing shortfall, and its revised budget brought no extra money. Some first-time applicants may not hear by the 10 December target, but anyone refused by then will be told that day. Everyone else should receive a status before matric results come out on 12 January.",
+   "action": "First-time applicants: check your status on myNSFAS. If you are refused, the appeal period starts on the day you are told.",
+   "deadline": null,
+   "radar": null,
+   "status": "active",
+   "correction": null,
+   "method": "ai",
+   "also": []
+  },
+  {
+   "id": "2026-12-02-aml-bill-npo-concerns",
+   "headline": "NPOs raise concerns about anti-money laundering bill in Parliament",
+   "originalHeadline": "General Laws (Anti-Money Laundering and Combating of Terrorism Financing) A/B: public hearings",
+   "publisher": "Parliamentary Monitoring Group",
+   "source": "pmg",
+   "url": "https://pmg.org.za/committee-meeting/44183/",
+   "published": "2026-12-02",
+   "eventDate": null,
+   "added": "2026-12-09",
+   "checked": "2026-12-12",
+   "category": "ngo",
+   "categories": [
+    "ngo"
+   ],
+   "geo": "ZA",
+   "audience": [
+    "ngos"
+   ],
+   "summary": "Non-profit organisations told Parliament's Select Committee on Finance that the anti-money laundering amendment bill treats administrative slips as harshly as serious offences. The bill would make registration compulsory for NPOs working across borders, with penalties of up to R1 million, five years in prison, or both. Submissions also linked much non-compliance to problems with the Department of Social Development's online reporting system. The committee planned to hear government's responses on 4 December.",
+   "action": "Make sure your NPO registration and annual reports are up to date on the Department of Social Development's system.",
+   "deadline": null,
+   "radar": null,
+   "status": "active",
+   "correction": null,
+   "method": "ai",
+   "also": []
+  },
+  {
+   "id": "2026-11-25-matric-2026-results-dates",
+   "headline": "Class of 2026 matric results will be announced on 11 January",
+   "originalHeadline": "DBE briefs Portfolio Committee on Higher Education on the release of the 2026 NSC examination results",
+   "publisher": "Department of Basic Education",
+   "source": "dbe",
+   "url": "https://www.education.gov.za/ArchivedDocuments/ArchivedArticles/NSCExaminationReleaseMeasures.aspx",
+   "published": "2026-11-25",
+   "eventDate": "2027-01-11",
+   "added": "2026-12-09",
+   "checked": "2026-12-16",
+   "category": "education",
+   "categories": [
+    "education",
+    "youth"
+   ],
+   "geo": "ZA",
+   "audience": [
+    "learners",
+    "parents",
+    "educators"
+   ],
+   "summary": "The Minister of Basic Education will announce the 2026 National Senior Certificate results on 11 January 2027, and provinces release them the next day, after Umalusi approves them on 7 January. Almost a million candidates wrote, the largest group so far. Learners who qualify for university but have no place can use the Central Application Clearing House. Those who need better results can turn to the Second Chance Matric Programme.",
+   "action": "Keep your examination number safe, and plan where you will apply if you do not get a place.",
+   "deadline": null,
+   "radar": null,
+   "status": "archived",
+   "correction": null,
+   "method": "ai",
+   "also": []
+  },
+  {
+   "id": "2026-11-10-qlfs-q3-2026-unemployment",
+   "headline": "Unemployment edges up to 33.7% in the third quarter",
+   "originalHeadline": "Unemployment marginally increases in third quarter",
+   "publisher": "SAnews",
+   "source": "sanews",
+   "url": "https://www.sanews.gov.za/node/85558",
+   "published": "2026-11-10",
+   "eventDate": null,
+   "added": "2026-12-09",
+   "checked": "2026-12-12",
+   "category": "careers",
+   "categories": [
+    "careers",
+    "youth"
+   ],
+   "geo": "ZA",
+   "audience": [
+    "youth",
+    "jobseekers",
+    "educators"
+   ],
+   "summary": "South Africa's official unemployment rate rose slightly to 33.7% in the third quarter of 2026, according to Stats SA's latest labour force survey. Employment grew by 101 000 to 16.8 million, but the number of unemployed people also rose, by 97 000 to 8.6 million. Unemployment among people aged 15 to 34 eased to 47.3%. The number of discouraged work-seekers increased to 3.7 million.",
+   "action": null,
+   "deadline": null,
+   "radar": null,
+   "status": "archived",
+   "correction": null,
+   "method": "ai",
+   "also": []
   }
  ]
 }
