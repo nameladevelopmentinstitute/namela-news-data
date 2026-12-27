@@ -1,6 +1,6 @@
 # Curator instructions: Namela News & Updates
 
-A scheduled Claude task follows these instructions every morning at 07:19 SAST. Edit this file to change what it does; the schedule does not need to change.
+The scheduled Claude task "Namela weekly website update" follows these instructions every Monday at 07:34 SAST. Edit this file to change what it does; the schedule does not need to change.
 
 Namela Development Institute is a South African non-profit focused on career navigation for learners and digital help for NGOs. The news feed serves young people, learners, parents, educators, NGOs, NPOs, ECD centres and community organisations. Namela selects and summarises; it is never the original publisher.
 
@@ -10,7 +10,7 @@ Work in South African time (Africa/Johannesburg) throughout.
 
 1. Read `data/latest.json` and `data/runs.json`.
 2. A full run is due when any of these is true:
-   - at least 66 hours have passed since `updated` in `data/latest.json`, or it is less than one hour before `nextDue` (or later);
+   - at least 6 days have passed since `updated` in `data/latest.json`, or it is less than one hour before `nextDue` (or later);
    - the last entry in `data/runs.json` has outcome `failed`, `partial` or `not_published`;
    - the task prompt includes the word **force**, or gives you a specific article to add.
 3. If no full run is due, change nothing, commit nothing, and report one line: `Not due. Last published <updated>. Next due <nextDue>.` Then stop.
@@ -120,7 +120,7 @@ Before adding an item, compare it with `data/latest.json` and the last two month
 
 ## 10. Record the run and publish
 
-1. **Publication time.** If you added at least one item, set `updated` in `latest.json` to now, and `nextDue` to 72 hours later at 07:19 (both in the form `2026-12-12T07:19:00+02:00`). If you added nothing, leave `updated` and `nextDue` unchanged, so tomorrow's run tries again.
+1. **Publication time.** If you added at least one item, set `updated` in `latest.json` to now, and `nextDue` to the next Monday at 07:34 (both in the form `2027-01-04T07:34:00+02:00`). If you added nothing, leave `updated` and `nextDue` unchanged, so the next run tries again.
 2. **Run log.** Append an entry to `data/runs.json`:
    `{"id": "YYYY-MM-DD-run", "at": "<now>", "kind": "scheduled", "outcome": "...", "window": "<from> to <to>", "candidates": <number of leads read>, "added": n, "updated": n, "removed": n, "rejected": n, "duplicates": n, "sourcesChecked": [...], "sourcesFailed": [...], "notes": "..."}`
    Outcome is `published` (at least one item added), `no_new` (nothing qualified), `partial` (some official sources could not be reached and that may have cost news), or `failed`.
@@ -144,6 +144,6 @@ End with a short report for Lethabo, in British English without dashes. Its firs
 - `NO NEW NEWS: nothing qualified`
 - `UPDATE NOT PUBLISHED: <error>`. Add that Lethabo needs to give the Claude GitHub app access to nameladevelopmentinstitute/namela-news-data (github.com/settings/installations, Configure, Repository access).
 
-If the last successful publication is now more than 96 hours old, start the first line with `NEWS STALE. `
+If the last successful publication is now more than 8 days old, start the first line with `NEWS STALE. `
 
 Then list: the items added (headline, publisher, category), items corrected, withdrawn or archived, sources that failed, leads rejected for coming from unregistered sources, and anything that needs a human decision.

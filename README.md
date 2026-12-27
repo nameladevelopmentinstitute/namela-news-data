@@ -19,15 +19,15 @@ To show one category on another site, filter `latest.json` by `categories` (for 
 ## How it updates
 
 1. **06:17 SAST daily:** the "Collect news candidates" GitHub Action reads the RSS feeds in `data/sources.json` and saves recent, relevant headlines to `data/candidates.json`. Feed health goes to `data/feed-status.json`. It publishes nothing.
-2. **07:19 SAST daily:** the scheduled Claude task "Namela News curation" runs if 66 hours have passed since the last publication, or if the last run failed. It follows [`NEWS-RESEARCH.md`](NEWS-RESEARCH.md): checks each original article, writes original summaries, re-checks current items, updates the archive, validates and pushes.
+2. **Mondays, 07:34 SAST:** the scheduled Claude task "Namela weekly website update" publishes the week's news as part of its run. It follows [`NEWS-RESEARCH.md`](NEWS-RESEARCH.md): checks each original article, writes original summaries, re-checks current items, updates the archive, validates and pushes.
 3. **On every push:** the "Validate news data" Action runs `tools/validate.py` again. If it fails, GitHub emails the account owner.
-4. **Website:** loads `latest.json`, keeps the last good copy in the visitor's browser, and shows a notice if the data is more than 96 hours old.
+4. **Website:** loads `latest.json`, keeps the last good copy in the visitor's browser, and shows a notice if the data is more than 8 days old.
 
 Every change is a Git commit, so the history of the repository is the audit trail. `data/runs.json` records each curator run.
 
 ## Common tasks
 
-**Run now.** Ask Claude: "Run the Namela News curation scheduled task now, force." To add one urgent article, give Claude the link and ask it to add it under `NEWS-RESEARCH.md`.
+**Run now.** Ask Claude: "Publish the Namela news now, following NEWS-RESEARCH.md, force." To add one urgent article, give Claude the link and ask it to add it under `NEWS-RESEARCH.md`.
 
 **Add a source.** Add an entry to `data/sources.json` with a new lowercase `id`, the organisation's name and website, `type`, `tier` (1 official, 2 established newsroom, 3 specialist), `method` (`rss` with a `feed` URL, or `page`), `geo`, `categories` and `"status": "active"`. Run `python3 tools/validate.py`, then commit. Setting `"status": "inactive"` pauses a source without deleting it.
 
@@ -37,7 +37,7 @@ Every change is a Git commit, so the history of the repository is the audit trai
 
 **Recover from a bad update.** The website only ever sees what is on `main`. Revert the bad commit (`git revert <sha>`, never a force-push) and run the validator. Each visitor's browser also keeps the last good copy.
 
-**Pause everything.** Disable the "Collect news candidates" workflow in the Actions tab, and pause the "Namela News curation" scheduled task in Claude. The website keeps showing the last published data, with a freshness notice after 96 hours.
+**Pause everything.** Disable the "Collect news candidates" workflow in the Actions tab, and remove the news section from the "Namela weekly website update" scheduled task in Claude. The website keeps showing the last published data, with a freshness notice after 8 days.
 
 ## Costs
 
