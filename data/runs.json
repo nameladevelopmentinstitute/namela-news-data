@@ -165,6 +165,38 @@
    ],
    "sourcesFailed": [],
    "notes": "Catch-up run requested by Lethabo. Nothing had been published since 16 December because the Namela News curation scheduled task no longer existed; it has been recreated. All 8 added items were opened at the source. Reduced research: 2 web searches, and existing items were not re-opened, so this is recorded as partial and the next scheduled run does a full check. Archived the 25 November matric dates item (older than 30 days)."
+  },
+  {
+   "id": "2026-12-28-run",
+   "at": "2026-12-28T07:55:00+02:00",
+   "kind": "scheduled",
+   "outcome": "no_new",
+   "window": "2026-12-25 to 2026-12-28",
+   "candidates": 50,
+   "added": 0,
+   "updated": 0,
+   "removed": 0,
+   "rejected": 10,
+   "duplicates": 0,
+   "sourcesChecked": [
+    "sanews",
+    "govza",
+    "nsfas",
+    "dailymaverick",
+    "mybroadband",
+    "parliament",
+    "groundup",
+    "pmg",
+    "sars",
+    "dsd",
+    "nlc",
+    "dhet",
+    "dbe",
+    "fsdoe",
+    "nyda"
+   ],
+   "sourcesFailed": [],
+   "notes": "Weekly scheduled run. Window set by the weekly task (one day before the last update), widened to the 3 day minimum. 13 web searches. All 21 current items re-opened on 28 December and all loaded; none corrected or withdrawn. Their checked dates were left unchanged because git push was refused and only this run log was committed through the connector. Nothing published inside the window qualified: the only in-window leads (SARS facial verification, SALGA, councillor induction, an SA scientist award, opinion pieces) are outside the categories or are opinion. Missed earlier lead noted for Lethabo: SAnews 17 December, SASSA offices closed over the festive season, published before the window so not added. No instructions found on fetched pages."
   }
  ]
 }
