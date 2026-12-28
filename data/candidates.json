@@ -1,8 +1,86 @@
 {
- "collected": "2026-12-27T13:08:45+02:00",
+ "collected": "2026-12-28T15:02:17+02:00",
  "windowDays": 10,
  "note": "Written by the collector GitHub Action. Unverified leads for the curator; never shown on the website.",
  "items": [
+  {
+   "source": "sanews",
+   "publisher": "SAnews (GCIS)",
+   "title": "SAPS tackling 87 951 unresolved GBVF cases",
+   "url": "https://www.sanews.gov.za/south-africa/saps-tackling-87-951-unresolved-gbvf-cases",
+   "published": "2026-12-28T12:13+02:00",
+   "excerpt": "SAPS tackling 87 951 unresolved GBVF cases The South African Police Service (SAPS) has identified 87 951 unresolved cases of murder, attempted murder, rape and serious sexual offences involving women and children as part of the National Case-Recovery Operation. Of these…",
+   "categories": [
+    "youth"
+   ],
+   "geo": "ZA",
+   "tier": 1
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "PEOPLE OF THE YEAR: Artist of the Year 2nd runner-up: Macklemore",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-28-artist-of-the-year-2nd-runner-up-macklemore/",
+   "published": "2026-12-28T12:13+02:00",
+   "excerpt": "Macklemore’s outspoken support for Palestine boosted his profile after he was removed from Ed Sheeran’s US tour, while his music raised funds for Gaza.",
+   "categories": [
+    "funding"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "techcentral",
+   "publisher": "TechCentral",
+   "title": "MTN Nigeria cleared to take over Mafab’s 5G spectrum",
+   "url": "https://techcentral.co.za/mtn-nigeria-spectrum-mafab-5g/289887/",
+   "published": "2026-12-28T11:47+02:00",
+   "excerpt": "The ₦754-billion deal double's MTN Nigeria's allocation of prime 5G spectrum for its broadband push.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 3
+  },
+  {
+   "source": "techcentral",
+   "publisher": "TechCentral",
+   "title": "What the US chip export bill means for the rest of the world",
+   "url": "https://techcentral.co.za/us-chip-export-bill-global-impact/289878/",
+   "published": "2026-12-28T09:53+02:00",
+   "excerpt": "A US bill targeting China's AI ambitions will affect chips shipped to South African data centres.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 3
+  },
+  {
+   "source": "techcentral",
+   "publisher": "TechCentral",
+   "title": "AI fear: Everyone’s a zealot but me",
+   "url": "https://techcentral.co.za/ai-fear-everyones-a-zealot-but-me/289872/",
+   "published": "2026-12-28T08:59+02:00",
+   "excerpt": "Accountability matters even if AI is only software. Jason Scott replies to Ivo Vegter on Pope Leo, dog bites and who pays when AI does harm.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 3
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "Milestones on paper, crises at the gate as school placement blocks inclusive education",
+   "url": "https://www.dailymaverick.co.za/opinionista/2026-12-27-milestones-on-paper-crises-at-the-gate-as-school-placement-blocks-inclusive-education/",
+   "published": "2026-12-27T16:33+02:00",
+   "excerpt": "As 2026 closes, departments can point to high placement percentages, compliance roadshows, and completed 2018 sanitation lists. Yet 25 years after Education White Paper 6 promised an inclusive system, the placement bottlenecks exposed in January 2026 – alongside unsafe…",
+   "categories": [
+    "education"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
   {
    "source": "sanews",
    "publisher": "SAnews (GCIS)",
@@ -492,178 +570,6 @@
    "excerpt": "While there was an egregious lack of process in the UCT Gaza Resolutions matter, the university was morally justified in its approach to Israel’s illegal conduct.",
    "categories": [
     "education"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "sanews",
-   "publisher": "SAnews (GCIS)",
-   "title": "Phakama Mzali: Gwarube calls on parents to take active role in children's education",
-   "url": "https://www.sanews.gov.za/south-africa/phakama-mzali-gwarube-calls-parents-take-active-role-childrens-education",
-   "published": "2026-12-18T15:02+02:00",
-   "excerpt": "Phakama Mzali: Gwarube calls on parents to take active role in children's education Basic Education Minister, Siviwe Gwarube, has urged parents and caregivers to become more actively involved in their children’s education as government prepares for the 2027 academic year. The…",
-   "categories": [
-    "education",
-    "youth"
-   ],
-   "geo": "ZA",
-   "tier": 1
-  },
-  {
-   "source": "sanews",
-   "publisher": "SAnews (GCIS)",
-   "title": "Basic Education to scrap provincial matric pass rate rankings",
-   "url": "https://www.sanews.gov.za/south-africa/basic-education-scrap-provincial-matric-pass-rate-rankings",
-   "published": "2026-12-18T14:49+02:00",
-   "excerpt": "Basic Education to scrap provincial matric pass rate rankings The Department of Basic Education will no longer rank provinces according to their overall matric pass rates, with a new approach set to place greater emphasis on the quality of education outcomes. Basic Education…",
-   "categories": [
-    "education"
-   ],
-   "geo": "ZA",
-   "tier": 1
-  },
-  {
-   "source": "sanews",
-   "publisher": "SAnews (GCIS)",
-   "title": "Matric marking completed, results to be announced in January",
-   "url": "https://www.sanews.gov.za/south-africa/matric-marking-completed-results-be-announced-january",
-   "published": "2026-12-18T14:38+02:00",
-   "excerpt": "Matric marking completed, results to be announced in January The marking of the 2026 National Senior Certificate (NSC) examination scripts has been completed, with the Department of Basic Education now in the final stages of preparing for the release of the matric results in…",
-   "categories": [
-    "education"
-   ],
-   "geo": "ZA",
-   "tier": 1
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "AN AIR FRYER CHRISTMAS: Putting the countertop oven to work for festive feasting",
-   "url": "https://www.dailymaverick.co.za/article/2026-12-18-putting-the-countertop-oven-to-work-for-festive-feasting/",
-   "published": "2026-12-18T12:00+02:00",
-   "excerpt": "Here’s a Christmas feast cooked in your air fryer, or use your big oven for some of it and bring in the air fryer to lighten the cooking load.",
-   "categories": [
-    "digital"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "sanews",
-   "publisher": "SAnews (GCIS)",
-   "title": "Gauteng opens late applications for 2027 Grade 1 and 8 placements",
-   "url": "https://www.sanews.gov.za/south-africa/gauteng-opens-late-applications-2027-grade-1-and-8-placements",
-   "published": "2026-12-18T10:43+02:00",
-   "excerpt": "Gauteng opens late applications for 2027 Grade 1 and 8 placements The Gauteng Department of Education (GDE) has opened late applications for Grade 1 and Grade 8 placements in public schools for the 2027 academic year, giving parents and guardians who missed the initial…",
-   "categories": [
-    "education"
-   ],
-   "geo": "ZA",
-   "tier": 1
-  },
-  {
-   "source": "sanews",
-   "publisher": "SAnews (GCIS)",
-   "title": "DWYPD welcomes court ruling on consent",
-   "url": "https://www.sanews.gov.za/south-africa/dwypd-welcomes-court-ruling-consent",
-   "published": "2026-12-18T10:40+02:00",
-   "excerpt": "DWYPD welcomes court ruling on consent The Department of Women, Youth and Persons with Disabilities has welcomed a Constitutional Court judgment that strengthens legal protection for survivors of sexual violence. The judgment, handed down on Tuesday (15 December 2026), declared…",
-   "categories": [
-    "youth"
-   ],
-   "geo": "ZA",
-   "tier": 1
-  },
-  {
-   "source": "techcentral",
-   "publisher": "TechCentral",
-   "title": "TikTok fined record $2-billion by EU over harmful addictive designs",
-   "url": "https://techcentral.co.za/tiktok-eu-fine-addictive-design-digital-services-act/289763/",
-   "published": "2026-12-18T07:23+02:00",
-   "excerpt": "TikTok says it will challenge the record Digital Services Act fine in court, calling it political.",
-   "categories": [
-    "digital"
-   ],
-   "geo": "ZA",
-   "tier": 3
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "Cuba bolsters defenses as US military surveillance intensifies",
-   "url": "https://www.dailymaverick.co.za/article/2026-12-18-cuba-bolsters-defenses-as-us-military-surveillance-intensifies/",
-   "published": "2026-12-18T07:00+02:00",
-   "excerpt": "Dec 17 (Reuters) - Cuba said on Thursday it had updated its defense plans and stepped up military preparations as tensions with the US worsen, warning it is preparing for possible airstrikes or other attacks.",
-   "categories": [
-    "digital"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "techcentral",
-   "publisher": "TechCentral",
-   "title": "Agentic IT operations can end alert fatigue",
-   "url": "https://techcentral.co.za/agentic-ai-it-operations-pinnacle/289738/",
-   "published": "2026-12-18T06:48+02:00",
-   "excerpt": "Agentic AI can help IT teams cut through alert noise to find what matters.",
-   "categories": [
-    "digital"
-   ],
-   "geo": "ZA",
-   "tier": 3
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "The demise of The Star and the contradictions of the commercial media",
-   "url": "https://www.dailymaverick.co.za/opinionista/2026-12-17-the-demise-of-the-star-and-the-contradictions-of-the-commercial-media/",
-   "published": "2026-12-18T00:57+02:00",
-   "excerpt": "The Star’s closure exposes commercial media’s market contradictions and Big Tech dominance, making an urgent case for publicly funded journalism.",
-   "categories": [
-    "funding"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "THE EDUCATION DESK: Locked doors, missing pages — a mother’s reckoning with Durban’s public libraries crisis",
-   "url": "https://www.dailymaverick.co.za/article/2026-12-17-locked-doors-missing-pages-a-mothers-reckoning-with-durbans-public-libraries-crisis/",
-   "published": "2026-12-17T23:14+02:00",
-   "excerpt": "A mom’s search for isiZulu and isiXhosa books for her seven-year-old daughter exposes her to the cracks in eThekwini’s public libraries – and what disappearing reading spaces mean for young pupils and local communities.",
-   "categories": [
-    "education"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "EDUCATION RIGHTS: Mdantsane schools left to fail as filmmaker exposes years of neglect",
-   "url": "https://www.dailymaverick.co.za/article/2026-12-17-mdantsane-schools-left-to-fail-as-filmmaker-exposes-years-of-neglect/",
-   "published": "2026-12-17T21:30+02:00",
-   "excerpt": "Frustrated by mainstream neglect and official inaction, filmmaker Siphosethu Hermans documented the deteriorating state of Mdantsane’s public schools, and is now screening her investigation inside local classrooms to demand accountability.",
-   "categories": [
-    "education"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "BUDGET GAP: NSFAS cannot fund every eligible student in 2027 as funding crisis deepens",
-   "url": "https://www.dailymaverick.co.za/article/2026-12-17-nsfas-cannot-fund-every-eligible-student-in-2027-as-funding-crisis-deepens/",
-   "published": "2026-12-17T15:02+02:00",
-   "excerpt": "NSFAS says its money will not stretch to every eligible student in 2027. The board calls the funding model “simply unsustainable” and warns that students who miss out may protest. Student organisation Saus says a protest will come early next year due to students being locked…",
-   "categories": [
-    "youth",
-    "bursaries",
-    "funding"
    ],
    "geo": "ZA",
    "tier": 2

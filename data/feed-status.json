@@ -1,13 +1,13 @@
 {
  "feeds": {
   "sanews": {
-   "lastAttempt": "2026-12-27T13:08:30+02:00",
+   "lastAttempt": "2026-12-28T15:02:02+02:00",
    "etag": null,
    "lastModified": null,
    "status": "ok",
-   "lastSuccess": "2026-12-27T13:08:34+02:00",
+   "lastSuccess": "2026-12-28T15:02:07+02:00",
    "items": 10,
-   "kept": 2,
+   "kept": 1,
    "error": null
   },
   "groundup": {
@@ -21,13 +21,13 @@
    "error": "robots.txt does not allow this feed"
   },
   "dailymaverick": {
-   "lastAttempt": "2026-12-27T13:08:36+02:00",
+   "lastAttempt": "2026-12-28T15:02:09+02:00",
    "etag": null,
-   "lastModified": "Sun, 27 Dec 2026 11:05:29 GMT",
+   "lastModified": "Mon, 28 Dec 2026 13:01:51 GMT",
    "status": "ok",
-   "lastSuccess": "2026-12-27T13:08:36+02:00",
-   "items": 53,
-   "kept": 8,
+   "lastSuccess": "2026-12-28T15:02:09+02:00",
+   "items": 52,
+   "kept": 7,
    "error": null
   },
   "mg": {
@@ -41,13 +41,13 @@
    "error": "robots.txt does not allow this feed"
   },
   "conversation-africa": {
-   "lastAttempt": "2026-12-27T13:08:38+02:00",
-   "etag": "W/\"58757e131da5b04e5f487beca91fc319\"",
+   "lastAttempt": "2026-12-28T15:02:11+02:00",
+   "etag": "W/\"1508757a69bef94e66738f60536bca9c\"",
    "lastModified": null,
    "status": "ok",
-   "lastSuccess": "2026-12-27T13:08:39+02:00",
+   "lastSuccess": "2026-12-28T15:02:11+02:00",
    "items": 50,
-   "kept": 1,
+   "kept": 0,
    "error": null,
    "notModified": true
   },
@@ -67,13 +67,13 @@
    "error": "robots.txt does not allow this feed"
   },
   "techcentral": {
-   "lastAttempt": "2026-12-27T13:08:41+02:00",
+   "lastAttempt": "2026-12-28T15:02:13+02:00",
    "etag": null,
    "lastModified": null,
    "status": "ok",
-   "lastSuccess": "2026-12-27T13:08:43+02:00",
+   "lastSuccess": "2026-12-28T15:02:15+02:00",
    "items": 20,
-   "kept": 6,
+   "kept": 9,
    "error": null
   }
  }
