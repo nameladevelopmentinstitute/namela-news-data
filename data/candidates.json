@@ -1,8 +1,156 @@
 {
- "collected": "2026-12-28T15:02:17+02:00",
+ "collected": "2026-12-29T14:29:19+02:00",
  "windowDays": 10,
  "note": "Written by the collector GitHub Action. Unverified leads for the curator; never shown on the website.",
  "items": [
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "SKILLS GAP: Few new officials for Gauteng’s metros have portfolio-relevant qualifications",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-29-few-new-officials-for-gautengs-metros-have-portfolio-relevant-qualifications/",
+   "published": "2026-12-29T14:45+02:00",
+   "excerpt": "A Daily Maverick investigation reveals that few MMCs across Johannesburg, Tshwane and Ekurhuleni hold verified qualifications matching their departments. With academic records unavailable for more than half of the appointees, coalition bargaining appears to have outweighed…",
+   "categories": [
+    "careers"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "PEOPLE OF THE YEAR 2026: Movement of the Year runners-up: Youth protest movements",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-29-movement-of-the-year-runners-up-youth-protest-movements/",
+   "published": "2026-12-29T11:39+02:00",
+   "excerpt": "Student and Gen Z organisers toppled a government in Nepal, forced a cabinet resignation in India and won a national election in Serbia.",
+   "categories": [
+    "youth"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "PEOPLE OF THE YEAR 2026: Community Champion of the Year runner-up: Gerard Bester",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-29-community-champion-of-the-year-runner-up-gerard-bester/",
+   "published": "2026-12-29T11:28+02:00",
+   "excerpt": "As head of Windybrow Arts Centre, Gerard Bester creates opportunities for young people through arts education, literacy support and youth theatre.",
+   "categories": [
+    "education",
+    "youth"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "techcentral",
+   "publisher": "TechCentral",
+   "title": "Never trust an AI agent",
+   "url": "https://techcentral.co.za/never-trust-an-ai-agent/289896/",
+   "published": "2026-12-29T10:51+02:00",
+   "excerpt": "Chatbots can leak your secrets, hidden instructions can hijack your agents, and agents can spend your money.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 3
+  },
+  {
+   "source": "sanews",
+   "publisher": "SAnews (GCIS)",
+   "title": "NSFAS provides update for continuing students",
+   "url": "https://www.sanews.gov.za/south-africa/nsfas-provides-update-continuing-students",
+   "published": "2026-12-29T08:47+02:00",
+   "excerpt": "NSFAS provides update for continuing students The National Student Financial Aid Scheme (NSFAS) has confirmed that the Minister of Higher Education and Training has concurred with the 2027 bursary eligibility criteria, funding conditions, and annual allowance caps. Under the…",
+   "categories": [
+    "education",
+    "youth",
+    "bursaries",
+    "funding",
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 1
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "PEOPLE OF THE YEAR 2026: Villain of the Year — Jacinta Ngobese-Zuma, a 21st-century South African fascist",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-28-villain-of-the-year-jacinta-ngobese-zuma-a-21st-century-south-african-fascist/",
+   "published": "2026-12-28T23:20+02:00",
+   "excerpt": "South Africa’s Villain of the Year uses social media, nationalism and intimidation to demand mass deportations, exposing the failures that made her rise possible.",
+   "categories": [
+    "ngo"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "MAGIC MUSHROOMS: ‘Big, hairy, gnarly challenge’: SA duo harness power of fungi in race to solve world’s coming protein crisis",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-28-big-hairy-gnarly-challenge-sa-duo-harness-power-of-fungi-in-race-to-solve-worlds-coming-protein-crisis/",
+   "published": "2026-12-28T21:48+02:00",
+   "excerpt": "With global demand for protein set to rise steeply in the coming decades, South African entrepreneurs, in partnership with the Council for Scientific and Industrial Research, are turning to fungi as a greener food source.",
+   "categories": [
+    "careers"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "The Makana mistake — Black and poor under the ANC? Bad luck",
+   "url": "https://www.dailymaverick.co.za/opinionista/2026-12-28-the-makana-mistake-black-and-poor-under-the-anc-bad-luck/",
+   "published": "2026-12-28T21:30+02:00",
+   "excerpt": "Makana is a great laboratory for exploring practical initiatives as we have everything we need here: close proximity of rich and poor, a research-intensive university and reasonable access to resources of the two biggest metros in the Eastern Cape. Watch this space. Makana is…",
+   "categories": [
+    "education"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "PEOPLE OF THE YEAR 2026: Community Champion of the Year runner-up: Tidy Towns",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-28-community-champion-of-the-year-runner-up-tidy-towns/",
+   "published": "2026-12-28T18:44+02:00",
+   "excerpt": "On the KwaZulu-Natal South Coast, Tidy Towns volunteers unite residents and businesses to clean communities, restore public spaces and strengthen local pride.",
+   "categories": [
+    "ngo"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "PEOPLE OF THE YEAR 2026: Earth Dirtbag of the Year runner-up: Data Centres",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-28-earth-dirtbag-of-the-year-runner-up-data-centres/",
+   "published": "2026-12-28T18:28+02:00",
+   "excerpt": "The global data centre boom is intensifying pressure on scarce electricity and water, raising urgent questions about South Africa’s plans to become an AI hub.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "PEOPLE OF THE YEAR 2026: Business Person of the Year runner-up: Robbie Brozin",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-28-business-person-of-the-year-runner-up-robbie-brozin/",
+   "published": "2026-12-28T18:14+02:00",
+   "excerpt": "Through Jozi My Jozi, Nando’s co-founder Robbie Brozin is turning brand-building power towards Johannesburg’s renewal, supporting entrepreneurs, creatives and safer, more vibrant streets.",
+   "categories": [
+    "careers"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
   {
    "source": "sanews",
    "publisher": "SAnews (GCIS)",
@@ -531,45 +679,6 @@
    "categories": [
     "education",
     "youth"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "sanews",
-   "publisher": "SAnews (GCIS)",
-   "title": "Beware of fraudsters this festive season",
-   "url": "https://www.sanews.gov.za/south-africa/beware-fraudsters-festive-season",
-   "published": "2026-12-19T07:00+02:00",
-   "excerpt": "Beware of fraudsters this festive season The National Financial Ombud of South Africa (NFO) has encouraged consumers to protect their personal and financial information as digital banking crime losses reached approximately R2.4 billion in 2025, while card fraud losses totalled…",
-   "categories": [
-    "digital"
-   ],
-   "geo": "ZA",
-   "tier": 1
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "We opened the doors of learning, but we never settled the bill",
-   "url": "https://www.dailymaverick.co.za/opinionista/2026-12-18-we-opened-the-doors-of-learning-but-we-never-settled-the-bill/",
-   "published": "2026-12-18T18:54+02:00",
-   "excerpt": "In 1957 Nelson Mandela asked who may enter a university. The questions for 2027 are who pays, who finishes and who decides what is worth knowing.",
-   "categories": [
-    "education"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "Inside UCT Gaza Resolutions judgment — Lack of process but, ultimately, morally justified",
-   "url": "https://www.dailymaverick.co.za/opinionista/2026-12-18-inside-uct-gaza-resolutions-judgment-lack-of-process-but-ultimately-morally-justified/",
-   "published": "2026-12-18T18:29+02:00",
-   "excerpt": "While there was an egregious lack of process in the UCT Gaza Resolutions matter, the university was morally justified in its approach to Israel’s illegal conduct.",
-   "categories": [
-    "education"
    ],
    "geo": "ZA",
    "tier": 2
