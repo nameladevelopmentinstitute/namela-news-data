@@ -1,8 +1,99 @@
 {
- "collected": "2026-12-29T14:29:19+02:00",
+ "collected": "2026-12-30T13:51:58+02:00",
  "windowDays": 10,
  "note": "Written by the collector GitHub Action. Unverified leads for the curator; never shown on the website.",
  "items": [
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "POWER SUBSIDIES: Nersa weighs confidential Eskom deals as hundreds of jobs hang in balance",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-30-nersa-weighs-confidential-eskom-deals-as-hundreds-of-jobs-hang-in-balance/",
+   "published": "2026-12-30T12:24+02:00",
+   "excerpt": "Eskom wants urgent approval for confidential, cut-price electricity deals to keep ArcelorMittal’s Vanderbijlpark plant and Transalloys alive. Nersa’s consultation paper reveals why ordinary power users – and rival steelmakers – should read the fine print.",
+   "categories": [
+    "careers"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "techcentral",
+   "publisher": "TechCentral",
+   "title": "Frontier AI bosses called on the carpet",
+   "url": "https://techcentral.co.za/frontier-ai-bosses-called-on-the-carpet/289913/",
+   "published": "2026-12-30T08:53+02:00",
+   "excerpt": "Congress summons AI chiefs while Meta's chief AI officer calls humans 'retards' to be replaced by AI.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 3
+  },
+  {
+   "source": "sanews",
+   "publisher": "SAnews (GCIS)",
+   "title": "Chikunga urges responsible, safe New Year celebrations",
+   "url": "https://www.sanews.gov.za/south-africa/chikunga-urges-responsible-safe-new-year-celebrations",
+   "published": "2026-12-30T08:50+02:00",
+   "excerpt": "Chikunga urges responsible, safe New Year celebrations Department of Women, Youth and Persons with Disabilities (DWYPD), Minister Sindisiwe Chikunga, has urged all citizens to celebrate the festive season responsibly by prioritising safety, sobriety and respect for human life.…",
+   "categories": [
+    "youth"
+   ],
+   "geo": "ZA",
+   "tier": 1
+  },
+  {
+   "source": "sanews",
+   "publisher": "SAnews (GCIS)",
+   "title": "Health Department monitoring situation in Cuba",
+   "url": "https://www.sanews.gov.za/south-africa/health-department-monitoring-situation-cuba",
+   "published": "2026-12-30T08:00+02:00",
+   "excerpt": "Health Department monitoring situation in Cuba The Health Department says it is closely monitoring the situation in Cuba, and is in constant communication with the 192 South African medical students studying there. The department said government has been advised that the…",
+   "categories": [
+    "youth"
+   ],
+   "geo": "ZA",
+   "tier": 1
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "MATTERS OF THE ART: Beyond prompts — why real photography still depends on time, place and the unexpected",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-30-beyond-prompts-why-real-photography-still-depends-on-time-place-and-the-unexpected/",
+   "published": "2026-12-30T07:30+02:00",
+   "excerpt": "Lightning, silver plates and hand-stitched prints: Prix Pictet Storm explores why photography’s slow, unpredictable physical process still matters in an era of instant AI images.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "LETTER TO MAHLAMBA NDLOPFU: Hot air in the Republic of ‘We Will’",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-29-hot-air-in-the-republic-of-we-will/",
+   "published": "2026-12-29T21:30+02:00",
+   "excerpt": "Year after year the calendar marches on, yet our pockets remain empty. Spare us, Mr President, any year-end platitudes that are heavy on talk and light on action.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "UP IN THE AIR: Durban’s fight for flights — the campaign to make King Shaka more international",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-29-durbans-fight-for-flights-the-campaign-to-make-king-shaka-more-international/",
+   "published": "2026-12-29T18:34+02:00",
+   "excerpt": "What do concerts and international flights have in common? Both tend to skip Durban in favour of our friends in Cape Town and Joburg. For several years, though, a committee has been trying to do something about the flight situation – and for lovers of Mauritius, good news could…",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
   {
    "source": "dailymaverick",
    "publisher": "Daily Maverick",
@@ -652,33 +743,6 @@
    "excerpt": "Can carbon markets solve African conservation’s chronic funding crisis? Rewild Capital CEO Dr Matthew Child argues that shifting focus from tree-planting to verified soil-carbon sequestration in grasslands can turn wildlife and ecological restoration into a sustainable…",
    "categories": [
     "funding"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "WINDOWS TO THE SOUL: From a mother’s Christmas decorations to an African first — Brixton lights up",
-   "url": "https://www.dailymaverick.co.za/article/2026-12-20-from-a-mothers-christmas-decorations-to-an-african-first-brixton-lights-up/",
-   "published": "2026-12-20T13:11+02:00",
-   "excerpt": "Brixton residents are lighting up the street-facing windows of their homes in the countdown to Christmas, inviting people from across Johannesburg to enjoy the displays in a community initiative aimed at making streets safer and bringing neighbours together.",
-   "categories": [
-    "digital"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "INSPIRED PATH: Lori Lake, the ‘boundary worker’ championing children’s rights",
-   "url": "https://www.dailymaverick.co.za/article/2026-12-20-lori-lake-the-boundary-worker-championing-childrens-rights/",
-   "published": "2026-12-20T13:07+02:00",
-   "excerpt": "Lori Lake is a children’s rights activist and communications and education specialist at the Children’s Institute at the University of Cape Town and an advocacy lead at the National Child Health Priorities Association. Lake discussed her career and passion for children’s rights…",
-   "categories": [
-    "education",
-    "youth"
    ],
    "geo": "ZA",
    "tier": 2
