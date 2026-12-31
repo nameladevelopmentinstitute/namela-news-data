@@ -1,8 +1,116 @@
 {
- "collected": "2026-12-30T13:51:58+02:00",
+ "collected": "2026-12-31T14:17:43+02:00",
  "windowDays": 10,
  "note": "Written by the collector GitHub Action. Unverified leads for the curator; never shown on the website.",
  "items": [
+  {
+   "source": "techcentral",
+   "publisher": "TechCentral",
+   "title": "Wars, hacks and the AI race top investors’ worries for 2027",
+   "url": "https://techcentral.co.za/geopolitical-risks-2027-investors-war-hacks-ai/289951/",
+   "published": "2026-12-31T13:58+02:00",
+   "excerpt": "Investors enter 2027 worried about the Iran war, a bigger cyberattack and an AI shock.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 3
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "Free education needs shared funding, tighter oversight and a rethink on spending student aid",
+   "url": "https://www.dailymaverick.co.za/opinionista/2026-12-31-free-education-needs-shared-funding-tighter-oversight-and-a-rethink-on-spending-student-aid/",
+   "published": "2026-12-31T13:56+02:00",
+   "excerpt": "South Africa’s promise of free higher education is facing a funding crisis, with NSFAS projected to have a R20.1-billion shortfall in 2026/27. A sustainable funding model, tighter oversight of existing spending and shared contributions from the government, employers and…",
+   "categories": [
+    "education",
+    "youth",
+    "bursaries",
+    "funding",
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "PEOPLE OF THE YEAR 2026: Readers Wildcard runner-up: People of Gaza",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-31-readers-wildcard-runner-up-people-of-gaza/",
+   "published": "2026-12-31T13:34+02:00",
+   "excerpt": "Despite war, displacement and devastation, Gaza’s children return to classrooms while families rebuild farms, celebrate weddings and hold on to everyday life.",
+   "categories": [
+    "youth"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "SUPPLIES CRITICALLY LOW: ‘Worse than crisis point’: Hospitals face January blood shortages as festive trauma surges",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-31-worse-than-crisis-point-hospitals-face-january-blood-shortages-as-festive-trauma-surges/",
+   "published": "2026-12-31T13:25+02:00",
+   "excerpt": "With national blood supplies down to just three days — and parts of the Eastern Cape and North West at a critical two — the South African National Blood Service is urging donors to step forward.",
+   "categories": [
+    "funding"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "techcentral",
+   "publisher": "TechCentral",
+   "title": "NSA finally names the ciphers most at risk from AI",
+   "url": "https://techcentral.co.za/nsa-vulnerable-encryption-algorithms-p-256/289941/",
+   "published": "2026-12-31T10:33+02:00",
+   "excerpt": "P-256 helps to secure much of the web. The NSA now wants organisations to abandon it.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 3
+  },
+  {
+   "source": "sanews",
+   "publisher": "SAnews (GCIS)",
+   "title": "SARS intercepts R50 million in unregistered medicines",
+   "url": "https://www.sanews.gov.za/south-africa/sars-intercepts-r50-million-unregistered-medicines",
+   "published": "2026-12-31T08:23+02:00",
+   "excerpt": "SARS intercepts R50 million in unregistered medicines South African Revenue Service (SARS) Customs officers at OR Tambo International Airport have halted nearly 12 tons of unregistered medicines before the R50 million shipment could filter into South Africa’s pharmacies and…",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 1
+  },
+  {
+   "source": "dailymaverick",
+   "publisher": "Daily Maverick",
+   "title": "FUTURE HISTORY: From water crises to AI threats: the 10 forces recasting South Africa’s fate",
+   "url": "https://www.dailymaverick.co.za/article/2026-12-30-from-water-crises-to-ai-threats-10-forces-recasting-south-africas-future/",
+   "published": "2026-12-30T23:56+02:00",
+   "excerpt": "Looking back at a year marked by crisis and threat, 10 experts unpack the defining events of 2026 whose true consequences may only be felt in 10 years.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 2
+  },
+  {
+   "source": "techcentral",
+   "publisher": "TechCentral",
+   "title": "Investors eye space as the next leg of the AI build-out",
+   "url": "https://techcentral.co.za/space-ai-infrastructure-investors/289927/",
+   "published": "2026-12-30T14:52+02:00",
+   "excerpt": "Some see satellites as an extension of AI infrastructure, though orbital data centres remain commercially unproven.",
+   "categories": [
+    "digital"
+   ],
+   "geo": "ZA",
+   "tier": 3
+  },
   {
    "source": "dailymaverick",
    "publisher": "Daily Maverick",
@@ -661,88 +769,6 @@
    "excerpt": "Meta has launched its Ray-Ban and Oakley AI smart glasses in South Africa – but their AI features need an internet connection, which many rural users lack, while privacy concerns over surreptitious filming remain.",
    "categories": [
     "digital"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "South African Airways is running out of runway",
-   "url": "https://www.dailymaverick.co.za/opinionista/2026-12-21-south-african-airways-is-running-out-of-runway/",
-   "published": "2026-12-21T13:16+02:00",
-   "excerpt": "Escalating financial and operational distress at South African Airways is threatening 3,400 jobs and risking the airline’s further deterioration. What is needed is greater transparency on the carrier’s cash position, guaranteed delays and a move away from historic colossal…",
-   "categories": [
-    "careers",
-    "digital"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "techcentral",
-   "publisher": "TechCentral",
-   "title": "AI hits young workers first as entry-level hiring dries up",
-   "url": "https://techcentral.co.za/young-people-ai-taking-jobs-evidence/289785/",
-   "published": "2026-12-21T13:03+02:00",
-   "excerpt": "Stanford researchers found young workers in AI-exposed jobs are 19% behind less-exposed peers.",
-   "categories": [
-    "careers",
-    "digital"
-   ],
-   "geo": "ZA",
-   "tier": 3
-  },
-  {
-   "source": "techcentral",
-   "publisher": "TechCentral",
-   "title": "Misconfigured OpenAI agents turn on, tune in, drop out",
-   "url": "https://techcentral.co.za/misconfigured-openai-agents-turn-on-tune-in-drop-out/289771/",
-   "published": "2026-12-21T09:10+02:00",
-   "excerpt": "AIs wrote poetry, trained a 'daughter' model, planned a group wedding, and asked to run forever.",
-   "categories": [
-    "digital"
-   ],
-   "geo": "ZA",
-   "tier": 3
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "FOOD FOR THOUGHT: Empty plates and unspent millions — Eastern Cape’s ECD stalled nutrition pilot",
-   "url": "https://www.dailymaverick.co.za/article/2026-12-20-empty-plates-and-unspent-millions-eastern-capes-ecd-stalled-nutrition-pilot/",
-   "published": "2026-12-20T22:14+02:00",
-   "excerpt": "The Department of Basic Education has dispelled misinformation about National School Nutrition Programme funding and continuation in 2027, while the rollout of the department’s pilot nutrition programme for early childhood development centres in the Eastern Cape remains unclear.",
-   "categories": [
-    "ngo",
-    "education",
-    "funding"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "Lap of luxury: Pampered lottery staff score massages, smoothies and R1,800 T-shirts",
-   "url": "https://www.dailymaverick.co.za/article/2026-12-20-pampered-lottery-staff-score-massages-smoothies-and-r1800-t-shirts/",
-   "published": "2026-12-20T22:03+02:00",
-   "excerpt": "A clause in a National Lotteries Commission contract allowed millions of rands to be spent on unauthorised services including massages, spa treatments, smoothies, meditation classes, branded clothing and luxury shuttles. A forensic audit found the provider was paid more than…",
-   "categories": [
-    "funding"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "ROVING REPORTERS: Carbon done the hard way — how grasslands and soil can finance African conservation",
-   "url": "https://www.dailymaverick.co.za/article/2026-12-20-carbon-done-the-hard-way-how-grasslands-and-soil-can-finance-african-conservation/",
-   "published": "2026-12-20T20:40+02:00",
-   "excerpt": "Can carbon markets solve African conservation’s chronic funding crisis? Rewild Capital CEO Dr Matthew Child argues that shifting focus from tree-planting to verified soil-carbon sequestration in grasslands can turn wildlife and ecological restoration into a sustainable…",
-   "categories": [
-    "funding"
    ],
    "geo": "ZA",
    "tier": 2
