@@ -1,5 +1,5 @@
 {
- "collected": "2027-01-01T14:46:25+02:00",
+ "collected": "2027-01-02T13:27:22+02:00",
  "windowDays": 10,
  "note": "Written by the collector GitHub Action. Unverified leads for the curator; never shown on the website.",
  "items": [
@@ -557,97 +557,6 @@
     "bursaries",
     "funding",
     "digital"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "sanews",
-   "publisher": "SAnews (GCIS)",
-   "title": "Gauteng Health warns against hubbly-bubbly usage among children",
-   "url": "https://www.sanews.gov.za/south-africa/gauteng-health-warns-against-hubbly-bubbly-usage-among-children",
-   "published": "2026-12-23T11:24+02:00",
-   "excerpt": "Gauteng Health warns against hubbly-bubbly usage among children The Gauteng Department of Health (GDoH) has warned the public against normalising the use of hookah, known as hubbly-bubbly, and vaping products among children. “The department warns that these products are not…",
-   "categories": [
-    "youth"
-   ],
-   "geo": "ZA",
-   "tier": 1
-  },
-  {
-   "source": "sanews",
-   "publisher": "SAnews (GCIS)",
-   "title": "Joburg directed to fast-track assistance for Alexandra fire victims",
-   "url": "https://www.sanews.gov.za/south-africa/joburg-directed-fast-track-assistance-alexandra-fire-victims",
-   "published": "2026-12-23T10:10+02:00",
-   "excerpt": "Joburg directed to fast-track assistance for Alexandra fire victims The National Department of Human Settlements has directed the City of Johannesburg to use a portion of its 1% allocation under the 2026/2027 Informal Settlements Upgrading Programme Grant (ISUPG) to provide…",
-   "categories": [
-    "funding"
-   ],
-   "geo": "ZA",
-   "tier": 1
-  },
-  {
-   "source": "sanews",
-   "publisher": "SAnews (GCIS)",
-   "title": "Malatsi recommends four candidates for ICASA Council",
-   "url": "https://www.sanews.gov.za/south-africa/malatsi-recommends-four-candidates-icasa-council",
-   "published": "2026-12-23T09:34+02:00",
-   "excerpt": "Malatsi recommends four candidates for ICASA Council The Minister of Communications and Digital Technologies, Solly Malatsi, has submitted his recommendations to the National Assembly for the filling of four vacancies on the Council of the Independent Communications Authority…",
-   "categories": [
-    "digital"
-   ],
-   "geo": "ZA",
-   "tier": 1
-  },
-  {
-   "source": "techcentral",
-   "publisher": "TechCentral",
-   "title": "AI regulation: guardrails for thee, but not for me",
-   "url": "https://techcentral.co.za/ai-regulation-guardrails-for-thee-but-not-for-me/289820/",
-   "published": "2026-12-23T06:30+02:00",
-   "excerpt": "Governments want AI rules to stop hacking, poisoning and spying. They have done all three, and conveniently exempt themselves.",
-   "categories": [
-    "digital"
-   ],
-   "geo": "ZA",
-   "tier": 3
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "COLLECTION DRIVE: Real test of Joburg’s revenue drive comes when January bills arrive",
-   "url": "https://www.dailymaverick.co.za/article/2026-12-22-real-test-of-joburgs-revenue-drive-comes-when-january-bills-arrive/",
-   "published": "2026-12-22T23:02+02:00",
-   "excerpt": "Joburg’s R900-million festive season revenue drive has lifted cash coverage from eight to 14 days, even as residemts still face outages and throttling. With January’s higher water tariffs about to drop alongside back-to-school costs, can cash-strapped households actually afford…",
-   "categories": [
-    "education"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "NOXIOUS AIR: Punishing pong still plagues Pinelands despite R284m sewerage works upgrade",
-   "url": "https://www.dailymaverick.co.za/article/2026-12-22-punishing-pong-still-plagues-pinelands-despite-r284m-sewerage-works-upgrade/",
-   "published": "2026-12-22T21:23+02:00",
-   "excerpt": "For years, the City of Cape Town has denied the presence of a noxious odour along the southern edge of Pinelands – which can be smelt from the highway – as official complaints pile up, along with residents’ reports of chronic conditions. A R284-million upgrade to the facility…",
-   "categories": [
-    "digital"
-   ],
-   "geo": "ZA",
-   "tier": 2
-  },
-  {
-   "source": "dailymaverick",
-   "publisher": "Daily Maverick",
-   "title": "GRASSROOTS VISION: Early learning activist dreams of the day his work becomes obsolete",
-   "url": "https://www.dailymaverick.co.za/article/2026-12-22-early-learning-activist-dreams-of-the-day-his-work-becomes-obsolete/",
-   "published": "2026-12-22T16:46+02:00",
-   "excerpt": "Tshepo Mantjé dreams of a South Africa where his early childhood development advocacy is no longer needed because the country has finally become the best place in the world to be a child. Drawing strength and inspiration from the women who form the backbone of the childcare…",
-   "categories": [
-    "ngo"
    ],
    "geo": "ZA",
    "tier": 2
